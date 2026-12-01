@@ -38,6 +38,8 @@ NeTEx - Profil France v2.4 - Tarifs
 
 NeTex Profil France v2.4 - Parking
 
+SIRI Profil France v1.8
+
 # Termes et définitions
 
 Pour les besoins du présent document, les termes et définitions suivants s'appliquent. Une grande partie d'entre eux relève du modèle conceptuel Transmodel (EN 12896), notamment de sa partie 10 consacrée aux modes alternatifs. NeTEx (CEN/TS 16614) en définit la représentation pour l'échange de données. La présence d'un concept dans NeTEx ne signifie donc pas que sa définition est propre à NeTEx.
@@ -2156,6 +2158,27 @@ Définit les restrictions applicables au compte client
 | `voucher` | Bon / coupon |
 
 
+# Articulation avec SIRI pour les données en temps réel
+
+Pour les modes alternatifs, NeTEx décrit les données de référence, notamment les stations et zones de stationnement, les types de véhicules et les conditions de disponibilité planifiées. Les données en temps réel complètent ce référentiel sans en modifier la description. Le profil SIRI France (cf paragraphe référence normative du présent profil) offre les services permettant lorsque cela fait sens de mettre à jour les données en temps réel pour la journée d'exploitation.
+
+Les messages SIRI s’appuient sur les identifiants des objets de référence pour rattacher chaque mise à jour à l’objet concerné.
+
+## État d’une station
+
+Le service **SIRI-FM (Facility Monitoring)** permet de transmettre l’état d’une station ou d’un véhicule, ainsi que le nombre de véhicules disponibles et de places libres en station. Par exemple, `FacilityRef` identifie la station décrite dans NeTEx, `FacilityStatus` indique son état et `MonitoredCounting` fournit les comptages de disponibilité, le cas échéant par type de véhicule.
+
+## Alerte sur le service
+
+Le service **SIRI-SX (Situation Exchange)** permet de diffuser les alertes affectant le service.
+
+## Véhicule hors station (free-floating)
+
+Le message SIRI-FM décrit le véhicule individuellement dans un bloc `FacilityCondition`. Le champ `FacilityRef` porte son identifiant et permet de le rattacher à l’objet `Vehicle` lorsqu’il figure dans le référentiel NeTEx. `FacilityUpdatedPosition` porte la latitude et la longitude. `FacilityStatus.Status` peut indiquer si le véhicule est disponible ou non (`available` / `notAvailable`), sans distinguer à lui seul une réservation d’une mise hors service. L’autonomie restante, en mètres, peut être transmise dans `MonitoredCounting` avec `CountingType = availableRunningDistance` et `CountedFeatureUnit = meters`.
+
+## Véhicules en station
+
+Le bloc `FacilityCondition` référence la station dans `FacilityRef`. Pour chaque type de véhicule, un bloc `MonitoredCounting` avec `CountingType = availabilityCount` et `CountedFeatureUnit = vehicles` donne le nombre de véhicules disponibles. `TypeOfCountedFeature.TypeOfValueCode` reprend l’identifiant du type décrit dans NeTEx (`VehicleType` ou `SimpleVehicleType`). Le bloc `CountedItemsIdList` peut aussi énumérer les identifiants des véhicules comptés.
 
 # Entêtes NeTEx
 
