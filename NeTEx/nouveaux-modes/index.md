@@ -479,7 +479,7 @@ Cette activité consiste à fournir des informations indiquant où et comment ac
 
 ### Informations sur la localisation des véhicules
 
-Cette activité consiste à fournir des informations dynamiques indiquant où trouver un véhicule ou où il a été déposé.
+Cette activité consiste à fournir des informations dynamiques indiquant où trouver un véhicule où il a été déposé.
 
 ### Informations sur l'accès au véhicule
 
@@ -690,7 +690,7 @@ La réservation finale (une fois tous les détails convenus) et le paiement peuv
 
 ### Covoiturage dynamique
 
-\[Non retenu dans le cadre du profil France : Pas retenu pour l’instant 15/01/26\]. Ce n’est pas du planifié
+\[Non retenu dans le cadre du profil France \]. 
 
 Le covoiturage dynamique est similaire au covoiturage conventionnel, mais permet la mise en relation une fois le trajet commencé. Il est principalement adapté au contexte urbain (par opposition aux longues distances, généralement interurbaines et planifiées à l’avance).
 
