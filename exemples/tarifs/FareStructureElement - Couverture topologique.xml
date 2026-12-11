@@ -19,6 +19,7 @@
 								<GenericParameterAssignment id="exemple:GenericParameterAssignment:01" version="any">
 									<IsAllowed>true</IsAllowed> <!-- optionnel, "true" par défaut, fixé à "true" dans ce FSE -->
 									<TypeOfAccessRightAssignmentRef ref="FR:BaseTopology"></TypeOfAccessRightAssignmentRef>
+									<ValidityParameterGroupingType>OR</ValidityParameterGroupingType>
 									<validityParameters>
 										<NetworkRef ref="exemple:Network:001:LOC" />
 										<LineRef ref="exemple:Line:001:LOC" />
@@ -32,7 +33,7 @@
 											- Les arrêts (Quay et StopPlace)
 										-->
 									</validityParameters>
-									<IncludesGroupingType>OR</IncludesGroupingType> <!-- Proposition : Obligatoire dans le profil France -->
+									<!-- <IncludesGroupingType>OR</IncludesGroupingType> il faut utiliser ValidityParameterGroupingType--> 
 								</GenericParameterAssignment>
 							</validityParameterAssignments>
 						</FareStructureElement>
@@ -43,31 +44,44 @@
 							- 1 deuxième GenericParameterAssignment pour retirer les arrêts interdits (allowed = false) => uniquement 
 							Quay et StopPlace
 						-->
-						<FareStructureElement id="exemple:FareStructureElement:StopsExclusion" version="any">
+						<FareStructureElement id="exemple:FareStructureElement:TopologyWithExclusion" version="any">
 							<Name>Groupe de lignes sauf certains arrêts (StopPlaces ou Quays)</Name>
 							<TypeOfFareStructureElementRef ref="FR:ScopingValidityParameters" versionRef="any" />
 							<validityParameterAssignments>
-								<GenericParameterAssignment id="exemple:GenericParameterAssignment:StopsExclusion" version="any">
-									<TypeOfAccessRightAssignmentRef ref="FR:StopExclusionTopology" />
+								<GenericParameterAssignment id="exemple:GenericParameterAssignment:BaseTopologyWithExclusion" version="any">
+									<TypeOfAccessRightAssignmentRef ref="FR:BaseTopologyWithExclusion" />
 									<IncludesGroupingType>AND</IncludesGroupingType>
 									<includes>
 										<GenericParameterAssignment id="exemple:GenericParameterAssignment:StopsExclusion-01" version="any">
 											<IsAllowed>true</IsAllowed>
 											<TypeOfAccessRightAssignmentRef ref="FR:BaseTopology" />
+											<ValidityParameterGroupingType>OR</ValidityParameterGroupingType>
 											<validityParameters>
 												<GroupOfLinesRef ref="exemple:GroupOfLinesRef:001:LOC" />
 											</validityParameters>
-											<IncludesGroupingType>OR</IncludesGroupingType> 
+											<!-- <IncludesGroupingType>OR</IncludesGroupingType> il faut utiliser ValidityParameterGroupingType--> 
 										</GenericParameterAssignment>
 										<GenericParameterAssignment id="exemple:GenericParameterAssignment:StopsExclusion-02" version="any">
 											<IsAllowed>false</IsAllowed>
+											<TypeOfAccessRightAssignmentRef ref="FR:LineListExclusion" />
+											<ValidityParameterGroupingType>OR</ValidityParameterGroupingType>
+											<validityParameters>
+												<LineRef ref="exemple:Line:01" />
+												<GroupOfLinesRef ref="exemple:GroupOfLines:02" />
+												<NetworkRef ref="exemple:Network:01" /> 
+											</validityParameters>
+											<!-- <IncludesGroupingType>OR</IncludesGroupingType> il faut utiliser ValidityParameterGroupingType--> 
+										</GenericParameterAssignment>
+										<GenericParameterAssignment id="exemple:GenericParameterAssignment:StopsExclusion-03" version="any">
+											<IsAllowed>false</IsAllowed>
 											<TypeOfAccessRightAssignmentRef ref="FR:StopListExclusion" />
+											<ValidityParameterGroupingType>OR</ValidityParameterGroupingType>
 											<validityParameters>
 												<StopPlaceRef ref="exemple:StopPlace:01" />
 												<StopPlaceRef ref="exemple:StopPlace:02" />
 												<QuayRef ref="exemple:Quay:01" /> 
 											</validityParameters>
-											<IncludesGroupingType>OR</IncludesGroupingType> 
+											<!-- <IncludesGroupingType>OR</IncludesGroupingType> il faut utiliser ValidityParameterGroupingType--> 
 										</GenericParameterAssignment>
 									</includes>
 								</GenericParameterAssignment>
@@ -97,28 +111,30 @@
 									<includes>
 										<GenericParameterAssignment id="exemple:GenericParameterAssignment:UrbanAndInterurban-1" version="any">
 											<TypeOfAccessRightAssignmentRef ref="FR:BaseTopology" /> <!-- ou ref="FR:StopExclusionTopology" --> 
+											<!-- Inclure le contenu souhaité -->
 										</GenericParameterAssignment>
 										<GenericParameterAssignment id="exemple:GenericParameterAssignment:UrbanAndInterurban-2" version="any">
 											<!-- 1 ou plusieurs GenericParameterAssignment avec IncludesGroupingType=AND
 											pour cibler les morceaux lignes pénétrantes -->
 											<IsAllowed>true</IsAllowed>
 											<TypeOfAccessRightAssignmentRef ref="FR:PartialInterurbanTopology" />
+											<ValidityParameterGroupingType>AND</ValidityParameterGroupingType>
 											<validityParameters>
 												<!-- un seul GroupOfLines, Network ou Line pour éviter de devoir jouer avec des OR sur les lignes
 													et un AND pour appliquer un seul GroupOfSites -->
 												<GroupOfLinesRef ref="exemple:GroupOfLines:002:LOC" />
 												<GroupOfSitesRef ref="exemple:GroupOfSites:002:LOC" />
 											</validityParameters>
-											<IncludesGroupingType>AND</IncludesGroupingType> 
+											<!-- <IncludesGroupingType>AND</IncludesGroupingType> il faut utiliser ValidityParameterGroupingType -->
 										</GenericParameterAssignment>
 									</includes>
 								</GenericParameterAssignment>
 							</validityParameterAssignments>
 						</FareStructureElement>						
-						
-						
 
 
+						
+						
 					</members>
 				</GeneralFrame>
 			</frames>
