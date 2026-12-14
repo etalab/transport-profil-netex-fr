@@ -49,7 +49,7 @@ mentionnées dans l’annexe du règlement.
 Il sera donc nécessaire de fournir au moins ces données pour être conforme au
 cadre réglementaire.
 
-Cependant, certaines données peuvent être exigées par le règlement <span lang="en">MMTIS</span> si
+Cependant, il est rappelé que le règlement <span lang="en">MMTIS</span> exige
 celles-ci sont disponibles dans les SI, même si elles sont considérées comme
 facultatives dans ce profil. Dans ce cas, il est recommandé de les fournir. En
 cas de doute, se référer au règlement et notamment à son annexe pour connaître
