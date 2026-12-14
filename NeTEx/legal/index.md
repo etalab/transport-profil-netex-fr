@@ -154,14 +154,11 @@ même s’ils sont complexes), alors, il y a lieu que cette sélection couvre:
 
 - Les abonnements et le ou les titres unitaires les plus utilisés,
   l’ensemble devant représenter au moins 80% des validations.
-
 - Ainsi que les tarifs sociaux et ceux dédiés aux accompagnateurs de
   personnes handicapées.
-
 - Les titres restants pourront être décrits de façon plus succincte,
-  comme indiqué en 6.12, et illustré en B.2 et B.3 en utilisant des
-  « Notices » en lieu et place d’une description structurée et détaillée
-  des droits d’accès et paramètres d’utilisation.
+en utilisant des « Notices » en lieu et place d’une description structurée
+et détaillée des droits d’accès et paramètres d’utilisation.
 
 Concernant les parkings :
 
