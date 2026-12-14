@@ -2170,7 +2170,7 @@ Le service **SIRI-FM (Facility Monitoring)** permet de transmettre l’état d�
 
 ## Alerte sur le service
 
-Le service **SIRI-SX (Situation Exchange)** permet de diffuser les alertes affectant le service.
+Le service **SIRI-SX (Situation Exchange)** permet de diffuser les alertes affectant le service (Perturbation sur un trajet, retard, annulation par exemple)
 
 ## Véhicule hors station (free-floating)
 
