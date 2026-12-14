@@ -65,7 +65,7 @@ parties du profil France, mais pas dans ce tableau.
 De plus, les noms des catégories du règlement <span lang="en">MMTIS</span> ont été conservés dans la
 langue originale du document (l’anglais) pour éviter tout risque de confusion.
 Pour la même raison, les noms des concepts concernés sont ceux de la version
-originale de Transmodel.
+originale de Transmodel et NeTEx.
 
 Pour certaines catégories de données, il peut arriver que les concepts
 correspondants soient multiples, mais aussi qu’ils soient différents suivant le
