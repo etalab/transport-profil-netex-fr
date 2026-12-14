@@ -79,7 +79,15 @@ Le découpage en *<span lang="en">Level of Service</span>* (niveau) utilisé par
 été repris ici car il a notamment une incidence sur le calendrier
 d'ouverture des données de mobilité multimodales.
 
-Les différents concepts présentés ne sont bien sûr pas détaillés dans ce
+Les différents concepts présentés ne sont pas détaillés dans ce tableau,
+mais dans les différentes parties du profil France. C’est aussi dans la description du profil
+qu’on trouvera les détails concernant les attributs (obligatoire/facultatif,
+règles de remplissage, codification, etc.). 
+Pour les attributs facultatifs, on conserve la règle suivante : 
+- si l'information existe, elle doit être fournie,
+- si l'information n'existe pas, elle doit uniquement être créée (collectée)
+lorsqu'elle est imposée par le cadre réglementaire (ex. données d'accessibilité, 
+pour lesquelles la LOM impose également la collecte).
 tableau, mais dans le profil lui-même. C’est aussi dans la description du profil
 que l’on trouvera les détails concernant les attributs (obligatoire/facultatif,
 règles de remplissage, codification, etc.). Pour ce qui est des attributs
