@@ -77,7 +77,7 @@ catégorie.
 
 Le découpage en *<span lang="en">Level of Service</span>* (niveau) utilisé par le règlement européen a
 été repris ici car il a notamment une incidence sur le calendrier
-disposition de la donnée.
+d'ouverture des données de mobilité multimodales.
 
 Les différents concepts présentés ne sont bien sûr pas détaillés dans ce
 tableau, mais dans le profil lui-même. C’est aussi dans la description du profil
