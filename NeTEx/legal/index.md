@@ -51,7 +51,7 @@ cadre réglementaire.
 
 Cependant, il est rappelé que le règlement <span lang="en">MMTIS</span> exige
 l'ouverture des données disponibles dans les Systèmes d'Informations (SI)
-facultatives dans ce profil. Dans ce cas, il est recommandé de les fournir. En
+si elles correspondent aux catégories de données listées dans l'Annexe
 cas de doute, se référer au règlement et notamment à son annexe pour connaître
 les catégories de données à ouvrir.
 
