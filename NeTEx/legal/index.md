@@ -88,7 +88,6 @@ Pour les attributs facultatifs, on conserve la règle suivante :
 - si l'information n'existe pas, elle doit uniquement être créée (collectée)
 lorsqu'elle est imposée par le cadre réglementaire (ex. données d'accessibilité, 
 pour lesquelles la LOM impose également la collecte).
-n’est pas disponible, à l'exception de données d'accessibilité, pour lesquelles
 la LOM impose également la collecte).
 
 ## Correspondance avec les concepts relatifs à la Règlementation Européenne
