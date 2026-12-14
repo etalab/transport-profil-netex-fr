@@ -76,7 +76,7 @@ si elles sont utiles, ne sont pas indispensables pour répondre à cette
 catégorie.
 
 Le découpage en *<span lang="en">Level of Service</span>* (niveau) utilisé par le règlement européen a
-été repris ici car il a notamment une incidence sur le calendrier de mise à
+été repris ici car il a notamment une incidence sur le calendrier
 disposition de la donnée.
 
 Les différents concepts présentés ne sont bien sûr pas détaillés dans ce
