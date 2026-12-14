@@ -3467,7 +3467,7 @@ Exemple de modélisation recommandée pour un escalier dans le cadre du profil :
 </SitePathLink>
 ```
 
-Le dossier d'exemples annexé au profil propose quelques exemples plus détaillés.
+Quelques exemples plus détaillés se trouvent dans le [répertoire GitHub du profil France](https://github.com/etalab/transport-profil-netex-fr).
 
 <div class="table-title">EscalatorEquipment (escalator) – Élément</div>
 
