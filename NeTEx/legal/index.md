@@ -31,7 +31,7 @@ obligatoires:
   121-24 du code de la voirie routière.
 - Les exigences techniques en matière d’accessibilité de la voirie, des espaces
   publics et des équipements associés (arrêts de bus, information voyageur…) à
-  respecter sont listées dans l’arrêté du 15 janvier 2007 (modifié) relatif
+  respecter sont listées dans l’arrêté du 15 janvier 2007 (modifié) relatif à
   l'accessibilité de la voirie et des espaces publics.
 - Pour les établissements recevant du public et les équipements de type
   sanitaires, l’ensemble des exigences techniques à respecter est listée dans
