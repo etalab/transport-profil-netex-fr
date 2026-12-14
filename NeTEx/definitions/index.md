@@ -144,10 +144,6 @@ donnée.
 Emplacement au sein d’une ZONE D’EMBARQUEMENT à partir de laquelle un passager
 pourra embarquer, ou vers laquelle il débarquera d’un VÉHICULE
 
-Note : cet objet n’a pas été retenu dans le Modèle d’Arrêt Partagé, mais
-il s’y raccroche directement et est donc à considérer comme une
-extension du Modèle d’Arrêt Partagé.
-
 → Partie Réseaux
 
 → Partie Arrêts
