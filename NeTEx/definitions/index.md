@@ -68,7 +68,7 @@ un LIEU D'ARRÊT, un COMPOSANT DE LIEU D'ARRÊT, etc.). L'accessibilité est
 décrite par des LIMITES D'ACCESSIBILITÉ et / ou un ensemble de d’APTITUDEs pour
 l’accessibilité.
 
-→ Partie éléments communs
+→ Partie Éléments communs
 
 → Partie Accessibilité
 
@@ -112,7 +112,7 @@ Adresse d'un lieu (postale et/ou sur voirie)
 
 Nom alternatif pour un objet.
 
-→ Partie éléments communs
+→ Partie Éléments communs
 
 ## **<span lang="en">AMOUNT OF PRICE UNIT</span>** (MONTANT D’UNITÉS TARIFAIRE)
 
@@ -270,7 +270,7 @@ etc.).
 
 → Partie Réseaux
 
-→ Partie éléments communs
+→ Partie Éléments communs
 
 ## **<span lang="en">CONTROL CENTRE</span>** (CENTRE DE CONTROL)
 
@@ -285,7 +285,7 @@ Un voyage complet opéré par un train couplé, composé de deux COURSES, ou
 plus, restant couplées tout au long d’un PARCOURS. Une COURSE COUPLÉE
 peut être considérée comme une simple COURSE.
 
-→ Partie horaires
+→ Partie Horaires
 
 ## **<span lang="en">CROSSING EQUIPMENT</span>** (ÉQUIPEMENT DE CROISEMENT)
 
@@ -317,7 +317,7 @@ La SOURCE DE DONNEES identifie le système qui a produit la donnée. La
 connaissance de la SOURCE DE DONNÉES est particulièrement utile dans le
 contexte de l'interopérabilité des systèmes d'information.
 
-→ Partie éléments communs
+→ Partie Éléments communs
 
 ## **<span lang="en">DATED PASSING TIME</span>** (HEURE DE PASSAGE DATÉE)
 
@@ -325,7 +325,7 @@ HEURE DE PASSAGE pour un JOUR D'EXPLOITATION donné. Cet objet restera
 abstrait dans le contexte de ce profil et ne sera utiliséutilisé qu’au
 travers de sa spécialisation en HEURE DE PASSAGE COMMANDÉE.
 
-→ Partie horaires
+→ Partie Horaires
 
 ## **<span lang="en">DATED VEHICLE JOURNEY</span>** (COURSE DATÉE)
 
@@ -335,7 +335,7 @@ par le personnel de contrôle. Cet objet restera abstrait dans le
 contexte de ce profil et ne sera utilisé qu’au travers de sa
 spécialisation en COURSE DATÉE NORMALE.
 
-→ Partie horaires
+→ Partie Horaires
 
 ## **<span lang="en">DEAD RUN</span>** (HAUT LE PIED)
 
@@ -344,7 +344,7 @@ retour dépôt, jonction entre ligne, etc.).
 
 → Partie Réseaux
 
-→ Partie horaires
+→ Partie Horaires
 
 ## **<span lang="en">DEFAULT CONNECTION</span>** (CORRESPONDACE PAR DEFAUT)
 
@@ -363,7 +363,7 @@ correspondance bus vers train peut être différente de train vers bus).
 Paramètre définissant la durée acceptable (maximum autorisée et objectif
 de durée standard) pour une correspondance entre deux POINTS D'ARRÊT.
 
-→ Partie horaires
+→ Partie Horaires
 
 ## **<span lang="en">DELIVERY VARIANT</span>** (VARIANTE DE DIFFUSION)
 
@@ -372,7 +372,7 @@ de durée standard) pour une correspondance entre deux POINTS D'ARRÊT.
 Variante d'une NOTE pour une utilisation sur un média spécifique (texte
 lu, imprimé, etc.).
 
-→ Partie éléments communs
+→ Partie Éléments communs
 
 ## **<span lang="en">DESTINATION DISPLAY</span>** (DESTINATION AFFICHÉE)
 
@@ -472,7 +472,7 @@ versions. Quand des données de sources différentes coexistent dans un
 système (multimodal ou multi-opérateur), une ENTITÉ doit être associée à
 un SYSTÈME DE DONNÉES particulier qui l'a définie.
 
-→ Partie éléments communs
+→ Partie Éléments communs
 
 ## **<span lang="en">ENTITY IN VERSION</span>** (ENTITÉ PAR VERSION)
 
@@ -480,7 +480,7 @@ un SYSTÈME DE DONNÉES particulier qui l'a définie.
 
 Les ENTITÉs associées à une VERSION spécifique.
 
-→ Partie éléments communs
+→ Partie Éléments communs
 
 ## **<span lang="en">ENTRANCE</span>** (ACCÈS DE SITE)
 
@@ -694,7 +694,7 @@ ordre prédéfini ou non.
 Propriété supplémentaire d'un service permettant de caractériser sa
 flexibilité. Un service peut n'être que partiellement flexible.
 
-→ Partie horaires
+→ Partie Horaires
 
 ## **<span lang="en">FLEXIBLE STOP PLACE</span>** (LIEU D’ARRÊT FLEXIBLE)
 
@@ -777,7 +777,7 @@ associer un PRIX).
 Un regroupement d'ENTITÉs, connu souvent des usagers par un nom
 spécifique ou un numéro.
 
-→ Partie éléments communs
+→ Partie Éléments communs
 
 ## **<span lang="en">GROUP OF LINES</span>** (GROUPE DE LIGNES)
 
@@ -829,7 +829,7 @@ direction, d'une ligne, etc.
 Intervalle temporel caractérisant un GROUPE DE COURSE À INTERVALLE (par
 exemple toutes les 10 minutes ou toutes les 4 à 6 minutes).
 
-→ Partie horaires
+→ Partie Horaires
 
 ## **<span lang="en">HEADWAY JOURNEY GROUP</span>** (GROUPE DE COURSES EN FRÉQUENCE)
 
@@ -839,7 +839,7 @@ séparés d'un intervalle temporel fixe au sein d'un créneau horaire donné
 est particulièrement utile dans le cadre de l'information voyageur. Le
 créneau horaire est exprimé par l'objet TIME BAND.
 
-→ Partie horaires
+→ Partie Horaires
 
 ## **<span lang="en">HIRE SERVICE</span>** (SERVICE DE LOCATION)
 
@@ -861,7 +861,7 @@ voitures).
 Une possibilité théorique de correspondance entre courses intervenant à
 un seul POINT D'ARRÊT ou entre différents POINTs D'ARRÊT.
 
-→ Partie horaires
+→ Partie Horaires
 
 ## **<span lang="en">JOURNEY FREQUENCY GROUP</span>** (GROUPE DE COURSES EN FRÉQUENCE)
 
@@ -869,7 +869,7 @@ Définit un groupe de COURSEs afin de leur attribuer un comportement
 particulier comme un service en fréquence ou un service cadencé (passe
 toutes les heures ..h10, ..h25 et ..h45 par exemple).
 
-→ Partie horaires
+→ Partie Horaires
 
 ## **<span lang="en">JOURNEY PART</span>** (PARTIE DE COURSE)
 
@@ -877,14 +877,14 @@ Une partie d'une COURSE créée dans un but fonctionnel spécifique,
 notamment dans les situations lors de couplage ou de séparation de
 véhicule.
 
-→ Partie horaires
+→ Partie Horaires
 
 ## **<span lang="en">JOURNEY PART COUPLE</span>** (COUPLE DE PARTIES DE COURSE)
 
 Deux PARTIEs DE COURSEs de différentes COURSES effectuées simultanément
 par un train constitué par le couplage de plusieurs véhicules ou rames.
 
-→ Partie horaires
+→ Partie Horaires
 
 ## **<span lang="en">JOURNEY PATTERN</span>** (PARCOURS)
 
@@ -926,7 +926,7 @@ Un objet défini dans l'espace, orienté et de dimension 1, utilisé pour
 décrire la structure du réseau, définissant la connexion entre deux
 POINTs.
 
-→ Partie éléments communs
+→ Partie Éléments communs
 
 ## **<span lang="en">LINK SEQUENCE</span>** (SUITE DE TRONÇON)
 
@@ -937,7 +937,7 @@ le réseau.
 
 → Partie Arrêts
 
-→ Partie éléments communs
+→ Partie Éléments communs
 
 ## **<span lang="en">LOCAL SERVICE</span>** (SERVICE LOCAL)
 
@@ -1078,7 +1078,7 @@ Un type de PARAMÈTRE DE VALIDITÉ lié à la structure du réseau.
 Une COURSE DATÉE correspondant à la planification du parcours des
 véhicules.
 
-→ Partie horaires
+→ Partie Horaires
 
 ## **<span lang="en">NOTICE</span>** (NOTE)
 
@@ -1088,7 +1088,7 @@ Un texte à vocation informationnelle, en général concernant des
 exceptions d'utilisation (sans que cela ne soit une limitation), et
 rattaché à une LIGNE, un PARCOURS, etc.
 
-→ Partie éléments communs
+→ Partie Éléments communs
 
 ## **<span lang="en">NOTICE ASSIGNEMENT</span>** (AFFECTATION DE NOTE)
 
@@ -1098,7 +1098,7 @@ Affectation d'une NOTE à un objet pour signaler une exception sur une
 COURSE, un PARCOURS. L'AFFECTATION DE NOTE permet de préciser les points
 ou les sections d'un parcours concerné par la NOTE
 
-→ Partie éléments communs
+→ Partie Éléments communs
 
 ## **<span lang="en">ONBOARD STAY</span>** (SÉJOUR À BORD)
 
@@ -1119,7 +1119,7 @@ Entreprise offrant des services de transport public.
 
 Une instance légale impliquée dans certains aspects du transport public.
 
-→ Partie éléments communs
+→ Partie Éléments communs
 
 ## **<span lang="en">ORGANISATIONAL VALIDITY PARAMETERS</span>** (PARAMETRES DE VALIDITÉ ORGANISATIONELS)
 
@@ -1232,7 +1232,7 @@ Données temporelles concernant le passage des véhicules de transport
 public à un POINT particulier (par exemple heure d'arrivée, heure de
 départ, temps d'attente).
 
-→ Partie horaires
+→ Partie Horaires
 
 ## **<span lang="en">PATH JUNCTION</span>** (NŒUD DE CHEMINEMENT)
 
@@ -1337,7 +1337,7 @@ Un nœud de dimension 0 servant à la description spatiale du réseau. Les
 POINTs peuvent être localisés par la LOCALISATION dans un SYSTÈME DE
 LOCALISATION donné.
 
-→ Partie éléments communs
+→ Partie Éléments communs
 
 ## **<span lang="en">POINT IN JOURNEY PATTERN</span>** (POINT SUR PARCOURS)
 
@@ -1419,7 +1419,7 @@ Un but fonctionnel pour lequel des GROUPEMENTs d'éléments sont définis.
 La FINALITÉ DE GROUPEMENT peut être limitée à un ou plusieurs types d'un
 objet donné.
 
-→ Partie éléments communs
+→ Partie Éléments communs
 
 ## **<span lang="en">QUALITY STRUCTURE FACTOR</span>** (FACTEUR QUALITATIF)
 
@@ -1499,7 +1499,7 @@ sous-organisation) vis-à-vis des responsabilités à assurer concernant
 une donnée spécifique (comme la propriété, la planification, etc.) et de
 la gestion de cette donnée (diffusion, mise à jour, etc.).
 
-→ Partie éléments communs
+→ Partie Éléments communs
 
 ## **<span lang="en">RETAIL SERVICE</span>** (SERVICE DE DÉTAIL)
 
@@ -1514,7 +1514,7 @@ départ toutes les heures (passe toutes les heures ..h10, ..h25 et ..h45
 par exemple) et ce dans un créneau horaire donnée. Le créneau horaire
 est exprimé par l'objet TIME BAND sur le schéma.
 
-→ Partie horaires
+→ Partie Horaires
 
 ## **<span lang="en">ROAD ADDRESS</span>** (ADRESSE SUR VOIRIE)
 
@@ -1725,14 +1725,14 @@ un service uniquement (ou pour une COURSE ou une COURSE COMMERCIALE).
 Une COURSE transportant des passagers prévus pour un JOUR TYPE donné. Le
 déroulement est en principe défini par le PARCOURS COMMERCIAL.
 
-→ Partie horaires
+→ Partie Horaires
 
 ## **<span lang="en">SERVICE JOURNEY INTERCHANGE</span>** (CORRESPONDANCE DE COURSES COMMERCIALES)
 
 Une possibilité théorique de correspondance entre COURSEs COMMERCIALEs
 intervenant à un seul POINT D'ARRÊT ou entre différents POINTs D'ARRÊT.
 
-→ Partie horaires
+→ Partie Horaires
 
 ## **<span lang="en">SERVICE JOURNEY PATTERN</span>** (PARCOURS COMMERCIAL)
 
@@ -1924,7 +1924,7 @@ Le SOUS MODE est un complément d'information au MODE DE TRANSPORT,
 permettant généralement de caractériser le type d'exploitation (par
 exemple "bus interurbain" dans le cas d'un MODE DE TRANSPORT "bus").
 
-→ Partie éléments communs
+→ Partie Éléments communs
 
 ## **<span lang="en">SUBMODE</span>** (SOUS-MODE)
 
@@ -1974,7 +1974,7 @@ l'adaptation des HEUREs DE PASSAGE DATÉEs faite en exploitation pour
 prendre en compte les changements de condition d'exploitation en amont
 du départ du véhicule (travaux, etc.).
 
-→ Partie horaires
+→ Partie Horaires
 
 ## **<span lang="en">TARIFF</span>** (TARIF)
 
@@ -2001,7 +2001,7 @@ système de comptage de zones ou de matrice de zones.
 
 COURSE DE RÉFÉRENCE transportant des voyageurs.
 
-→ Partie horaires
+→ Partie Horaires
 
 ## **<span lang="en">TEMPLATE VEHICLE JOURNEY</span>** (COURSE DE RÉFÉRENCE)
 
@@ -2009,7 +2009,7 @@ COURSE modèle dont l'occurrence a été spécifiée au sein d'un GROUPE DE
 COURSE À INTERVALLE ou d'un GROUPE DE COURSE CADENCÉ; elle peut donc
 représenter un grand nombre de COURSEs.
 
-→ Partie horaires
+→ Partie Horaires
 
 ## **<span lang="en">TEMPORAL VALIDITY PARAMETERS</span>** (PARAMÈTRES DE VALIDITÉ TEMPORELS)
 
@@ -2091,7 +2091,7 @@ franchissement, mais que cette heure de passage est constituée de
 l’heure de d’arrivée et de départ ainsi que d’informations associées
 (quai, marges d’erreur, etc.).
 
-→ Partie horaires
+→ Partie Horaires
 
 ## **<span lang="en">TIMING LINK</span>** (TRONÇON HORAIRE)
 
@@ -2139,13 +2139,13 @@ Un véhicule composé d'ÉLÉMENTs DE TRAIN dans un certain ordre,
 c'est-à-dire de voitures reliées et tirées par une locomotive ou une des
 voitures.
 
-→ Partie horaires
+→ Partie Horaires
 
 ## **<span lang="en">TRAIN COMPONENT</span>** (COMPOSANT DE TRAIN)
 
 La position d'un ÉLÉMENT DE TRAIN dans un TRAIN.
 
-→ Partie horaires
+→ Partie Horaires
 
 ## **<span lang="en">TRAIN COMPONENT LABEL ASSIGNMENT</span>** (AFFECTION DE LABEL DE VOITURE)
 
@@ -2155,19 +2155,19 @@ libellé de la voiture (tel qu’indiqué sur la réservation du voyageur).
 Ce libellé ne dépend pas que du type de TRAIN mais aussi de la COURSE à
 laquelle il est affecté.
 
-→ Partie horaires
+→ Partie Horaires
 
 ## **<span lang="en">TRAIN ELEMENT</span>** (ÉLÉMENT DE TRAIN)
 
 Une composante élémentaire d'un TRAIN (par exemple voiture, locomotive).
 
-→ Partie horaires
+→ Partie Horaires
 
 ## **<span lang="en">TRAIN IN COMPOUND TRAIN</span>** (TRAIN DANS UN TRAIN COMPOSÉ)
 
 La position d'un TRAIN dans un TRAIN COMPOSÉ.
 
-→ Partie horaires
+→ Partie Horaires
 
 ## **<span lang="en">TRAIN NUMBER</span>** (NUMÉRO DE TRAIN)
 
@@ -2176,7 +2176,7 @@ PARTIE DE COURSE, lorsqu'elles sont réalisées par des TRAINs ou des
 TRAINs COMPOSÉs, pour répondre à un objectif fonctionnel (d'information
 des passagers, suivi des opérations, etc).
 
-→ Partie horaires
+→ Partie Horaires
 
 ## **<span lang="en">TRAIN STOP ASSIGNMENT</span>** (AFFECTATION D’ARRÊT DE TRAIN)
 
@@ -2255,7 +2255,7 @@ Classification de PRODUIT TARIFAIRE.
 
 Classification classification des services flexibles.
 
-→ Partie horaires
+→ Partie Horaires
 
 ## **<span lang="en">TYPE OF GENDER LIMITATION</span>** (SERVICE DE LIMITATION DE SEXE)
 
@@ -2373,7 +2373,7 @@ paramètre (ex : une certaine date, un certain événement déclencheur,
 etc.) et de son type d’application (Ex : « pour », « depuis »,
 « jusqu’à », etc.).
 
-→ Partie éléments communs
+→ Partie Éléments communs
 
 ## **<span lang="en">VALIDITY PARAMETER ASSIGNMENT</span>** (AFFECTATION DE PARAMÈTRES DE VALIDITÉ)
 
@@ -2390,7 +2390,7 @@ composants) ou à une OFFRE À LA VENTE.
 Un événement extérieur définissant une CONDITION DE VALIDITÉ. Par
 exemple : crue exceptionnelle, mauvais temps, route barrée pour travaux.
 
-→ Partie éléments communs
+→ Partie Éléments communs
 
 ## **<span lang="en">VEHICLE ACCESS EQUIPMENT</span>** (ÉQUIPEMENT D'ACCÈS AU VÉHICULE)
 
@@ -2416,7 +2416,7 @@ ITINÉRAIRE. La COURSE est donc l'instanciation d'un PARCOURS donné,
 auquel on va attribuer des heures de passage aux arrêts et des jours
 d'application.
 
-→ Partie horaires
+→ Partie Horaires
 
 ## **<span lang="en">VEHICLE MODE</span>** (MODE DE TRANSPORT)
 
@@ -2428,7 +2428,7 @@ ferry, bateau, etc.).
 
 → Partie Arrêts
 
-→ Partie éléments communs
+→ Partie Éléments communs
 
 → Partie Réseaux
 
@@ -2438,7 +2438,7 @@ Une classification des véhicules de transport public d'un même TYPE DE
 VÉHICULE, par exemple suivant les spécifications relatives aux
 équipements ou à la génération du modèle.
 
-→ Partie horaires
+→ Partie Horaires
 
 ## **<span lang="en">VEHICLE TYPE</span>** (TYPE DE VEHICULE)
 
@@ -2447,7 +2447,7 @@ spécifications de la planification des horaires en tenant compte du mode
 de transport et de la capacité requise (par exemple bus standard, bus à
 étage, …).
 
-→ Partie horaires
+→ Partie Horaires
 
 ## **<span lang="en">VERSION</span>** (VERSION)
 
@@ -2458,7 +2458,7 @@ mêmes CONDITIONs DE VALIDITÉ. Une version appartient à un seul CADRE DE
 VERSIONS et est caractérisée par un unique TYPE DE VERSION, par exemple
 VERSION du réseau pour la ligne 12 à partir du 01-01-2000.
 
-→ Partie éléments communs
+→ Partie Éléments communs
 
 ## **<span lang="en">VIA</span>** (VIA)
 
@@ -2500,4 +2500,4 @@ Espace de dimension 2 (surface) au sein de la zone de couverture d'un
 opérateur de transport public (zone administrative, zone tarifaire, zone
 d'accès, etc.).
 
-→ Partie éléments communs
+→ Partie Éléments communs
