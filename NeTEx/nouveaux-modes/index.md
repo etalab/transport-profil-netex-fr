@@ -1896,7 +1896,7 @@ Figure 14 : Réservation - MC
 
 Information relative aux méthodes de réservation d'un véhicule partagé.
 
-**_Pour plus de détail sur les valeurs autorisées se reporter à la partie Réseaus du profil France de NeTEx._**
+**_Pour plus de détail sur les valeurs autorisées se reporter à la partie Réseaux du profil France de NeTEx._**
 
 | **Classification** | **Nom** | **Type** | **Cardinalité** | **Description** |
 | --- | --- | --- | --- | --- |
