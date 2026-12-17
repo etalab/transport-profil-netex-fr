@@ -529,7 +529,7 @@ Les paragraphes suivants donnent des exemples de services aux voyageurs. Cette l
 
 ### Réservation
 
-La réservation est un service aux voyageurs (électronique ou non) dédié à la réservation d'un véhicule ou d'un trajet à une date et heure définie dans le cadre de la mobilité urbaine.
+La réservation est un service aux voyageurs (électronique ou non) dédié à la réservation d'un véhicule ou d'un trajet à une date et heure définies dans le cadre de la mobilité urbaine.
 
 ### Inscription
 
