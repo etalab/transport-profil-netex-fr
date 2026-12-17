@@ -1179,7 +1179,7 @@ La définition des zones de stationnement et de leurs emplacements est décrite 
 | ::> | ::> | ParkingArea | ::> | VEHICLE SHARING PARKING AREA hérite PARKING AREA.<br>(Voir la partie Parking du profil France pour les nombreux élément hérités) |
 | «PK» | id  | VehicleSharingParkingAreaIdType | 1:1 | Identifiant de VEHICLE SHARING PARKING AREA. |
 
-Table 13 - **PLACES DE STATIONNEMENT**
+Table 13 - **PLACES DE STATIONNEMENT POUR LES VÉHICULES PARTAGÉS**
 
 #### VEHICLE SHARING PARKING AREA (Zone de partage de véhicule)
 
