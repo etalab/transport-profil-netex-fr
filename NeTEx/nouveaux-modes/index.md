@@ -664,7 +664,7 @@ Certains types de véhicules nécessitent des emplacements adaptés à leur type
 
 Plusieurs modèles de paiement existent pour ce service :
 
-- Service par abonnement donnant droit à un nombre d'utilisations et un kilométrage convenus ;
+- Service par abonnement donnant droit à un nombre d'utilisations et à un kilométrage convenus ;
 - Paiement au kilomètre, avec facturation basée sur les kilomètres parcourus ;
 - Paiement au temps d'utilisation, facturant la durée pendant laquelle le véhicule est utilisé et indisponible pour d'autres ;
 - Ou une combinaison des deux (temps et distance).
