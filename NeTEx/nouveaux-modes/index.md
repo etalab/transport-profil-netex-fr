@@ -1501,7 +1501,7 @@ Valeurs autorisées pour **_FuelType_** (_FuelTypeEnum_).
 | battery | Batterie |
 | biodiesel | Biodiesel. |
 | _diesel_ | Diesel |
-| dieselBatteryHybrid | Hybride Diesel & Batteried |
+| dieselBatteryHybrid | Hybride Diesel & Batterie |
 | electricContact | Electrique nécessitant un contact avec un cable ou un rail. |
 | ethanol | Ethanol |
 | hydrogen | Hydrogène. |
