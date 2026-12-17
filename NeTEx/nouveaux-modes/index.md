@@ -758,7 +758,7 @@ Les mécanismes de mise en relation des trajets peuvent être très simples (cor
 
 #### Paiement
 
-Se reporter à la partoe Tarifs du profil France de NeTEx pour disposer des informations relatives à la représentation des données tarifaires en NeTEx.
+Se reporter à la partie Tarifs du profil France de NeTEx pour disposer des informations relatives à la représentation des données tarifaires en NeTEx.
 
 Les services de covoiturage intègrent un mécanisme de paiement sécurisé, jouant le rôle d’intermédiaire entre le conducteur et le voyageur. Les moyens de paiement les plus courants, tels que la carte de crédit, PayPal, le virement bancaire (pour les conducteurs), etc., sont généralement acceptés.
 
