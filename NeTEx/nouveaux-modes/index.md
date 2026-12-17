@@ -525,7 +525,7 @@ Cette activité consiste à fournir des informations sur les lieux où la répar
 
 ## Services aux voyageurs
 
-Les paragraphes suivantes donnent des exemples de services aux voyageurs. Cette liste n'est pas exhaustive, mais fournit des exemples typiques rencontrés dans le contexte des nouveaux modes. Par exemple, les fonctions d'aide au voyage comme la planification d'itinéraire ne sont pas décrites ici, car elles sont largement couvertes par les normes liées aux modes conventionnels.
+Les paragraphes suivants donnent des exemples de services aux voyageurs. Cette liste n'est pas exhaustive, mais fournit des exemples typiques rencontrés dans le contexte des nouveaux modes. Par exemple, les fonctions d'aide au voyage comme la planification d'itinéraire ne sont pas décrites ici, car elles sont largement couvertes par les normes liées aux modes conventionnels.
 
 ### Réservation
 
