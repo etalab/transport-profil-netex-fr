@@ -1183,7 +1183,7 @@ Table 13 - **PLACES DE STATIONNEMENT POUR LES VÉHICULES PARTAGÉS**
 
 #### VEHICLE SHARING PARKING AREA (Zone de partage de véhicule)
 
-La VEHICLE SHARING PARKING AREA n'a pas d'attribut supplémentaire par rapport à une PARKING AREA (voir Profil Parking): c'est une une spécialisation qui a pour vocation de réserver la zone de parking au partage de vehicules.
+La VEHICLE SHARING PARKING AREA n'a pas d'attribut supplémentaire par rapport à une PARKING AREA (voir partie Parking du profil France) : c'est une une spécialisation qui a pour vocation de réserver la zone de parking au partage de vehicules.
 
 Il est aussi possible affecter certains place d'un parking classique à un service de partage de véhicule, sans pour autant que toute la zone lui soit attribuée. L'affectation d'une place (PARKING BAY) se fait alors parun un VEHICLE SHARING PLACE ASSIGNMENT.
 
