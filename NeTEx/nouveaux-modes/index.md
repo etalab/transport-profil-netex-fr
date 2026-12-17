@@ -1295,7 +1295,7 @@ Un lieu où véhicules et passagers se rencontrent pour changer de mode de trans
 | «FK» | **_TopographicPlaceRef_** | _TopographicPlaceRef_ | 0:1 | Reference à un TOPOGRAPHIC PLACE. |
 | «FK» | **_SiteElementRef_** | _SiteElementRef_ | 0:1 | Référence à un SITE ELEMENT, tel que PARKING, PARKING AREA, PARKING BAP, STOP PLACE, QUAY, POINT OF INTEREST, etc. |
 
-Table 19 — VehicleMeetingPlace — élément
+Table 19 — VehicleMeetingPlace — Élément
 
 #### Vehicle Pooling Meeting Place (Lieu de rendez-vous)
 
