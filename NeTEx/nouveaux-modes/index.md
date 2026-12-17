@@ -845,7 +845,7 @@ Les conducteurs peuvent évaluer les voyageurs, tout comme les voyageurs peuvent
 
 Le covoiturage peut bénéficier d’une priorité pour l’utilisation des voies de transport public ou d’une priorité aux feux de circulation, avec l’autorisation des autorités locales de gestion du trafic. Une information par signalisation sur ces priorités est nécessaire, ainsi qu’un moyen robuste de déterminer quels véhicules pratiquent effectivement le covoiturage à un instant donné.
 
-Ces capacités ne sont pas intégrées au profil France Nouveaux Modes, des travaux sont en cours sur la modelisations des infrastructures cyclables par ailleurs.
+Ces capacités ne sont pas intégrées à la partie Modes alternatifs du profil France de NeTEx, des travaux sont en cours sur la modelisations des infrastructures cyclables par ailleurs.
 
 # Modèle de données
 
