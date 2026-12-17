@@ -359,7 +359,7 @@ Un inconvénient de l'héritage est que si l'on veut comprendre les propriétés
 
 Un certain nombre de classes ont des sous-composants qui constituent leur définition. Celles-ci fournissent des détails auxiliaires (par exemple, AlternativeText, AlternativeName, TrainComponent) et sont signalées dans les en-têtes par le suffixe « _(objet inclus)_ ».
 
-## Les éléments non définis dans l'offre des service (réseau et horaires)
+## Les éléments non définis dans l'offre des services (réseau et horaires)
 
 Sans objet
 
