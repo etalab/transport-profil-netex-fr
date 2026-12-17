@@ -1585,7 +1585,7 @@ Valeurs autorisées pour un permis d'utilisation (_LicenceRequirementsEnum_).
 | **Value** | **Description** |
 | --- | --- |
 | _full_ | _Permis nécessaire_ |
-| _provisional_ | _Requires at least a provisional licence_ |
+| _provisional_ | _Nécessite au minimum un permis de conduire provisoire._ |
 | _additional_ | _Requires additional vehicle category licence._ |
 | _none_ | _Aucun permis requis_ |
 
