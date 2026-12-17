@@ -1487,7 +1487,7 @@ Table 23 -TransportTypePropertiesGroup
 | combustion | Thermique de tout type |
 | hybrid | Hybride Electrique / Thermique |
 | human | Humaine (Pédalage) |
-| electricAssist | Assistance Electrique (velo / Trotinette) |
+| electricAssist | Assistance Electrique (Vélo / Trotinette) |
 | other | Autres |
 
 Table 24 -PropulsionType - Valeurs
