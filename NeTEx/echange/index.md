@@ -100,6 +100,19 @@ id=era:4501234345
 |                    | ***Description*** | *xsd:string*  | 0:1             | Description du CODESPACE.  |
 
 
+Le CODESPACE peut également permettre de référencer un jeu de données, par exemple en
+décrivant un jeu de données OSM comme ci-dessous
+
+```
+<Codespace id="*osm*">
+<Xmlns>*osm*</Xmlns>
+<XmlnsUrl>*http://planet.openstreetmap.org/planet/2014/*</XmlnsUrl>
+<Description>Open Street Map through Planet OSM</Description>
+</Codespace>
+```
+
+Une référence à un objet OSM pourra alors avoir la forme `ref=osm:4701234567`.
+
 ### Codification des identifiants
 
 <span class="hl">L’objectif d’une codification étant de s’assurer de
@@ -267,70 +280,50 @@ codification ci-dessus ne s’applique plus.</span>
 
 ## Version des objets et références
 
-NeTEx propose une gestion des versions des
-objets (voir ***EntityInVersion*** et tous les attributs associés) et
-met aussi met en place un mécanisme de contrôle d'unicité des
-identifiants utilisant également cette notion de version.
+NeTEx gère des versions d'objets (voir ***EntityInVersion***) et permet de contrôler
+l'unicité des identifiants : un jeu de données ne peut pas contenir deux
+objets ayant le même identifiant **et** la même version.
 
+<span class="hl">Pour que ce contrôle soit effectif, le profil impose
+les règles suivantes :</span>
 
-La contrainte d'unicité des identifiants permet de vérifier qu'au sein
-d'un jeu de données, on n'a pas deux objets portant le même identifiant
-ET la même version (pour deux objets de même type ou de types
-différents). Cette vérification d'unicité impose qu'un attribut
-***version*** soit présent (dans le cas contraire une erreur sera
-signalée): si l'on ne dispose pas de versionnage des objets, il suffira
-d'indiquer ***version="any***"(par convention).
+| **Cas**                                   | **Attribut**     | **Obligation**                                                         |
+|-------------------------------------------|------------------|------------------------------------------------------------------------|
+| Objet                                     | ***version***    | <span class="hl">Obligatoire</span> (`"any"` si pas de versionnage)    |
+| Référence à un objet du même document XML | ***version***    | <span class="hl">Obligatoire</span> (`"any"` possible)                 |
+| Référence à un objet externe              | ***versionRef*** | Facultatif (recommandé, `"any"` si la version est inconnue ou inutile) |
 
-
-<span class="hl">De façon à systématiquement activer ce contrôle de
-cohérence, le profil rend obligatoire de toujours mettre une version
-associée aux identifiants, en offrant toutefois la convention
-d'utilisation du "</span>***<span class="hl">any</span>***<span
-class="hl">" si la version est indéfinie ou indifférente. De même, dans
-un souci de qualité des données, il est obligatoire de faire figurer
-l'indication de version dans toutes les références (éventuellement
-positionné à "</span>***<span class="hl">any</span>***<span
-class="hl">") et ce pour tous les objets figurant dans le même document
-XML.</span>
-
-Pour les objets externes (c’est-à-dire ne figurant pas dans le même
-document XML, ou étant définis dans un référentiel), il reste utile de
-préciser le numéro de ***version***. Si l'on précise un attribut de
-**version**, la vérification produit une erreur car, par définition, un
-objet externe ne sera pas présent dans le jeu de données. <span
-class="hl">Pour pallier cette difficulté, NeTEx permet de précise le
-numéro de version en utilisant l’attribut </span>**<span
-class="hl">versionRef</span>**<span class="hl"> (et non plus
-</span>**<span class="hl">version</span>**<span class="hl">) comme
-indiqué dans l'exemple ci-dessous:</span>
+Un objet est externe s'il ne figure pas dans le même fichier XML, par exemple
+s'il est défini dans un autre fichier du jeu de données NeTEx ou d'un référentiel extèrne. Une référence externe ne doit pas porter
+l'attribut ***version***. En effet, le contrôle de cohérence chercherait l'objet
+dans le jeu de données et produirait une erreur. On utilise à la place ***versionRef*** :
 
 ```
-<TypeOfFrameRef ref="FR:TypeOfFrame:NETEX_COMMUN" versionRef="1.01:FR-NETEX_COMMUN-1.0"/>
+<StopPlaceRef ref="FR:78297:LMO:110E8400:LOC" versionRef="8.3" />
 ```
-<span class="hl">Toutefois, contrairement aux références internes, la
-précision du numéro de </span>***<span
-class="hl">versionRef</span>***<span class="hl"> n'est pas obligatoire
-pour les références externes (on pourra cependant considérer comme une
-bonne pratique de systématiquement la fournir en indiquant
-"</span>***<span class="hl">any</span>***<span class="hl">" quand
-elle n'est pas connue ou pas utile).</span>
 
-<span class="hl">De plus, pour simplifier l’utilisation de données et
-ne pas imposer de systématiquement rechercher et charger l’objet
-référencé, le profil recommande, pour les objets externes uniquement, de
-faire figurer le nom (l’information portée par sa balise
-</span>**<span class="hl">name</span>**<span class="hl"> quand il y
-en a une) en tant que contenu de la balise référence.</span>
+<span class="hl">Pour les références externes uniquement, le profil recommande
+d'indiquer le nom de l'objet (contenu de son ***Name***, s'il existe) comme
+contenu de la balise de référence. L'utilisateur n'a ainsi pas besoin de
+charger l'objet référencé.</span>
 
 ```
 <StopPlaceRef ref="FR:78297:LMO:110E8400:LOC" versionRef="8.3">Le Corbusier</StopPlaceRef>
 ```
 
-<span class="hl">Note : l’une des conclusions des point ci-dessus est
-que toute référence ne portant pas l’attribut </span>**<span
-class="hl">version</span>**<span class="hl"> correspond forcément à
-une référence vers un objet externe.</span>
+<span class="hl">Une référence sans attribut ***version*** désigne donc toujours un objet externe.</span>
 
+Dans le cas où une référence externe concerne un objet hors de l'export NeTEx (par exemple OSM),
+il peut être interessant d'indiquer des propriétés complémentaires de cet objet.
+
+<div class="table-title">Attributs pour les références externes (objet inclus)</div>
+
+| **Classification** | **Nom**              | **Type**              | **Cardinalité** | **Description** |
+|--------------------|----------------------|-----------------------|-----------------|-----------------|
+|                    | ***NameOfRefClass*** | NameOfClass           | 0:1             | Nom de la classe de l'objet référencé |
+|                    | ***created***        | *xsd:dateTime*        | 0:1             | <span class="hl">Date à laquelle la référence a été créée: ATTENTION il ne s'agit pas ici de la date de création de l'objet, mais bien de la **date à laquelle la référence a été créée**. Cela permettra, en cas d'absence de mécanisme de version, de retrouver la version de l'objet considérée (dernière version à la date du…).</span> |
+| «FK»               | versionRef           | VersionRef            | 0:1             | Version de l'objet référencé.<br><span class="hl">Si les objets n'ont pas de version, mais que le jeu de donnée en a, on utilisera celle du jeu de données en utilisant le CODESPACE en prefixe (ex: `versionRef='TeleAtlas:MapMarker_USA_v04_Data/USA_TPT_2014_09'`). </span><br><span class="hl">Le référencement de la version de l'objet n'est naturellement pas obligatoire: si elle est absente on considère qu'il s'agit de la version courante.</span> |
+| «FK»               | **ref**              | ObjectRefObjectIdType | 1:1             | Identifiant de l'objet référencé <span class="hl">précédé de son CODESPACE.</span> |
 
 ## Version du profil
 
