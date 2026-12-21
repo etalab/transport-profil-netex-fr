@@ -467,20 +467,20 @@ La Frame de type `NETEX_LIGNE_STRUCTURE` ne contient que les objets de premier n
   - SchematicMap
 
 La Frame de type `NETEX_HORAIRE` ne contient que les objets de premier niveau suivants : 
-- SERVICE JOURNEY
-- SERVICE LINK
-- FLEXIBLE SERVICE PROPERTIES
-- TEMPLATE SERVICE JOURNEY
-- HEADWAY JOURNEY GROUP
-- RHYTHMICAL JOURNEY GROUP
-- COUPLED JOURNEY
-- JOURNEY PART COUPLE
-- JOURNEY PART
-- TRAIN
-- TRAIN COMPONENT
-- COMPOUND TRAIN
-- TRAIN NUMBER
-- TRAIN COMPONENT LABEL ASSIGNMENT
+- ServiceJourney
+- ServiceLink
+- FlexibleServiceProperties
+- TemplateServiceJourney
+- HeadwayJourneyGroup
+- RhythmicalJourneyGroup
+- CoupledJourney
+- JourneyPartCouple
+- JourneyPart
+- Train
+- TrainComponent
+- CompoundTrain
+- TrainNumber
+- TrainComponentLabelAssignment
 
 Voici un exemple de cadre du fichier `line_xyz.xml` :
 ```xml
@@ -500,29 +500,29 @@ Voici un exemple de cadre du fichier `line_xyz.xml` :
             </Line>
             <!--  Partie Ligne
               Peut contenir (chaque objet contiendra ses objets sous-jacents, les éléments listés ici pourront être référencés dans les autres objets)
-              LINE 
-              DIRECTION
-              ROUTE
-              ROUTE POINT
-              POINT ON ROUTE
-              ROUTE LINK
-              FLEXIBLE LINE
-              FLEXIBLE ROUTE
+              Line 
+              Direction
+              Route
+              RoutePoint
+              PointOnRoute
+              RouteLink
+              FlexibleLine
+              FlexibleRoute
             -->
 
             <!--  Partie Reseau
-              DESTINATION DISPLAY
-              FLEXIBLE POINT PROPERTIES
-              FLEXIBLE LINK PROPERTIES
-              SERVICE JOURNEY PATTERN
-              POINT IN JOURNEY PATTERN
-              SCHEDULED STOP POINT
-              TIMING POINT
-              TRANSFER RESTRICTION
-              PASSENGER STOP ASSIGNMENT
-              FLEXIBLE STOP ASSIGNMENT
-              TRAIN STOP ASSIGNMENT
-              SCHEMATIC MAP  
+              DestinationDisplay
+              FlexiblePointProperties
+              FlexibleLinkProperties
+              ServiceJourneyPattern
+              PointInJourneyPattern
+              ScheduledStopPoint
+              TimingPoint
+              TransferRestriction
+              PassengerStopAssignment
+              FlexibleStopAssignment
+              TrainStopAssignment
+              SchematicMap  
             -->
           </members>
         </GeneralFrame>
@@ -532,20 +532,20 @@ Voici un exemple de cadre du fichier `line_xyz.xml` :
           <members>
             <!-- 
               Peut contenir
-              SERVICE JOURNEY
-              SERVICE LINK
-              FLEXIBLE SERVICE PROPERTIES
-              TEMPLATE SERVICE JOURNEY
-              HEADWAY JOURNEY GROUP
-              RHYTHMICAL JOURNEY GROUP
-              COUPLED JOURNEY
-              JOURNEY PART COUPLE
-              JOURNEY PART
-              TRAIN
-              TRAIN COMPONENT
-              COMPOUND TRAIN
-              TRAIN NUMBER
-              TRAIN COMPONENT LABEL ASSIGNMENT
+              ServiceJourney
+              ServiceLink
+              FlexibleServiceProperties
+              TemplateServiceJourney
+              HeadwayJourneyGroup
+              RhythmicalJourneyGroup
+              CoupledJourney
+              JourneyPartCouple
+              JourneyPart
+              Train
+              TrainComponent
+              CompoundTrain
+              TrainNumber
+              TrainComponentLabelAssignment
             -->
           </members>
         </GeneralFrame>
@@ -623,8 +623,8 @@ Voici un exemple de cadre du fichier `fare.xml` :
 Une GeneralFrame de type `NETEX_PARKING` est utilisée pour échanger la description des parkings dans le fichier `parking.xml`. À noter que la tarification des parkings dépend de la partie Tarifs du profil France et est attendue dans le fichier `fare.xml`. Les objets partagés du profil (par exemple Branding ou VehicleType) sont regroupés dans le fichier `resource.xml`.
 
 Lorsqu'une FRAME a pour TypeOfFrame la valeur `NETEX_PARKING`, seuls les objets de premier niveau suivants sont autorisés : 
-- PARKING (contiendra par inclusion tous les autres objets comme PARKING AREAs, VEHICLE ENTRANCEs, etc.)
-- PARKING BAY
+- Parking (contiendra par inclusion tous les autres objets comme ParkingArea, VehicleEntrance, etc.)
+- ParkingBay
 
 Voici un exemple de cadre du fichier `parking.xml` :
 
@@ -638,7 +638,7 @@ Voici un exemple de cadre du fichier `parking.xml` :
       <TypeOfFrameRef ref="FR:TypeOfFrame:NETEX_PARKING:" />
       <members>
         <!--
-          Parking (contiendra par inclusion tous les autres objets comme PARKING AREAs, VEHICLE ENTRANCEs, etc.)
+          Parking (contiendra par inclusion tous les autres objets comme ParkingArea, VehicleEntrance, etc.)
           ParkingBay
           -->
       </members>
@@ -663,9 +663,9 @@ Voici un exemple de cadre du fichier `poi.xml` :
       <TypeOfFrameRef ref="FR:TypeOfFrame:NETEX_POI:" />
       <members>
         <!--
-          POINT OF INTEREST
-          POINT OF INTEREST CLASSIFICATION
-          POINT OF INTEREST ENTRANCE
+          PointOfInterest
+          PointOfInterestClassification
+          PointOfInterestEntrance
           -->
       </members>
     </GeneralFrame>
@@ -695,23 +695,23 @@ Voici un exemple de cadre du fichier `resource.xml` :
           <TypeOfFrameRef ref="FR:TypeOfFrame:NETEX_COMMUN:" />
           <members>
             <!--
-              VALIDITY CONDITION (AVAILABILITY CONDITION et VALIDITY TRIGGER)
-              ALTERNATIVE NAME
-              NOTICE
-              NOTICE ASSIGNMENT
-              RESPONSIBILITY ROLE ASSIGNMENT
-              ORGANISATION
-              POINT PROJECTION
-              ZONE PROJECTION
-              TYPE OF VALUE spécifiques
-              DATA SOURCE
-              SITE CONNECTION
-              VEHICLE TYPE
-              CONNECTION 
-              JOURNEY INTERCHANGE
-              DEFAULT CONNECTION
-              BOOKING ARRANGEMENT
-              SERVICE FACILITY SET
+              ValidityCondition (AvailabilityCondition et ValidityTrigger)
+              AlternativeName
+              Notice
+              NoticeAssignment
+              ResponsibilityRoleAssignment
+              Organisation
+              PointProjection
+              ZoneProjection
+              TypeOfValue spécifiques
+              DataSource
+              SiteConnection
+              VehicleType
+              Connection 
+              JourneyInterchange
+              DefaultConnection
+              BookingArrangement
+              ServiceFacilitySet
               -->
           </members>
         </GeneralFrame>
@@ -719,10 +719,10 @@ Voici un exemple de cadre du fichier `resource.xml` :
           <TypeOfFrameRef ref="FR:TypeOfFrame:NETEX_CALENDRIER:" />
           <members>
             <!--
-              DAY TYPE
-              OPERATING PERIOD
-              SERVICE CALENDAR
-              DAY TYPE ASSIGNMENT
+              DayType
+              OperatingPeriod
+              ServiceCalendar
+              DayTypeAssignment
               -->
           </members>
         </GeneralFrame>
