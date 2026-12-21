@@ -2879,7 +2879,7 @@ puis à reprendre son trajet.</td>
 |                    | ***HasMinimumPrice***          | *xsd:boolean* | 0:1             | Indique s'il y a un prix minimum lors de la combinaison de remises.                                           | **<span class="mark">PT</span>**   |
 |                    | ***RequiresPositiveBalance***  | *xsd:boolean* | 0:1             | Indique si le produit nécessite un solde positif (généralement sur une carte de transport) pour être utilisé. | **<span class="mark">OalV</span>** |
 
-<div class='table-title'>ConditionSummaryReservationGroup – Group</div>
+<div class='table-title'>ConditionSummaryChargingGroup – Group</div>
 
 | **Classification** | **Name**                      | **Type**      | **Cardinality** | **Description**                                                                                                          |                                    |
 |--------------------|-------------------------------|---------------|-----------------|--------------------------------------------------------------------------------------------------------------------------|------------------------------------|
