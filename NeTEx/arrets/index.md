@@ -2042,7 +2042,7 @@ France - Éléments communs**:
 
 -   Zone
 
-    Et d'autres présenté dans les paragraphes précédents
+    Et d'autres présentés dans les paragraphes précédents
 
 -   Place: 7.2.6
 
