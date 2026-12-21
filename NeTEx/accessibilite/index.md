@@ -234,40 +234,6 @@ transport scheduled timetables exchange format
 
 EN 12896, Public transport - Reference data model (Transmodel)
 
-# Symboles et abréviations
-
-AO
-
-<div class="Definition">
-
-Autorité Organisatrice de Transports
-
-</div>
-
-CNIG
-
-<div class="Definition">
-
-Conseil National de l'Information Géographique
-
-</div>
-
-OSM
-
-<div class="Definition">
-
-OpenStreetMap
-
-</div>
-
-PMR
-
-<div class="Definition">
-
-Personne à Mobilité Réduite
-
-</div>
-
 # Exigences minimales liées au code des transports et la règlementation européenne
 
 La collecte et la mise à disposition des données « accessibilité » sont obligatoires et se conforment aux exigences :

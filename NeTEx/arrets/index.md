@@ -209,24 +209,6 @@ transport scheduled timetables exchange format
 EN 12896, Road transport and traffic telematics - Public transport -
 Reference data model (Transmodel)
 
-# Symboles et abréviations
-
-AO
-
-<div class="Definition">
-
-Autorité Organisatrice de Transports
-
-</div>
-
-PMR
-
-<div class="Definition">
-
-Personne à Mobilité Réduite
-
-</div>
-
 # Rappel sur la structuration des arrêts
 
 La structure proposée est représentée par la figure ci-dessous. C'est

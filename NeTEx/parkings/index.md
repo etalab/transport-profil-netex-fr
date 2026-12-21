@@ -195,17 +195,6 @@ exchange format
 EN 12896, Road transport and traffic telematics - Public transport -
 Reference data model (Transmodel)
 
-
-# Symboles et abréviations
-
-## AO
-
-Autorité Organisatrice de Transports
-
-## PMR
-
-Personne à Mobilité Réduite
-
 # Exigences minimales liées au code des transports et la règlementation européenne
 
 La mise à disposition des données, quand elles existent, est obligatoire et se conforme aux exigences :
