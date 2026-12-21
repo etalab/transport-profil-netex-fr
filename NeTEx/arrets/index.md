@@ -2120,7 +2120,7 @@ France - Éléments communs**:
 <td><em><strong>ParentAccessSpaceRef</strong></em></td>
 <td><em>AccessSpaceRefStructure</em></td>
 <td>0:1</td>
-<td>Référence au parent de ACCESS SPACE qui le contient entièrement. (permet de subdiviser les accès d'espace et de les subdiviser, par exemple au sein d'une grande salle d'attente).</td>
+<td>Référence à l'ESPACE D'ACCÈS parent qui le contient entièrement (permet de subdiviser les espaces d'accès par exemple au sein d'une grande salle d'attente).</td>
 </tr>
 
 </tbody>
