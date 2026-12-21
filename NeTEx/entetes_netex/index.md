@@ -344,6 +344,12 @@ Voici un exemple de cadre du fichier `accessibility.xml` :
   <dataObjects>
     <GeneralFrame id="exemple:GeneralFrame:NETEX_ACCESSIBILITY:" version="2.0:FR-NETEX-2.4">
       <TypeOfFrameRef ref="FR:TypeOfFrame:NETEX_ACCESSIBILITY:" />
+      <codespaces>
+        <Codespace id="exemple">
+          <Xmlns>exemple</Xmlns>
+          <Description>Codespace utilisé dans les exemples du profil France</Description>
+        </Codespace>
+      </codespaces>
       <members>
         <!--
           SitePathLink
@@ -382,6 +388,12 @@ Voici un exemple de cadre du fichier `network.xml` :
   <dataObjects>
     <GeneralFrame id="exemple:GeneralFrame:NETEX_RESEAU_1" version="2.0:FR-NETEX-2.4">
       <TypeOfFrameRef ref="FR:TypeOfFrame:NETEX_RESEAU:" />
+      <codespaces>
+        <Codespace id="exemple">
+          <Xmlns>exemple</Xmlns>
+          <Description>Codespace utilisé dans les exemples du profil France</Description>
+        </Codespace>
+      </codespaces>
       <members>
         <!--
           Network
@@ -417,6 +429,12 @@ Voici un exemple de cadre du fichier `stop.xml` :
   <dataObjects>
     <GeneralFrame id="exemple:GeneralFrame:NETEX_ARRET:" version="2.0:FR-NETEX-2.4">
       <TypeOfFrameRef ref="FR:TypeOfFrame:NETEX_ARRET:" />
+      <codespaces>
+        <Codespace id="exemple">
+          <Xmlns>exemple</Xmlns>
+          <Description>Codespace utilisé dans les exemples du profil France</Description>
+        </Codespace>
+      </codespaces>
       <members>
         <!--
           StopPlace
@@ -489,13 +507,19 @@ Voici un exemple de cadre du fichier `line_xyz.xml` :
   <PublicationTimestamp>2023-01-01T00:00:00.0Z</PublicationTimestamp>
   <ParticipantRef>Exemple</ParticipantRef>
   <dataObjects>
-    <CompositeFrame id="FR:CompositeFrame:NETEX_LIGNE-line_xyz:LOC" version="any">
+    <CompositeFrame id="exemple:CompositeFrame:NETEX_LIGNE-line_xyz:LOC" version="any">
       <TypeOfFrameRef ref="FR:TypeOfFrame:NETEX_LIGNE:" />
+      <codespaces>
+        <Codespace id="exemple">
+          <Xmlns>exemple</Xmlns>
+          <Description>Codespace utilisé dans les exemples du profil France</Description>
+        </Codespace>
+      </codespaces>
       <frames>
-        <GeneralFrame id="FR:GeneralFrame:NETEX_RESEAU-line_xyz:LOC" version="2.0:FR-NETEX-2.4">
+        <GeneralFrame id="exemple:GeneralFrame:NETEX_RESEAU-line_xyz:LOC" version="2.0:FR-NETEX-2.4">
           <TypeOfFrameRef ref="FR:TypeOfFrame:NETEX_LIGNE_STRUCTURE:" />
           <members>
-            <Line id="sample" version="any">
+            <Line id="exemple:Line:sample" version="any">
               <Name>Ligne d'exemple</Name>
             </Line>
             <!--  Partie Ligne
@@ -527,7 +551,7 @@ Voici un exemple de cadre du fichier `line_xyz.xml` :
           </members>
         </GeneralFrame>
 
-        <GeneralFrame id="FR:GeneralFrame:NETEX_HORAIRE-line_xyz:LOC" version="2.0:FR-NETEX-2.4">
+        <GeneralFrame id="exemple:GeneralFrame:NETEX_HORAIRE-line_xyz:LOC" version="2.0:FR-NETEX-2.4">
           <TypeOfFrameRef ref="FR:TypeOfFrame:NETEX_HORAIRE:" />
           <members>
             <!-- 
@@ -592,6 +616,12 @@ Voici un exemple de cadre du fichier `fare.xml` :
   <dataObjects>
     <GeneralFrame id="exemple:GeneralFrame:NETEX_Tarif-sample" version="2.0:FR-NETEX-2.4">
       <TypeOfFrameRef ref="FR:TypeOfFrame:NETEX_TARIF:" />
+      <codespaces>
+        <Codespace id="exemple">
+          <Xmlns>exemple</Xmlns>
+          <Description>Codespace utilisé dans les exemples du profil France</Description>
+        </Codespace>
+      </codespaces>
       <members>
         <!--
           FareZone
@@ -636,6 +666,12 @@ Voici un exemple de cadre du fichier `parking.xml` :
   <dataObjects>
     <GeneralFrame id="exemple:GeneralFrame:NETEX_Parking-sample" version="2.0:FR-NETEX-2.4">
       <TypeOfFrameRef ref="FR:TypeOfFrame:NETEX_PARKING:" />
+      <codespaces>
+        <Codespace id="exemple">
+          <Xmlns>exemple</Xmlns>
+          <Description>Codespace utilisé dans les exemples du profil France</Description>
+        </Codespace>
+      </codespaces>
       <members>
         <!--
           Parking (contiendra par inclusion tous les autres objets comme ParkingArea, VehicleEntrance, etc.)
@@ -661,6 +697,12 @@ Voici un exemple de cadre du fichier `poi.xml` :
   <dataObjects>
     <GeneralFrame id="exemple:GeneralFrame:NETEX_POI-1:LOC" version="2.0:FR-NETEX-2.4">
       <TypeOfFrameRef ref="FR:TypeOfFrame:NETEX_POI:" />
+      <codespaces>
+        <Codespace id="exemple">
+          <Xmlns>exemple</Xmlns>
+          <Description>Codespace utilisé dans les exemples du profil France</Description>
+        </Codespace>
+      </codespaces>
       <members>
         <!--
           PointOfInterest
@@ -690,6 +732,12 @@ Voici un exemple de cadre du fichier `resource.xml` :
   <dataObjects>
     <CompositeFrame id="exemple:CompositeFrame:NETEX_FRANCE-1:LOC" version="2.0:FR-NETEX-2.4">
       <TypeOfFrameRef ref="FR:TypeOfFrame:NETEX_FRANCE:" />
+      <codespaces>
+        <Codespace id="exemple">
+          <Xmlns>exemple</Xmlns>
+          <Description>Codespace utilisé dans les exemples du profil France</Description>
+        </Codespace>
+      </codespaces>
       <frames>
         <GeneralFrame id="exemple:GeneralFrame:NETEX_COMMUN-1:LOC" version="2.0:FR-NETEX-2.4">
           <TypeOfFrameRef ref="FR:TypeOfFrame:NETEX_COMMUN:" />
