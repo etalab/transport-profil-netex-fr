@@ -45,5 +45,3 @@ Les abbréviations sont classées par ordre alphabétique.
 | UIC | Union Internationale des Chemins de fer |
 | UML | Unified Modeling Language (Langage de modélisation unifié) |
 | VDV | Der Verband Deutscher Verkehrsunternehmen (Allemagne) |
-
-|||
