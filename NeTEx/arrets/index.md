@@ -2104,54 +2104,6 @@ utilisant un élément ***TopographicPlaceDescriptor*** (par exemple,
 |                    | id                 | TariffZoneIdType      | 1:1             | Identifiand de la ZONE TARIFAIRE.                       |
 | «cntd»             | ***Presentation*** | *<u>Presentation</u>* | 0:1             | Informations de présentation associées (couleurs, etc.) |
 
-# Entêtes NeTEx
-
-*Note: les entêtes NeTEx sont présentés dans le document éléments
-communs. Seules les spécificités de la partie "description des arrêts" sont présentées
-ici.*
-
-Pour rappel, la liste des fichiers d'un export NeTEx profil France est décrite dans Éléments Communs.
-
-Une GeneralFrame de type **NETEX_ARRET** est utilisée pour échanger la description des arrêts 
-dans le fichier `stop.xml`. 
-
-## TypeOfFrame : type spécifique *NETEX_ARRET*
-
-Lorsqu'une FRAME a pour TypeOfFrame la valeur `NETEX_ARRET`, seuls les objets de premier niveau suivants sont autorisés : 
-- StopPlace
-- FlexibleStopPlace
-- Quay
-- TopographicPlace
-- StopPlaceEntrance
-- Entrance
-- AccessSpace
-
-Voici un exemple de cadre du fichier `stop.xml` :
-```xml
-<?xml version="1.0" encoding="utf-8"?>
-<PublicationDelivery xmlns="http://www.netex.org.uk/netex" version="2.0:FR-NETEX-2.4">
-  <PublicationTimestamp>2023-01-01T00:00:00.0Z</PublicationTimestamp>
-  <ParticipantRef>Exemple</ParticipantRef>
-  <dataObjects>
-    <GeneralFrame id="exemple:GeneralFrame:NETEX_ARRET:" version="2.0:FR-NETEX-2.4">
-      <TypeOfFrameRef ref="FR:TypeOfFrame:NETEX_ARRET:" />
-      <members>
-        <!--
-          STOP PLACE
-          FLEXIBLE STOP PLACE
-          QUAY
-          TOPOGRAPHIC PLACE
-          STOP PLACE ENTRANCE
-          ENTRANCE
-          GROUP OF STOP PLACES
-          ACCESS SPACE
-          -->
-      </members>
-    </GeneralFrame>
-  </dataObjects>                  
-</PublicationDelivery>
-```
-
 Bibliographie
 
 AFIMB - groupe de travail Qualité des Données - Modèle d'arrêts partagé

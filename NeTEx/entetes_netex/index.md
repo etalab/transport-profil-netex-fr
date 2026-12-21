@@ -295,31 +295,390 @@ exprimées en mètres (*SystemOfUnits* ayant une valeur *SiMetres*) et les somme
 </tbody>
 </table>
 
-Chaque partie du profil France décrit les frames associées et la valeur spécifique du type de Frame à utiliser, et 
-le chapitre 7.4 du présent document rappelle les différentes valeurs.
+Les valeurs de type de Frame à utiliser et le contenu de chaque Frame sont décrits dans la section « TypeOfFrame : types spécifiques » ci-dessous.
 
-## TypeOfFrame : types spécifiques 
+## TypeOfFrame : types spécifiques
 
+Le présent profil utilise des valeurs précises de *TypeOfFrame* pour spécifier le contenu de chaque fichier :
 
-Le présent profil utilise des valeurs précises de *TypeOfFrame* pour spécifier le contenu de chaque fichier : 
-- accessibility.xml : TypeOfFrame NETEX_ACCESSIBILITY, décrit dans la partie accessibilité du profil
-- network.xml : TypeOfFrame NETEX_RESEAU décrit dans la partie "Description du réseau" du profil
-- stop.xml : TypeOfFrame NETEX_ARRET, décrit dans la partie "Description des arrêts" du profil
-- line_xyz.xml : TypeOfFrame NETEX_LIGNE et NETEX_LIGNE_STRUCTURE dans la partie "Description des réseaux" et NETEX_HORAIRE dans la partie Horaires du profil
-- fare.xml : TypeOfFrame NETEX_TARIF dans la partie Tarifs du profil
-- parking.xml : À venir dans la partie Parking du profil
-- poi.xml : TypeOfFrame NETEX_POI, décrit dans la partie Éléments Communs du profil
-- resource.xml : TypeOfFrame NETEX_FRANCE, NETEX_COMMUN et NETEX_CALENDRIER décrits dans la partie Éléments Communs du profil
+| **Fichier**         | **TypeOfFrame**                                                       |
+|---------------------|-----------------------------------------------------------------------|
+| `accessibility.xml` | `NETEX_ACCESSIBILITY`                                                 |
+| `network.xml`       | `NETEX_RESEAU`                                                        |
+| `stop.xml`          | `NETEX_ARRET`                                                         |
+| `line_xyz.xml`      | `NETEX_LIGNE`, composée de `NETEX_LIGNE_STRUCTURE` et `NETEX_HORAIRE` |
+| `fare.xml`          | `NETEX_TARIF`                                                         |
+| `parking.xml`       | `NETEX_PARKING`                                                       |
+| `poi.xml`           | `NETEX_POI`                                                           |
+| `resource.xml`      | `NETEX_FRANCE`, composée de `NETEX_COMMUN` et `NETEX_CALENDRIER`      |
 
 Attention : les identifiants sont construits selon les recommandations du présent profil. Par exemple, `NETEX_LIGNE` sera présent dans un fichier
 avec la valeur complète `FR:TypeOfFrame:NETEX_LIGNE:`.
+
+### *NETEX_ACCESSIBILITY*
+
+Une GeneralFrame de type `NETEX_ACCESSIBILITY` est utilisée pour échanger la description de l'accessibilité dans le fichier `accessibility.xml`.
+
+Lorsqu'une FRAME a pour TypeOfFrame la valeur `NETEX_ACCESSIBILITY`, seuls les objets de premier niveau suivants sont autorisés : 
+- SitePathLink
+- PathLink
+- PathJunction
+- NavigationPath
+- FacilitySet
+- AccessEquipment, et tous les équipements qui en héritent
+- PlaceEquipment, et tous les équipements qui en héritent
+- SignEquipment, et tous les équipements qui en héritent
+- PassengerEquipment, et tous les équipements qui en héritent
+- SiteEquipment, et tous les équipements qui en héritent
+- LocalService, et tous les équipements qui en héritent
+
+Les équipements sont précisés dans l'annexe « Détail des équipements » de la partie Accessibilité.
+
+Voici un exemple de cadre du fichier `accessibility.xml` :
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" version="2.0:FR-NETEX-2.4">
+  <PublicationTimestamp>2023-01-01T00:00:00.0Z</PublicationTimestamp>
+  <ParticipantRef>Exemple</ParticipantRef>
+  <dataObjects>
+    <GeneralFrame id="exemple:GeneralFrame:NETEX_ACCESSIBILITY:" version="2.0:FR-NETEX-2.4">
+      <TypeOfFrameRef ref="FR:TypeOfFrame:NETEX_ACCESSIBILITY:" />
+      <members>
+        <!--
+          SitePathLink
+          PathLink
+          PathJunction
+          NavigationPath
+          FacilitySet
+          AccessEquipment, et tous les équipements qui en héritent
+          PlaceEquipment, et tous les équipements qui en héritent
+          SignEquipment, et tous les équipements qui en héritent
+          PassengerEquipment, et tous les équipements qui en héritent
+          SiteEquipment, et tous les équipements qui en héritent
+          LocalService, et tous les équipements qui en héritent
+          -->
+      </members>
+    </GeneralFrame>
+  </dataObjects>                  
+</PublicationDelivery> 
+```
+
+### *NETEX_RESEAU*
+
+Une GeneralFrame de type `NETEX_RESEAU` est utilisée pour échanger la description des réseaux et des groupes de lignes dans le fichier `network.xml`.
+
+Lorsqu'une FRAME a pour TypeOfFrame la valeur `NETEX_RESEAU`, seuls les objets de premier niveau suivants sont autorisés : 
+- Network
+- GroupOfLines
+- RoutingConstraintZone
+
+Voici un exemple de cadre du fichier `network.xml` :
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" version="2.0:FR-NETEX-2.4">
+  <PublicationTimestamp>2025-02-27T00:00:00.0Z</PublicationTimestamp>
+  <ParticipantRef>Exemple</ParticipantRef>
+  <dataObjects>
+    <GeneralFrame id="exemple:GeneralFrame:NETEX_RESEAU_1" version="2.0:FR-NETEX-2.4">
+      <TypeOfFrameRef ref="FR:TypeOfFrame:NETEX_RESEAU:" />
+      <members>
+        <!--
+          Network
+          GroupOfLines
+          RoutingConstraintZone
+          -->
+      </members>
+    </GeneralFrame>
+  </dataObjects>                  
+</PublicationDelivery>
+```
+
+### *NETEX_ARRET*
+
+Une GeneralFrame de type `NETEX_ARRET` est utilisée pour échanger la description des arrêts dans le fichier `stop.xml`.
+
+Lorsqu'une FRAME a pour TypeOfFrame la valeur `NETEX_ARRET`, seuls les objets de premier niveau suivants sont autorisés : 
+- StopPlace
+- FlexibleStopPlace
+- Quay
+- TopographicPlace
+- StopPlaceEntrance
+- Entrance
+- GroupOfStopPlaces
+- AccessSpace
+
+Voici un exemple de cadre du fichier `stop.xml` :
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" version="2.0:FR-NETEX-2.4">
+  <PublicationTimestamp>2023-01-01T00:00:00.0Z</PublicationTimestamp>
+  <ParticipantRef>Exemple</ParticipantRef>
+  <dataObjects>
+    <GeneralFrame id="exemple:GeneralFrame:NETEX_ARRET:" version="2.0:FR-NETEX-2.4">
+      <TypeOfFrameRef ref="FR:TypeOfFrame:NETEX_ARRET:" />
+      <members>
+        <!--
+          StopPlace
+          FlexibleStopPlace
+          Quay
+          TopographicPlace
+          StopPlaceEntrance
+          Entrance
+          GroupOfStopPlaces
+          AccessSpace
+          -->
+      </members>
+    </GeneralFrame>
+  </dataObjects>                  
+</PublicationDelivery>
+```
+
+### *NETEX_LIGNE*, *NETEX_LIGNE_STRUCTURE* et *NETEX_HORAIRE*
+
+Une CompositeFrame de type `NETEX_LIGNE` est utilisée pour échanger la description d'une ligne et de ses horaires dans le fichier `line_xyz.xml`.
+
+Lorsqu'une FRAME a pour TypeOfFrame la valeur `NETEX_LIGNE`, il s'agit d'un objet `CompositeFrame`, lui-même composé de :
+- Une GeneralFrame de type `NETEX_LIGNE_STRUCTURE` (voir ci-dessous)
+- Une GeneralFrame de type `NETEX_HORAIRE` (voir ci-dessous)
+
+La Frame de type `NETEX_LIGNE_STRUCTURE` ne contient que les objets de premier niveau suivants (et les objets qui en héritent) : 
+- Pour la partie de description générale des lignes
+  - Line
+  - Direction
+  - Route
+  - RoutePoint
+  - PointOnRoute
+  - RouteLink
+  - FlexibleLine
+  - FlexibleRoute
+- Pour la partie plus précise de la ligne : 
+  - DestinationDisplay
+  - FlexiblePointProperties
+  - FlexibleLinkProperties
+  - ServiceJourneyPattern
+  - PointInJourneyPattern
+  - ScheduledStopPoint
+  - TimingPoint
+  - TransferRestriction
+  - PassengerStopAssignment
+  - FlexibleStopAssignment
+  - TrainStopAssignment
+  - SchematicMap
+
+La Frame de type `NETEX_HORAIRE` ne contient que les objets de premier niveau suivants : 
+- SERVICE JOURNEY
+- SERVICE LINK
+- FLEXIBLE SERVICE PROPERTIES
+- TEMPLATE SERVICE JOURNEY
+- HEADWAY JOURNEY GROUP
+- RHYTHMICAL JOURNEY GROUP
+- COUPLED JOURNEY
+- JOURNEY PART COUPLE
+- JOURNEY PART
+- TRAIN
+- TRAIN COMPONENT
+- COMPOUND TRAIN
+- TRAIN NUMBER
+- TRAIN COMPONENT LABEL ASSIGNMENT
+
+Voici un exemple de cadre du fichier `line_xyz.xml` :
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" version="2.0:FR-NETEX-2.4">
+  <PublicationTimestamp>2023-01-01T00:00:00.0Z</PublicationTimestamp>
+  <ParticipantRef>Exemple</ParticipantRef>
+  <dataObjects>
+    <CompositeFrame id="FR:CompositeFrame:NETEX_LIGNE-line_xyz:LOC" version="any">
+      <TypeOfFrameRef ref="FR:TypeOfFrame:NETEX_LIGNE:" />
+      <frames>
+        <GeneralFrame id="FR:GeneralFrame:NETEX_RESEAU-line_xyz:LOC" version="2.0:FR-NETEX-2.4">
+          <TypeOfFrameRef ref="FR:TypeOfFrame:NETEX_LIGNE_STRUCTURE:" />
+          <members>
+            <Line id="sample" version="any">
+              <Name>Ligne d'exemple</Name>
+            </Line>
+            <!--  Partie Ligne
+              Peut contenir (chaque objet contiendra ses objets sous-jacents, les éléments listés ici pourront être référencés dans les autres objets)
+              LINE 
+              DIRECTION
+              ROUTE
+              ROUTE POINT
+              POINT ON ROUTE
+              ROUTE LINK
+              FLEXIBLE LINE
+              FLEXIBLE ROUTE
+            -->
+
+            <!--  Partie Reseau
+              DESTINATION DISPLAY
+              FLEXIBLE POINT PROPERTIES
+              FLEXIBLE LINK PROPERTIES
+              SERVICE JOURNEY PATTERN
+              POINT IN JOURNEY PATTERN
+              SCHEDULED STOP POINT
+              TIMING POINT
+              TRANSFER RESTRICTION
+              PASSENGER STOP ASSIGNMENT
+              FLEXIBLE STOP ASSIGNMENT
+              TRAIN STOP ASSIGNMENT
+              SCHEMATIC MAP  
+            -->
+          </members>
+        </GeneralFrame>
+
+        <GeneralFrame id="FR:GeneralFrame:NETEX_HORAIRE-line_xyz:LOC" version="2.0:FR-NETEX-2.4">
+          <TypeOfFrameRef ref="FR:TypeOfFrame:NETEX_HORAIRE:" />
+          <members>
+            <!-- 
+              Peut contenir
+              SERVICE JOURNEY
+              SERVICE LINK
+              FLEXIBLE SERVICE PROPERTIES
+              TEMPLATE SERVICE JOURNEY
+              HEADWAY JOURNEY GROUP
+              RHYTHMICAL JOURNEY GROUP
+              COUPLED JOURNEY
+              JOURNEY PART COUPLE
+              JOURNEY PART
+              TRAIN
+              TRAIN COMPONENT
+              COMPOUND TRAIN
+              TRAIN NUMBER
+              TRAIN COMPONENT LABEL ASSIGNMENT
+            -->
+          </members>
+        </GeneralFrame>
+      </frames>
+    </CompositeFrame>
+  </dataObjects>
+</PublicationDelivery>
+```
+
+### *NETEX_TARIF*
+
+Une GeneralFrame de type `NETEX_TARIF` est utilisée pour échanger la description des données tarifaires dans le fichier `fare.xml`.
+
+Lorsqu'une FRAME a pour TypeOfFrame la valeur `NETEX_TARIF`, seuls les objets de premier niveau suivants sont autorisés : 
+- FareZone (l'objet TarifZone doit être spécialisé dans le profil France)
+- FareStructureElement
+- UserProfile
+- DistributionChannel
+- FareProduct qui est un objet abstrait décliné en : 
+  - PreassignedFareProduct 
+  - SaleDiscountRight pour les bons de réduction
+  - UsageDiscountRight pour les cartes de réduction
+  - AmountOfPriceUnitProduct pour l'achat de support, comme la carte Navigo Liberté+
+- SalesOfferPackageElement
+- SalesOfferPackage
+- TypeOfTravelDocument
+- TypeOfPricingRule (permet de préciser la TVA, mais n'est pas requis par le profil France. Voir la FAQ à ce sujet.)
+- DiscountingRule
+- FareTable (les SalesOfferPackagePrice sont inclus dans les Cell de la FareTable)
+- DistanceMatrixElement
+- ParkingTariff
+
+Il est à noter que les SalesOfferPackagePrice sont à inclure :
+- directement dans la Cell de la FareTable 
+- ou comme objet inclus dans FareTable/prices, puis référencée dans la Cell par un SalesOfferPackagePriceRef.
+
+Voici un exemple de cadre du fichier `fare.xml` :
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" version="2.0:FR-NETEX-2.4">
+  <PublicationTimestamp>2023-01-01T00:00:00.0Z</PublicationTimestamp>
+  <ParticipantRef>Exemple</ParticipantRef>
+  <dataObjects>
+    <GeneralFrame id="exemple:GeneralFrame:NETEX_Tarif-sample" version="2.0:FR-NETEX-2.4">
+      <TypeOfFrameRef ref="FR:TypeOfFrame:NETEX_TARIF:" />
+      <members>
+        <!--
+          FareZone
+          FareStructureElement
+          UserProfile
+          DistributionChannel
+          FareProduct qui est un objet abstrait décliné en : 
+             - PreassignedFareProduct 
+             - SaleDiscountRight pour les bons de réduction
+             - UsageDiscountRight pour les cartes de réduction
+             - AmountOfPriceUnitProduct pour l'achat de support, comme la carte Navigo Liberté+
+          SalesOfferPackageElement
+          SalesOfferPackage
+          TypeOfTravelDocument
+          TypeOfPricingRule 
+          DiscountingRule
+          FareTable 
+          DistanceMatrixElement
+          ParkingTariff
+          -->
+      </members>
+    </GeneralFrame>
+  </dataObjects>
+</PublicationDelivery>
+```
+
+### *NETEX_PARKING*
+
+Une GeneralFrame de type `NETEX_PARKING` est utilisée pour échanger la description des parkings dans le fichier `parking.xml`. À noter que la tarification des parkings dépend de la partie Tarifs du profil France et est attendue dans le fichier `fare.xml`. Les objets partagés du profil (par exemple Branding ou VehicleType) sont regroupés dans le fichier `resource.xml`.
+
+Lorsqu'une FRAME a pour TypeOfFrame la valeur `NETEX_PARKING`, seuls les objets de premier niveau suivants sont autorisés : 
+- PARKING (contiendra par inclusion tous les autres objets comme PARKING AREAs, VEHICLE ENTRANCEs, etc.)
+- PARKING BAY
+
+Voici un exemple de cadre du fichier `parking.xml` :
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" version="2.0:FR-NETEX-2.4">
+  <PublicationTimestamp>2026-02-17T00:00:00.0Z</PublicationTimestamp>
+  <ParticipantRef>Exemple</ParticipantRef>
+  <dataObjects>
+    <GeneralFrame id="exemple:GeneralFrame:NETEX_Parking-sample" version="2.0:FR-NETEX-2.4">
+      <TypeOfFrameRef ref="FR:TypeOfFrame:NETEX_PARKING:" />
+      <members>
+        <!--
+          Parking (contiendra par inclusion tous les autres objets comme PARKING AREAs, VEHICLE ENTRANCEs, etc.)
+          ParkingBay
+          -->
+      </members>
+    </GeneralFrame>
+  </dataObjects>
+</PublicationDelivery>
+```
+
+### *NETEX_POI*
+
+Le fichier `poi.xml` contient une GeneralFrame de type `NETEX_POI`.
+
+Voici un exemple de cadre du fichier `poi.xml` :
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" version="2.0:FR-NETEX-2.4">
+  <PublicationTimestamp>2023-01-01T00:00:00.0Z</PublicationTimestamp>
+  <ParticipantRef>Exemple</ParticipantRef>
+  <dataObjects>
+    <GeneralFrame id="exemple:GeneralFrame:NETEX_POI-1:LOC" version="2.0:FR-NETEX-2.4">
+      <TypeOfFrameRef ref="FR:TypeOfFrame:NETEX_POI:" />
+      <members>
+        <!--
+          POINT OF INTEREST
+          POINT OF INTEREST CLASSIFICATION
+          POINT OF INTEREST ENTRANCE
+          -->
+      </members>
+    </GeneralFrame>
+  </dataObjects>
+</PublicationDelivery>
+```
+
+### *NETEX_FRANCE*, *NETEX_COMMUN* et *NETEX_CALENDRIER*
 
 Le fichier `resource.xml` contient une CompositeFrame de type `NETEX_FRANCE`, elle-même composée de :
 - Une GeneralFrame de type `NETEX_COMMUN`
 - Une GeneralFrame de type `NETEX_CALENDRIER`
 Les objets de premiers niveaux possibles dans ces frames sont indiqués dans les exemples XML ci-dessous sous forme de commentaires.
-
-Le fichier `poi.xml` contient une GeneralFrame de type `NETEX_POI`.
 
 Voici un exemple de cadre du fichier `resource.xml` :
 
@@ -372,27 +731,3 @@ Voici un exemple de cadre du fichier `resource.xml` :
   </dataObjects>
 </PublicationDelivery>
 ```
-
-Voici un exemple de cadre du fichier `poi.xml` :
-
-```xml
-<?xml version="1.0" encoding="utf-8"?>
-<PublicationDelivery xmlns="http://www.netex.org.uk/netex" version="2.0:FR-NETEX-2.4">
-  <PublicationTimestamp>2023-01-01T00:00:00.0Z</PublicationTimestamp>
-  <ParticipantRef>Exemple</ParticipantRef>
-  <dataObjects>
-    <GeneralFrame id="exemple:GeneralFrame:NETEX_POI-1:LOC" version="2.0:FR-NETEX-2.4">
-      <TypeOfFrameRef ref="FR:TypeOfFrame:NETEX_POI:" />
-      <members>
-        <!--
-          POINT OF INTEREST
-          POINT OF INTEREST CLASSIFICATION
-          POINT OF INTEREST ENTRANCE
-          -->
-      </members>
-    </GeneralFrame>
-  </dataObjects>
-</PublicationDelivery>
-```
-
- 

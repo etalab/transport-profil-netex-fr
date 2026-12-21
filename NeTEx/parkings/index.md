@@ -2256,41 +2256,6 @@ recharge de de façon détaillée (types de prise, puissance, voltage,
 fabriquant, etc.), NeTEx dispose d’un ***ChargingEquipmentProfile*** qui
 n’est pas décrit ici.</span>
 
-# Entêtes NeTEx
-
-*Note: les FRAMEs et entêtes NeTEx sont présentés dans le document éléments communs. Seules les spécificités de la partie "Parkings" sont présentées ici.*
-
-Pour rappel, la liste des fichiers d'un export NeTEx profil France est décrite dans Éléments Communs.
-
-Une GeneralFrame de type **NETEX_PARKING** est utilisée pour échanger la description des parkings dans le fichier "parking.xml". À noter que la tarification des parkings dépend de le partie "Tarifs" du profil France et est attendue dans le fichier "fare.xml". Les objets partagés du profil (par exemple Branding ou VehicleType) sont regroupés dans le fichier "resource.xml".
-
-## TypeOfFrame : type spécifique *NETEX_PARKING*
-
-Lorsqu'une FRAME a pour TypeOfFrame la valeur `NETEX_PARKING`, seuls les objets de premier niveau suivants sont autorisés : 
-- PARKING (contiendra par inclusion tous les autres objets comme PARKING AREAs, VEHICLE ENTRANCEs, etc.)
-- PARKING BAY
-
-Voici un exemple de cadre du fichier `parking.xml` :
-
-```xml
-<?xml version="1.0" encoding="utf-8"?>
-<PublicationDelivery xmlns="http://www.netex.org.uk/netex" version="2.0:FR-NETEX-2.4">
-  <PublicationTimestamp>2026-02-17T00:00:00.0Z</PublicationTimestamp>
-  <ParticipantRef>Exemple</ParticipantRef>
-  <dataObjects>
-    <GeneralFrame id="exemple:GeneralFrame:NETEX_Parking-sample" version="2.0:FR-NETEX-2.4">
-      <TypeOfFrameRef ref="FR:TypeOfFrame:NETEX_PARKING" />
-      <members>
-        <!--
-          Parking (contiendra par inclusion tous les autres objets comme PARKING AREAs, VEHICLE ENTRANCEs, etc.)
-          ParkingBay
-          -->
-      </members>
-    </GeneralFrame>
-  </dataObjects>
-</PublicationDelivery>
-```
-
 # Modalités d’échange
 
 Une seule typologies d’échange est envisagées pour les parkings: un
