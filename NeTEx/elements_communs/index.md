@@ -2868,7 +2868,7 @@ d'application. L'utilisation de *ValidBetween* (*FromDate*, *ToDate*) disponible
 à cette fin n'est pas retenue.
 
 L'implémentation standard dans un cas simple est donc la déclaration d'un calendrier de circulation avec
-1 DayType, 1 DayTypeAssignement et 1 UicOperatingPeriod.
+1 DayType, 1 DayTypeAssignment et 1 UicOperatingPeriod.
 La gestion des cas complexes est explicitée après la description de UicOperatingPeriod.
 
 
@@ -3179,6 +3179,13 @@ correspondants.
 <td>::></td>
 <td>DAY TYPE ASSIGNMENT hérite de VERSIONED CHILD.</td>
 </tr>
+<tr class="odd">
+<td>«atr»</td>
+<td colspan="2"><em><strong>order</strong></em></td>
+<td><em>xsd:</em>positiveInteger</td>
+<td>0:1</td>
+<td>Ordre d'application de l'affectation, à partir de 1. À renseigner dès que plusieurs DayTypeAssignment portent sur un même DayType (voir les précisions sur l'utilisation du UicOperatingPeriod ci-dessous).</td>
+</tr>
 
 
 <tr class="odd">
@@ -3193,9 +3200,9 @@ correspondants.
 <td rowspan="3"><p>Choice</p>
 <p><em>(seul un de ces éléments est obligatoire)</em></p></td>
 <td>OperatingPeriodRef</td>
-<td>OperatingDayRef</td>
+<td>OperatingPeriodRef</td>
 <td>1:1</td>
-<td>Référence à une PÉRIODE D'EXPLOITATION assignée : noter que tous les jours de la période s'appliquent (de ce fait on l'utilisera le plus souvent pour les exclusions de périodes en combinaison avec le champ <em><strong>isAvailable=false</strong></em>). Le profil France requiert l'utilisation de UicOperatingPeriod (voir ci-dessous), donc ce champ utilise la spécialisation <em><strong>UicOperatingPeriodRef</strong></em>.</td>
+<td>Référence à la PÉRIODE D'EXPLOITATION assignée. Si <em><strong>isAvailable=true</strong></em> (valeur par défaut), les jours de la période correspondant aux propriétés du TYPE DE JOUR sont activés ; si <em><strong>isAvailable=false</strong></em>, aucun jour de la période n'est activé. Le profil France requiert l'utilisation de UicOperatingPeriod (voir ci-dessous), donc ce champ utilise la spécialisation <em><strong>UicOperatingPeriodRef</strong></em>.</td>
 </tr>
 <tr class="odd">
 <td>«FK»</td>
@@ -3269,34 +3276,34 @@ soit valide ou non le jour).</span>
 | **Classification** | **Name**           | **Type**                 | **Cardinality** | **Description**                                                                                                                                                                                                           |
 |--------------------|--------------------|--------------------------|-----------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | ::>                | ::>                | *<u>OperatingPeriod</u>* | ::>             | UIC OPERATING PERIOD hérite de OPERATING PERIOD.                                                                                                                                                                      |
-|                    | ***ValidDayBits*** | *xsd:normalizedString*   | 1:1             | Chaine de bits (caractères "0" et "1"), un caractère pour chaque jour de la periode définie, le premier caractère correspondant au premier jour de la periode. Tous les jours doivent être représentés, en y appliquant les informations spécifiées au niveau du DayType associé par le DayTypeAssignement correspondant. |
+|                    | ***ValidDayBits*** | *xsd:normalizedString*   | 1:1             | Chaîne de bits (caractères "0" et "1"), un caractère pour chaque jour de la période définie, le premier caractère correspondant au premier jour de la période. Tous les jours doivent être représentés, en y appliquant les informations spécifiées au niveau du DayType associé par le DayTypeAssignment correspondant. |
 |                    | ***DaysOfWeek***   |                          |                 | Champ non retenu dans le profil                       |
 
 
 ### Précisions sur l'utilisation du UicOperatingPeriod :
 
-Comme indiqué plus haut au niveau du DayType, il est fortement recommandé ne n'utiliser que des associations 
-1 DayType, 1 DayTypeAssignement et 1 UicOperatingPeriod.
-Dans le cas où un échange implique plusieurs DayTypeAssignement sur un DayType, les règles suivantes seront utilisées pour la fourniture : 
-- Le `DayTypeAssignement` d'ordre 1 doit être associé à un UicOperatingPeriod qui couvre toute la periode, y compris les exceptions ci-après. Le champ `ValidDayBits` contient la représentation de l'intégralité du `DayType` (exceptions incluses) ;
-- Ensuite sont précisées les exceptions par rapport au modèle de base par des `DayTypeAssignement` indiquant des jours en précisant dans l'ordre : 
+Comme indiqué plus haut au niveau du DayType, il est fortement recommandé de n'utiliser que des associations 
+1 DayType, 1 DayTypeAssignment et 1 UicOperatingPeriod.
+Dans le cas où un échange implique plusieurs DayTypeAssignment sur un DayType, les règles suivantes seront utilisées pour la fourniture : 
+- Le `DayTypeAssignment` d'ordre 1 doit être associé à un UicOperatingPeriod qui couvre toute la période, y compris les exceptions ci-après. Le champ `ValidDayBits` contient la représentation de l'intégralité du `DayType` (exceptions incluses) ;
+- Les `DayTypeAssignment` suivants (`order` 2 et plus) précisent, jour par jour, les exceptions par rapport à ce modèle de base. Ils s'appliquent successivement, par `order` croissant, et sont fournis dans cet ordre :
   - Les exceptions "positives" (ajout de jours de circulation) en précisant l'attribut "isAvailable=true"
   - Les exceptions "négatives" (désactivation de jours de circulation) en précisant l'attribut "isAvailable=false"
 
-Une exception positive ne devrait pas être supprimée par une exception négative afin de conserver la meilleur lisibilité possible. En cas de différence entre la modélisation et le résultat obtenu dans le champ `ValidDayBits`, c'est ce dernier qui fait foi.
+Une exception positive ne devrait pas être supprimée par une exception négative afin de conserver la meilleure lisibilité possible. Le champ `ValidDayBits` est la résultante de cette modélisation et ne la remplace pas : les `DayType` et `DayTypeAssignment` doivent toujours décrire complètement le calendrier. En cas de différence, c'est toutefois `ValidDayBits` qui fait foi.
 
-Cas limite : Ajout d'un jour particulier hors de la periode d'application du `DayType`
+Cas limite : Ajout d'un jour particulier hors de la période d'application du `DayType`
 Par exemple, "circulation du lundi au vendredi du 1er au 30 novembre et le 14 décembre 2025".
 Dans ce cas, il est possible :
 - Modélisation 1 : 
   - initialiser un `DayType` du lundi au vendredi 
-  - associer un `UicOperatingPeriod` sur une periode du 01/11/2025 au 14/12/2025, avec un `ValidDayBits` correspondant au résultat 
-  - ajouter le 14/12/2025 (dimanche)
-  - retirer les lundi au vendredi un par un (01 au 05 et 08 au 12)
+  - associer un `UicOperatingPeriod` sur une période du 01/11/2025 au 14/12/2025, avec un `ValidDayBits` correspondant au résultat 
+  - ajouter le 14/12/2025 (dimanche), avec `isAvailable=true`
+  - retirer un par un les jours du lundi au vendredi de décembre (du 01/12 au 05/12/2025 et du 08/12 au 12/12/2025), avec `isAvailable=false`
 - Modélisation 2 : 
   - initialiser un `DayType` ne contenant aucun type de jours actif
-  - associer un `UicOperatingPeriod` sur une periode du 01/11/2025 au 14/12/2025, avec un `ValidDayBits` correspondant au résultat 
-  - ajouter tous les jours actifs un par un 
+  - associer, avec `isAvailable=false`, un `UicOperatingPeriod` sur une période du 01/11/2025 au 14/12/2025, avec un `ValidDayBits` correspondant au résultat 
+  - ajouter tous les jours actifs un par un, avec `isAvailable=true`
 
 Dans les deux cas, le `ValidDayBits` a pour valeur (avec des espaces pour faciliter la lecture) : 
 00 1111100 1111100 1111100 1111100 0000000 0000001
@@ -3304,7 +3311,7 @@ Dans les deux cas, le `ValidDayBits` a pour valeur (avec des espaces pour facili
 ### Exemples de représentations
 
 #### Exemple 1
-Calendrier du lundi au vendredi sauf jours feriés sur la semaine du 5 au 11 mai 2025 (le 8 mai est un jeudi)
+Calendrier du lundi au vendredi sauf jours fériés sur la semaine du 5 au 11 mai 2025 (le 8 mai est un jeudi)
 ```xml
 <DayType version="any" id="exemple:DayType:Exemple1">
     <properties>
@@ -3315,7 +3322,7 @@ Calendrier du lundi au vendredi sauf jours feriés sur la semaine du 5 au 11 mai
 </DayType>
 
 <DayTypeAssignment order="1" version="any" id="exemple:DayTypeAssignment:Exemple1-1">
-    <UicOperatingPeriodRef ref="exemple:UicOperatingPeriod:Exemple1" version="any"></UicOperatingPeriod>
+    <UicOperatingPeriodRef ref="exemple:UicOperatingPeriod:Exemple1" version="any"></UicOperatingPeriodRef>
     <DayTypeRef ref="exemple:DayType:Exemple1" version="any"></DayTypeRef>
     <isAvailable>true</isAvailable> <!-- optionnel, true est la valeur par défaut-->
 </DayTypeAssignment>
@@ -3340,9 +3347,9 @@ Calendrier uniquement sur le 1er novembre et le 11 novembre 2025
 <DayType version="any" id="exemple:DayType:Exemple2">
 </DayType>
 
-<!-- 1er DayTypeAssignment pour associer le DayType et la periode d'application sans activer aucun jour -->
+<!-- 1er DayTypeAssignment pour associer le DayType et la période d'application sans activer aucun jour -->
 <DayTypeAssignment order="1" version="any" id="exemple:DayTypeAssignment:Exemple2-3">
-    <UicOperatingPeriodRef ref="exemple:UicOperatingPeriod:Exemple2"></UicOperatingPeriodRef>
+    <UicOperatingPeriodRef ref="exemple:UicOperatingPeriod:Exemple2" version="any"></UicOperatingPeriodRef>
     <DayTypeRef ref="exemple:DayType:Exemple2" version="any"></DayTypeRef>
     <isAvailable>false</isAvailable>
 </DayTypeAssignment>                        
@@ -3379,7 +3386,7 @@ Calendrier sur le 1er novembre avec l'utilisation de DayOfYear
 </DayType>
 
 <DayTypeAssignment order="1" version="any" id="exemple:DayTypeAssignment:Exemple3">
-    <UicOperatingPeriod ref="exemple:UicOperatingPeriod:Exemple3" version="any"></UicOperatingPeriod>
+    <UicOperatingPeriodRef ref="exemple:UicOperatingPeriod:Exemple3" version="any"></UicOperatingPeriodRef>
     <DayTypeRef ref="exemple:DayType:Exemple3" version="any"></DayTypeRef>
 </DayTypeAssignment>
 
