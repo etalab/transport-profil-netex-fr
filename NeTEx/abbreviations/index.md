@@ -23,7 +23,7 @@ Les abbréviations sont classées par ordre alphabétique.
 | GT9 | Groupe de travail dédié aux données de stationnement (CN03) |
 | IFOPT | <span lang="en">Identification of Fixed Objects in Public Transport</span> |
 | LOM | Loi d'Orientation des Mobilités |
-| NaPTAN | National Public Transport Access Nodes (Grande-Bretagne) |
+| NaPTAN | <span lang="en">National Public Transport Access Nodes</span> (Grande-Bretagne) |
 | OSM | OpenStreetMap |
 | PMR | Personne à Mobilité Réduite |
 | PSH |Personne en Situation de Handicap |
