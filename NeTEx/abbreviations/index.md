@@ -21,7 +21,7 @@ Les abbréviations sont classées par ordre alphabétique.
 | ERP | Établissement Recevant du Public |
 | GT7 | Groupe de travail dédié à l'information voyageur et à l'exploitation des services de mobilité (CN03) |
 | GT9 | Groupe de travail dédié aux données de stationnement (CN03) |
-| IFOPT | Identification of Fixed Objects in Public Transport |
+| IFOPT | <span lang="en">Identification of Fixed Objects in Public Transport</span> |
 | LOM | Loi d'Orientation des Mobilités |
 | NaPTAN | National Public Transport Access Nodes (Grande-Bretagne) |
 | OSM | OpenStreetMap |
