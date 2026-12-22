@@ -1,26 +1,6 @@
-# Symboles et abbréviations
+# Abbréviations
 
-Dans le présent document, les symboles et abbréviations
-suivantes sont utilisées.
-
-## Symboles
-
-Les symboles sont classés par ordre alphabétique.
-Leur signification est propre au contexte du document.
-
-| Symbole | Signification |
-|---------|---------------|
-| CEN/TS | Spécification Technique (CEN) |
-| CEN/TC278/WG3 | Groupe de travail dédié au transport public (CEN) |
-| CEN/TC278/WG3/SG7 | Sous-groupe de travail dédié à SIRI (CEN) |
-| CEN/TC278/WG3/SG9 | Sous-groupe de travail dédié à NeTEx (CEN) |
-| CN03 | Commission de normalisation Transport public |
-| EN | Norme européenne |
-| GT7 | Group de travail dédié à l'information voyageur et à l'exploitation des services de mobilité |
-| GT7 | Group de travail dédié aux données de stationnement |
-| XSD | Schéma XML de NeTEx ou SIRI |
-
-## Abbréviations
+Dans le présent document, les abbréviations suivantes sont utilisées.
 
 Les abbréviations sont classées par ordre alphabétique.
 
@@ -30,9 +10,17 @@ Les abbréviations sont classées par ordre alphabétique.
 | AOM | Autorité Organisatrice des Mobilités |
 | AOT | Autorité Organisatrice des Transports |
 | CEN | Comité Européen de Normalisation |
+| CEN/TS | Spécification Technique (CEN) |
+| CEN/TC278/WG3 | Groupe de travail dédié au transport public (CEN) |
+| CEN/TC278/WG3/SG7 | Sous-groupe de travail dédié à SIRI (CEN) |
+| CEN/TC278/WG3/SG9 | Sous-groupe de travail dédié à NeTEx (CEN) |
+| CN03 | Commission de normalisation Transport public |
 | CNIG | Conseil National de l’Information Géographique |
+| EN | Norme européenne |
 | ERA | European Union Agency for Railways |
 | ERP | Établissement Recevant du Public |
+| GT7 | Groupe de travail dédié à l'information voyageur et à l'exploitation des services de mobilité (CN03) |
+| GT9 | Groupe de travail dédié aux données de stationnement (CN03) |
 | IFOPT | Identification of Fixed Objects in Public Transport |
 | LOM | Loi d'Orientation des Mobilités |
 | NaPTAN | National Public Transport Access Nodes (Grande-Bretagne) |
@@ -46,3 +34,4 @@ Les abbréviations sont classées par ordre alphabétique.
 | UIC | Union Internationale des Chemins de fer |
 | UML | Unified Modeling Language (Langage de modélisation unifié) |
 | VDV | Der Verband Deutscher Verkehrsunternehmen (Allemagne) |
+| XSD | Schéma XML de NeTEx ou SIRI |
