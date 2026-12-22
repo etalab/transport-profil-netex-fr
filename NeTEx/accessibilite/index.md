@@ -218,21 +218,39 @@ cheminements) ont été généralisées pour un usage de type information
 voyageur sans restriction particulière à l'accessibilité (ce qui
 correspond bien à l'approche de NeTEx).
 
-# Références normatives
+# Symboles et abréviations
 
-Les documents de référence suivants sont indispensables pour
-l'application du présent document. Pour les références datées, seule
-l'édition citée s'applique. Pour les références non datées, la dernière
-édition du document de référence s'applique (y compris les éventuels
-amendements).
+AO
 
-TS 16614-1, Network and Timetable Exchange (NeTEx) — Part 1: Public
-transport network topology exchange format
+<div class="Definition">
 
-TS 16614-2, Network and Timetable Exchange (NeTEx) — Part 2: Public
-transport scheduled timetables exchange format
+Autorité Organisatrice de Transports
 
-EN 12896, Public transport - Reference data model (Transmodel)
+</div>
+
+CNIG
+
+<div class="Definition">
+
+Conseil National de l'Information Géographique
+
+</div>
+
+OSM
+
+<div class="Definition">
+
+OpenStreetMap
+
+</div>
+
+PMR
+
+<div class="Definition">
+
+Personne à Mobilité Réduite
+
+</div>
 
 # Exigences minimales liées au code des transports et la règlementation européenne
 
@@ -1376,8 +1394,8 @@ partager des SEQUENCES DE TRONÇONS entre plusieurs CHEMINEMENTs).
 
 La figure ci-dessous en donne une illustration.
 
-![image](media/image13.png)
-*vue schématiques des CHEMINEMENTs*
+![Le CHEMINEMENT est constitué de SÉQUENCEs DE TRONÇONS. Une SÉQUENCE DE TRONÇONS est constituée de plusieurs PATH LINKs, qui commencent et se terminent sur des EXTRÉMITÉS DE TRONÇONS.](media/image13.png)
+*vue schématique des CHEMINEMENTs*
 
 Le schéma UML ci-dessous décrit la structure des cheminements dans NeTEx
 (et Transmodel).
@@ -3049,7 +3067,7 @@ Remarque : <span class="hl">plusieurs modélisations sont possibles pour les asc
 
 exemple :
 
-![schéma présentant une coupe d'un ascenseur, avec 3 SitePathLink dessinés](media/image19.png)
+![Schéma présentant une coupe d'un ascenseur desservant 2 étages : 3 tronçons de cheminements sont dessinés, l'un représente le trajet vertical de l'ascenseur, les deux autres sont les cheminements à chaque étage pour entrer et sortir de l'ascenseur.](media/image19.png)
 
 - l'équipement de l'ascenseur :
 
@@ -3838,7 +3856,7 @@ Remarque : ces définitions sont également valables pour les lignes de transpor
 
 L'espace de manœuvre (ou aire de rotation) désigne à un espace situé juste devant la porte, permettant de la manœuvrer correctement et de faire demi-tour en fauteuil roulant afin de l'emprunter. Un diamètre d'1,50 m est attendu et on peut en retrouver de chaque côté de la porte (attribut **TurningSpacePosition**).
 
-![Diamètre de giration](./media/image18.jpg)
+![Croquis d'une vue de haut d'un fauteuil roulant qui tourne sur lui-même : un diamètre de 1,50m est nécessaire pour effectuer un tour complet.](./media/image18.jpg)
 
 
 # Bibliographie

@@ -196,22 +196,23 @@ géographie) qui est prise en compte dans ce contexte, et non son
 insertion dans le contexte des services de transport (pas de références
 aux horaires, etc.).
 
-# Références normatives
+# Symboles et abréviations
 
-Les documents de référence suivants sont indispensables pour
-l'application du présent document. Pour les références datées, seule
-l'édition citée s'applique. Pour les références non datées, la dernière
-édition du document de référence s'applique (y compris les éventuels
-amendements).
+AO
 
-CEN/TS 16614-1, Network and Timetable Exchange (NeTEx) — Part 1: Public
-transport network topology exchange format
+<div class="Definition">
 
-CEN/TS 16614-2, Network and Timetable Exchange (NeTEx) — Part 2: Public
-transport scheduled timetables exchange format
+Autorité Organisatrice de Transports
 
-EN 12896, Road transport and traffic telematics - Public transport -
-Reference data model (Transmodel)
+</div>
+
+PMR
+
+<div class="Definition">
+
+Personne à Mobilité Réduite
+
+</div>
 
 # Exigences minimales liées au code des transports et la règlementation européenne
 

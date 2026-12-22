@@ -185,24 +185,15 @@ Ce sont les tarifications des services de transport au sens large
 qui sont pris en compte dans ce contexte, et non la structure de l'offre de transport
 (voir les autres parties du profil pour cela).
 
-# Références normatives
+# Symboles et abréviations
 
-Les documents de référence suivants sont indispensables pour
-l'application du présent document. Pour les références datées, seule
-l'édition citée s'applique. Pour les références non datées, la dernière
-édition du document de référence s'applique (y compris les éventuels
-amendements).
+## AO
 
-CEN/TS 16614-1, Network and Timetable Exchange (NeTEx) — Part 1: Public
-transport network topology exchange format
+Autorité Organisatrice de Transports
 
-CEN/TS 16614-2, Network and Timetable Exchange (NeTEx) — Part 2: Public
-transport scheduled timetables exchange format
+## PMR
 
-CEN/TS 16614-3, Network and Timetable Exchange (NeTEx) — Part 3: Public transport fares exchange format
-
-EN 12896, Road transport and traffic telematics - Public transport -
-Reference data model (Transmodel)
+Personne à Mobilité Réduite
 
 # Exigences minimales liées au code des transports et la règlementation européenne
 
@@ -5363,7 +5354,7 @@ grille tarifaire (***FareTable***) à une note (***Notice***) et à
 l’information sur la réduction correspondant (via un ***FarePrice***),
 ici de 30%.
 
-![](media/image26.png) *Exemple de tarif particulier pouvant justifier
+![Extrait d'une brochure tarifaire présentant un tarif entreprise : pour les salariés, les agents des administrations et les autres professionnels, sur des voyages réguliers ou occasionnels, 30% de réduction à l'achat d'un carnet de 10 billets, valable dans les deux sens.](media/image26.png) *Exemple de tarif particulier pouvant justifier
 l’usage d’une note pour le simplifier*
 
 <span class="mark">Autre élément important dans le cadre de ce profil :
