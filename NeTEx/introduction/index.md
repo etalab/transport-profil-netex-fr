@@ -83,7 +83,7 @@ NeTEx se décompose en six parties:
 -   Partie 6 : profil européen pour l'information voyageur en lien avec l'accessibilité (EPIAP)
 
 NeTEx a été développé dans le cadre du CEN/TC278/WG3/SG9 piloté par la
-France. Les premières publications de NeTEx datent de 2014 et les plus récentes de mars 2026.
+France. Les premières publications de NeTEx datent de 2014 et les plus récentes de mars 2027.
 
 Il faut noter que NeTEx a été l'occasion de renforcer les liens du
 CEN/TC278/WG3 avec le secteur ferroviaire, en particulier grâce à la
