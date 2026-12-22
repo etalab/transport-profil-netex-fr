@@ -25,20 +25,6 @@ Il contient essentiellement des objets techniques (ENTITÉ, VERSION,
 etc.) mais aussi quelques objets fonctionnels utilisés par plusieurs
 profils (MODE DE TRANSPORT, INSTITUTION, information de CONTACT, etc.).
 
-# Références normatives
-
-Les documents de référence suivants sont indispensables pour
-l'application du présent document. Pour les références datées, seule
-l'édition citée s'applique. Pour les références non datées, la dernière
-édition du document de référence s'applique (y compris les éventuels
-amendements).
-
-CEN/ TS 16614-1, Network and Timetable Exchange (NeTEx) — Part 1: Public
-transport network topology exchange format
-
-EN 12896, Road transport and traffic telematics - Public transport -
-Reference data model (Transmodel)
-
 # Symboles et abréviations
 
 * **AO** : Autorité Organisatrice de Transports

@@ -62,22 +62,6 @@ cheminements) ont été généralisées pour un usage de type information
 voyageur sans restriction particulière à l'accessibilité (ce qui
 correspond bien à l'approche de NeTEx).
 
-# Références normatives
-
-Les documents de référence suivants sont indispensables pour
-l'application du présent document. Pour les références datées, seule
-l'édition citée s'applique. Pour les références non datées, la dernière
-édition du document de référence s'applique (y compris les éventuels
-amendements).
-
-TS 16614-1, Network and Timetable Exchange (NeTEx) — Part 1: Public
-transport network topology exchange format
-
-TS 16614-2, Network and Timetable Exchange (NeTEx) — Part 2: Public
-transport scheduled timetables exchange format
-
-EN 12896, Public transport - Reference data model (Transmodel)
-
 # Symboles et abréviations
 
 AO
