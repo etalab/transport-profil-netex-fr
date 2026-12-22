@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <PublicationDelivery xmlns="http://www.netex.org.uk/netex" version="1.11:NO-NeTEx-fares:1.0" 
 	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
-	xsi:schemaLocation="http://www.netex.org.uk/netex ../../../NeTEx/xsd/NeTEx_publication.xsd">
+	xsi:schemaLocation="http://www.netex.org.uk/netex ../../../../NeTEx/xsd/NeTEx_publication.xsd">
 	<PublicationTimestamp>2025-08-19T00:00:00.0Z</PublicationTimestamp>
 	<ParticipantRef>Exemple</ParticipantRef>
 	<dataObjects>
@@ -131,10 +131,87 @@
 								</GenericParameterAssignment>
 							</validityParameterAssignments>
 						</FareStructureElement>						
-
-
 						
-						
+						<!--
+							Cas 4 : Validité sur périmètre urbain mais à destination de certains arrêts (ex: aéroports)
+
+							Les méthodes non retenues : 
+								- utilisation d'un "supplément" en fonction de la destination : pas adaptée au cas d’usage français, ni aux besoins de la billettique.
+								- le ciblage géographique de manière à conserver des définitions explicites
+								- conserver un périmètre valide sur tout le réseau, afin d'éviter de proposer le tarif sur tous les trajets même si techniquement c'est possible
+								
+							Questions : 
+								- ajouter un filtre sur mode est possible avec GenericParameterAssignment/validityParameters/VehicleModes. 
+									est-ce utile ?
+								- oblige-t-on un opérateur ou une liste d'opérateurs pour éviter les opérateurs tiers / privés ?
+									si oui, à ajouter au niveau de FareZone. Faut-il que la zone de départ et la zone d'arrivée aient les mêmes opérateurs ?
+						-->
+						<DistanceMatrixElement id="exemple:DistanceMatrixElement:SpecialDestinations" version="any">
+							<InverseAllowed>true</InverseAllowed>
+							<StartTariffZoneRef ref="exemple:FareZone:AllStopPlaces" />
+							<EndTariffZoneRef ref="exemple:FareZone:AllSpecialDestinations"/>
+							<seriesConstraints> <!-- Optionnel, permet de spécifier des "parcours" obligatoires pour que le tarif s'applique -->
+								<SeriesConstraint id="exemple:SeriesConstraint:via1" version="any">
+									<Discrete>true</Discrete> <!-- La série décrit tout le trajet -->
+									<zonesInSeries>
+										<ZoneInSeries id="exemple:ZoneInSeries:001" version="any">
+											<FareZoneRef ref="exemple:FareZone:AllStopPlaces" />
+											<InterchangeAllowed>false</InterchangeAllowed>
+										</ZoneInSeries>
+										<ZoneInSeries id="exemple:ZoneInSeries:002" version="any">
+											<FareZoneRef ref="exemple:FareZone:Via1" />
+											<InterchangeAllowed>false</InterchangeAllowed>
+										</ZoneInSeries>
+										<ZoneInSeries id="exemple:ZoneInSeries:003" version="any">
+											<FareZoneRef ref="exemple:FareZone:AllSpecialDestinations" />
+											<InterchangeAllowed>false</InterchangeAllowed>
+										</ZoneInSeries>
+									</zonesInSeries>
+								</SeriesConstraint>
+								<SeriesConstraint id="exemple:SeriesConstraint:via2" version="any">
+									<Discrete>true</Discrete> <!-- La série décrit tout le trajet -->
+									<zonesInSeries>
+										<ZoneInSeries id="exemple:ZoneInSeries:011" version="any">
+											<FareZoneRef ref="exemple:FareZone:AllStopPlaces" />
+											<InterchangeAllowed>false</InterchangeAllowed>
+										</ZoneInSeries>
+										<ZoneInSeries id="exemple:ZoneInSeries:012" version="any">
+											<FareZoneRef ref="exemple:FareZone:Via2" />
+											<InterchangeAllowed>false</InterchangeAllowed>
+										</ZoneInSeries>
+										<ZoneInSeries id="exemple:ZoneInSeries:013" version="any">
+											<FareZoneRef ref="exemple:FareZone:AllSpecialDestinations" />
+											<InterchangeAllowed>false</InterchangeAllowed>
+										</ZoneInSeries>
+									</zonesInSeries>
+								</SeriesConstraint>
+							</seriesConstraints>
+							<!-- propriétés DistanceMatrixElement non retenues dans le profil France : 
+							      - IsDirect : déjà couvert par le FSE Interchange (CanInterchange)
+								  - StartStopPointRef et EndStopPointRef : La complexité induite par les SSP étant importante, 
+								    l'utilisation des FareZone est retenue.  
+								  - StartMeetingPointRef : Pas d'usage pour le TC
+								  - FromFareSectionRef and FromFarePointInPatternRef : pas d'utilisation des FareSection pour le moment
+								  - tariffs, FareTableRef et prices.
+
+								Simplification souhaitée dans NeTEx de pouvoir référencer directement des arrêts (cf. issue 325)
+								Le filtrage par mode est fait en utilisant un FSE de type "FR:validityParameters"
+							-->
+						</DistanceMatrixElement>
+
+						<FareStructureElement id="exemple:FareStructureElement:SpecialDestinations" version="any">
+							<Name>Depuis tous les arrêts vers certains arrêts</Name>
+							<TypeOfFareStructureElementRef ref="FR:ScopingValidityParameters" versionRef="any" />
+							<validityParameterAssignments>
+								<GenericParameterAssignment id="exemple:GenericParameterAssignment:SpecialDestinations" version="any">
+									<TypeOfAccessRightAssignmentRef ref="FR:OriginDestinationTopology" />
+									<!-- <TypeOfAccessRightAssignmentRef ref="FR:OriginDestinationTopologyWithVia" /> pour spécifier l'usage de seriesConstraints ?-->
+									
+									<DistanceMatrixElementRef ref="exemple:DistanceMatrixElement:SpecialDestinations"/>
+
+								</GenericParameterAssignment>
+							</validityParameterAssignments>
+						</FareStructureElement>
 					</members>
 				</GeneralFrame>
 			</frames>
