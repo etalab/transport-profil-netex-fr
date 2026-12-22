@@ -17,7 +17,7 @@ Les abbréviations sont classées par ordre alphabétique.
 | CN03 | Commission de normalisation Transport public |
 | CNIG | Conseil National de l’Information Géographique |
 | EN | Norme européenne |
-| ERA | European Union Agency for Railways |
+| ERA | <span lang="en">European Union Agency for Railways</span> |
 | ERP | Établissement Recevant du Public |
 | GT7 | Groupe de travail dédié à l'information voyageur et à l'exploitation des services de mobilité (CN03) |
 | GT9 | Groupe de travail dédié aux données de stationnement (CN03) |
