@@ -44,9 +44,9 @@ référence pour l'échange de données théoriques des réseaux de transport en
 dans les groupes de normalisation (CN03/GT7 – Transport public / information voyageur).
 
 Ce profil a été validé et publié comme suit : 
-- travaux de révision : 2024-2025
-- date de validation en CN03 : 19 décembre 2025
-- date de publication : 6 mars 2026
+- travaux de révision : 2025-2026
+- date de validation en CN03 : 12 mars 2027
+- date de publication : 15 mars 2027
 
 ## Introduction
 
@@ -137,6 +137,11 @@ Ce document présente le profil France de NeTEx, tel que défini par le
 Groupe de Travail dédié à l'information voyageur et à l'exploitation 
 des services de mobilité (GT7) au sein de la Commission Nationale 
 de normalisation pour le transport public (CN03).
+La partie sectorielle dédiée aux Parkings est pilotée par le Groupe de 
+Travail dédié aux données de stationnement (GT9) au sein de la même 
+Commission Nationale de normalisation pour le transport public (CN03), 
+avec le soutien du GT7 pour les articulations avec les autres 
+parties du profil France de NeTEx.
 
 Le profil France de NeTEx s'articule en plusieurs parties métiers, 
 qui sont toutes complémentaires les unes aux autres.
