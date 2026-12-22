@@ -2869,7 +2869,7 @@ d'application. L'utilisation de *ValidBetween* (*FromDate*, *ToDate*) disponible
 
 L'implémentation standard dans un cas simple est donc la déclaration d'un calendrier de circulation avec
 1 DayType, 1 DayTypeAssignement et 1 UicOperatingPeriod.
-La gestion des cas complexe est explicitée après la description de UicOperatingPeriod.
+La gestion des cas complexes est explicitée après la description de UicOperatingPeriod.
 
 
 <div class="table-title">DayType – Model Element</div>
