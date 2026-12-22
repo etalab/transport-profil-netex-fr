@@ -17,6 +17,7 @@ Leur signification est propre au contexte du document.
 | CN03 | Commission de normalisation Transport public |
 | EN | Norme européenne |
 | GT7 | Group de travail dédié à l'information voyageur et à l'exploitation des services de mobilité |
+| GT7 | Group de travail dédié aux données de stationnement |
 | XSD | Schéma XML de NeTEx ou SIRI |
 
 ## Abbréviations
