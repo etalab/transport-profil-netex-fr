@@ -3302,7 +3302,7 @@ Dans les deux cas, le `ValidDayBits` a pour valeur (avec des espaces pour facili
 
 **Exemples de représentations**
 Exemple 1 : 
-Calendirer du lundi au vendredi sauf jour ferié sur la semaine du 5 au 11 mai 2025 (le 8 mai est un jeudi)
+Calendrier du lundi au vendredi sauf jours feriés sur la semaine du 5 au 11 mai 2025 (le 8 mai est un jeudi)
 ```xml
 <DayType version="any" id="exemple:DayType:Exemple1">
     <properties>
