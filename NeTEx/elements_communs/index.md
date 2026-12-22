@@ -3273,7 +3273,8 @@ soit valide ou non le jour).</span>
 |                    | ***DaysOfWeek***   |                          |                 | Champ non retenu dans le profil                       |
 
 
-**Précisions sur l'utilisation du UicOperatingPeriod :** 
+### Précisions sur l'utilisation du UicOperatingPeriod :
+
 Comme indiqué plus haut au niveau du DayType, il est fortement recommandé ne n'utiliser que des associations 
 1 DayType, 1 DayTypeAssignement et 1 UicOperatingPeriod.
 Dans le cas où un échange implique plusieurs DayTypeAssignement sur un DayType, les règles suivantes seront utilisées pour la fourniture : 
