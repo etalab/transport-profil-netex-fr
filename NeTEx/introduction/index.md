@@ -175,4 +175,4 @@ NeTEx sera nécessaire à sa bonne compréhension.
 
 **NOTE IMPORTANTE** : Le profil France est un sous-ensemble de la norme NeTEx 
 et ne possède pas de schéma XML (XSD) dédié. Pour toute validation de fichiers, 
-se référer à la XSD de NeTEx dans sa version v1.3.2 disponible sur [GitHub](https://github.com/NeTEx-CEN/NeTEx/releases/tag/v1.3.2).
+se référer à la XSD de NeTEx dans sa version v2.0 disponible sur [GitHub](https://github.com/NeTEx-CEN/NeTEx/releases/tag/v2.0).
