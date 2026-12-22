@@ -41,7 +41,10 @@ transport public et l’information des voyageurs.
 Il a pour objet de présenter le profil d’échange français de NeTEx : "format de
 référence pour l'échange de données théoriques des réseaux de transport en commun" 
 (issu des travaux *NeTEx* et *Transmodel* côté CEN) qui aujourd’hui fait consensus 
-dans les groupes de normalisation (CN03/GT7 – Transport public / information voyageur).
+dans les groupes de normalisation suivants :
+- CN03, Commission Nationale de normalisation pour le transport public ;
+- GT7, Groupe de travail dédié à l'information voyageur et à l'exploitation des services de mobilité ; 
+- GT9, Groupe de travail dédié aux données de stationnement.
 
 Ce profil a été validé et publié comme suit : 
 - travaux de révision : 2025-2026
