@@ -2,7 +2,7 @@
 
 Les exemples présentés dans cette annexe sont également disponibles
 dans le répertoire [GitHub du profil France](https://github.com/etalab/transport-profil-netex-fr)
-pour en faciliser l'usage.
+pour en faciliter l'usage.
 
 ## Exemple minimal
 
