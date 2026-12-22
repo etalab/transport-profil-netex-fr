@@ -218,22 +218,6 @@ cheminements) ont été généralisées pour un usage de type information
 voyageur sans restriction particulière à l'accessibilité (ce qui
 correspond bien à l'approche de NeTEx).
 
-# Références normatives
-
-Les documents de référence suivants sont indispensables pour
-l'application du présent document. Pour les références datées, seule
-l'édition citée s'applique. Pour les références non datées, la dernière
-édition du document de référence s'applique (y compris les éventuels
-amendements).
-
-TS 16614-1, Network and Timetable Exchange (NeTEx) — Part 1: Public
-transport network topology exchange format
-
-TS 16614-2, Network and Timetable Exchange (NeTEx) — Part 2: Public
-transport scheduled timetables exchange format
-
-EN 12896, Public transport - Reference data model (Transmodel)
-
 # Symboles et abréviations
 
 AO
@@ -1410,8 +1394,8 @@ partager des SEQUENCES DE TRONÇONS entre plusieurs CHEMINEMENTs).
 
 La figure ci-dessous en donne une illustration.
 
-![image](media/image13.png)
-*vue schématiques des CHEMINEMENTs*
+![Le CHEMINEMENT est constitué de SÉQUENCEs DE TRONÇONS. Une SÉQUENCE DE TRONÇONS est constituée de plusieurs PATH LINKs, qui commencent et se terminent sur des EXTRÉMITÉS DE TRONÇONS.](media/image13.png)
+*vue schématique des CHEMINEMENTs*
 
 Le schéma UML ci-dessous décrit la structure des cheminements dans NeTEx
 (et Transmodel).
@@ -2986,6 +2970,45 @@ et plus particulièrement les attributs *RevolvingDoor*, *AutomaticDoor*,
 | «PK»                | id                  | StairFlightIdType | 1:1              | Identifiant du STAIR FLIGHT.                                            |
 |                     | Continuing­Handrail | xsd:boolean       | 0:1              | Signale une main courante continue avec la volée de marches précédente |
 
+Exemple de modélisation recommandée pour un escalier dans le cadre du profil :
+
+![schéma présentant un escalier en 3D, avec 3 SitePathLink dessinés](media/image20.png)
+
+- l'équipement de l'escalier :
+
+```xml
+<StaircaseEquipment id="doc:StaircaseEquipment:1" version="1">
+    <StepColourContrast>true</StepColourContrast>
+    <HandrailType>bothSides</HandrailType>
+    <TopEnd>
+        <ContinuingHandrail>true</ContinuingHandrail>
+        <TexturedSurface>true</TexturedSurface>
+        <VisualContrast>true</VisualContrast>
+    </TopEnd>
+    <BottomEnd>
+        <ContinuingHandrail>true</ContinuingHandrail>
+        <TexturedSurface>false</TexturedSurface>
+        <VisualContrast>true</VisualContrast>
+    </BottomEnd>
+</StaircaseEquipment>
+```
+
+- le tronçon de cheminement de l'escalier :
+
+```xml
+<SitePathLink id="doc:SPL:1" version="1"> 
+    (...)
+    <NumberOfSteps>3</NumberOfSteps>
+    <AccessFeatureType>stairs</AccessFeatureType>
+    <TactileWarningStrip>tactileStripAtEnd</TactileWarningStrip>
+    <placeEquipments>
+            <StaircaseEquipmentRef ref="doc:StaircaseEquipment:1"/>
+    </placeEquipments>
+</SitePathLink>
+```
+
+Quelques exemples plus détaillés se trouvent dans le [répertoire GitHub du profil France](https://github.com/etalab/transport-profil-netex-fr).
+
 <div class="table-title">EscalatorEquipment (escalator) – Élément</div>
 
 | **Classification** | **Nom**                 | **Type**         | **Cardinalité** | **Description**                                                                                                              |
@@ -3050,7 +3073,7 @@ Remarque : <span class="hl">plusieurs modélisations sont possibles pour les asc
 
 exemple :
 
-![schéma présentant une coupe d'un ascenseur, avec 3 SitePathLink dessinés](media/image19.png)
+![Schéma présentant une coupe d'un ascenseur desservant 2 étages : 3 tronçons de cheminements sont dessinés, l'un représente le trajet vertical de l'ascenseur, les deux autres sont les cheminements à chaque étage pour entrer et sortir de l'ascenseur.](media/image19.png)
 
 - l'équipement de l'ascenseur :
 
@@ -3839,7 +3862,7 @@ Remarque : ces définitions sont également valables pour les lignes de transpor
 
 L'espace de manœuvre (ou aire de rotation) désigne à un espace situé juste devant la porte, permettant de la manœuvrer correctement et de faire demi-tour en fauteuil roulant afin de l'emprunter. Un diamètre d'1,50 m est attendu et on peut en retrouver de chaque côté de la porte (attribut **TurningSpacePosition**).
 
-![Diamètre de giration](./media/image18.jpg)
+![Croquis d'une vue de haut d'un fauteuil roulant qui tourne sur lui-même : un diamètre de 1,50m est nécessaire pour effectuer un tour complet.](./media/image18.jpg)
 
 
 # Bibliographie

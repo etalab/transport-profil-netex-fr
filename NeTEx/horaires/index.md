@@ -194,23 +194,6 @@ Ce sont les services de transport et leurs horaires au sens large
 compte dans ce contexte, et non la structure de l'offre de transport
 (voir les profils arrêt et réseau pour cela).
 
-# Références normatives
-
-Les documents de référence suivants sont indispensables pour
-l'application du présent document. Pour les références datées, seule
-l'édition citée s'applique. Pour les références non datées, la dernière
-édition du document de référence s'applique (y compris les éventuels
-amendements).
-
-CEN/TS 16614-1, Network and Timetable Exchange (NeTEx) — Part 1: Public
-transport network topology exchange format
-
-CEN/TS 16614-2, Network and Timetable Exchange (NeTEx) — Part 2: Public
-transport scheduled timetables exchange format
-
-EN 12896, Road transport and traffic telematics - Public transport -
-Reference data model (Transmodel)
-
 # Symboles et abréviations
 
 * **AO** : Autorité Organisatrice de Transports
