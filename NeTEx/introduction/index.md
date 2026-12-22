@@ -141,7 +141,7 @@ de normalisation pour le transport public (CN03).
 Le profil France de NeTEx s'articule en plusieurs parties métiers, 
 qui sont toutes complémentaires les unes aux autres.
 Ces parties doivent être donc considérées comme un tout uniforme
-pour l'échange de données théoriques de tranport au profil France de NeTEx.
+pour l'échange de données théoriques de transport au profil France de NeTEx.
 Les parties métiers du profil France sont : 
 
 - Éléments communs,
