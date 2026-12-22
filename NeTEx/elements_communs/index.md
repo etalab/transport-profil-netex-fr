@@ -180,20 +180,6 @@ Il contient essentiellement des objets techniques (ENTITÉ, VERSION,
 etc.) mais aussi quelques objets fonctionnels utilisés par plusieurs
 profils (MODE DE TRANSPORT, INSTITUTION, information de CONTACT, etc.).
 
-# Références normatives
-
-Les documents de référence suivants sont indispensables pour
-l'application du présent document. Pour les références datées, seule
-l'édition citée s'applique. Pour les références non datées, la dernière
-édition du document de référence s'applique (y compris les éventuels
-amendements).
-
-CEN/ TS 16614-1, Network and Timetable Exchange (NeTEx) — Part 1: Public
-transport network topology exchange format
-
-EN 12896, Road transport and traffic telematics - Public transport -
-Reference data model (Transmodel)
-
 # Symboles et abréviations
 
 * **AO** : Autorité Organisatrice de Transports
@@ -1853,8 +1839,17 @@ date proposé par le mécanisme de référence de NeTEx.
 La liste des modes utilisés est la suivante (version anglaise d'origine
 et traduction):
 
-![image](media/image3-1.png)
-*Modes*
+- <span lang="en">*air*</span> : aérien
+- <span lang="en">*bus*</span> : bus
+- <span lang="en">*coach*</span> : car
+- <span lang="en">*funicular*</span> : funiculaire
+- <span lang="en">*metro*</span> : métro
+- <span lang="en">*rail*</span> : ferré
+- <span lang="en">*trolleyBus*</span> : trolley
+- <span lang="en">*tram*</span> : tramway
+- <span lang="en">*water*</span> : maritime ou fluvial
+- <span lang="en">*cableway*</span> : transport par câble (télécabine, téléphérique, etc.)
+- <span lang="en">*other*</span> : autre, non utilisé dans le cadre du profil français
 
 ### Les sous modes
 
@@ -1864,7 +1859,7 @@ d'exploitation qui est mis en place (navette, train régional, etc.). La
 figure ci-dessous présente l'ensemble des modes normalisés.
 
 ![image](media/image4.png)
-*Sous modes*
+*Sous-modes*
 
 Par souci de clarté, les sous-modes ont été classés en relation avec un
 mode, toutefois le sous-mode "***tramTrain***" peut être utilisé
