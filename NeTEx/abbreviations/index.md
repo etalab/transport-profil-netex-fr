@@ -33,5 +33,5 @@ Les abbréviations sont classées par ordre alphabétique.
 | UFR | Usagers en Fauteuil Roulant |
 | UIC | Union Internationale des Chemins de fer |
 | UML | Unified Modeling Language (Langage de modélisation unifié) |
-| VDV | Der Verband Deutscher Verkehrsunternehmen (Allemagne) |
+| VDV | <span lang="de">Der Verband Deutscher Verkehrsunternehmen</span> (Allemagne) |
 | XSD | Schéma XML de NeTEx ou SIRI |
