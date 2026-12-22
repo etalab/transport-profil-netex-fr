@@ -3298,11 +3298,12 @@ Dans ce cas, il est possible :
   - associer un `UicOperatingPeriod` sur une periode du 01/11/2025 au 14/12/2025, avec un `ValidDayBits` correspondant au résultat 
   - ajouter tous les jours actifs un par un 
 
-Dans les deux cas, le `ValidDayBits` a pour valeur (avec des espaces pour faciliter la lecture): 
+Dans les deux cas, le `ValidDayBits` a pour valeur (avec des espaces pour faciliter la lecture) : 
 00 1111100 1111100 1111100 1111100 0000000 0000001
 
-**Exemples de représentations**
-Exemple 1 : 
+### Exemples de représentations
+
+#### Exemple 1
 Calendrier du lundi au vendredi sauf jours feriés sur la semaine du 5 au 11 mai 2025 (le 8 mai est un jeudi)
 ```xml
 <DayType version="any" id="exemple:DayType:Exemple1">
@@ -3314,7 +3315,7 @@ Calendrier du lundi au vendredi sauf jours feriés sur la semaine du 5 au 11 mai
 </DayType>
 
 <DayTypeAssignment order="1" version="any" id="exemple:DayTypeAssignment:Exemple1-1">
-    <UicOperatingPeriod ref="exemple:UicOperatingPeriod:Exemple1" version="any"></UicOperatingPeriod>
+    <UicOperatingPeriodRef ref="exemple:UicOperatingPeriod:Exemple1" version="any"></UicOperatingPeriod>
     <DayTypeRef ref="exemple:DayType:Exemple1" version="any"></DayTypeRef>
     <isAvailable>true</isAvailable> <!-- optionnel, true est la valeur par défaut-->
 </DayTypeAssignment>
@@ -3332,7 +3333,8 @@ Calendrier du lundi au vendredi sauf jours feriés sur la semaine du 5 au 11 mai
 </UicOperatingPeriod>
 ```
 
-Exemple 2 : 
+#### Exemple 2
+
 Calendrier uniquement sur le 1er novembre et le 11 novembre 2025
 ```xml
 <DayType version="any" id="exemple:DayType:Exemple2">
@@ -3364,8 +3366,8 @@ Calendrier uniquement sur le 1er novembre et le 11 novembre 2025
 </UicOperatingPeriod>
 ```
 
+#### Exemple 3
 
-Exemple 3 :
 Calendrier sur le 1er novembre avec l'utilisation de DayOfYear
 ```xml
 <DayType version="any" id="exemple:DayType:Exemple3">
