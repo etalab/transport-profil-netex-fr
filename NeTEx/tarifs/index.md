@@ -7,171 +7,12 @@ autonumbering: true
 weight: 6
 ---
 
-**Avant-propos**
-
-L’harmonisation des pratiques dans l’échange des données relatives aux
-offres de transport est essentielle :
-
-- pour l’usager, aux fins d’une présentation homogène et compréhensible
-  de l’offre de transport et de l’engagement sous-jacent des
-  organisateurs (autorités organisatrices et opérateurs de transports) ;
-
-- pour les AOT, de manière à fédérer des informations homogènes venant
-  de chacun des opérateurs de transports qui travaillent pour elle.
-  L’harmonisation des échanges, et en particulier le présent profil,
-  pourra le cas échéant être imposé par voie contractuelle. Cette
-  homogénéité des formats d’information permet d’envisager la mise en
-  place de systèmes d’information multimodaux, produisant une
-  information globale de l’offre de transports sur un secteur donné, et
-  garantir le fonctionnement des services d’information, en particulier
-  des calculateurs d’itinéraires, et la cohérence des résultats, que ces
-  services soient directement intégrés dans ces systèmes d’information
-  multimodaux ou qu’ils puisent leurs informations sur des bases de
-  données réparties ;
-
-- pour les opérateurs, qui pourront utiliser ce format d’échange pour
-  leurs systèmes de planification, les systèmes d’aide à l’exploitation,
-  leurs systèmes billettiques et leurs systèmes d’information voyageur
-  (information planifiée et information temps réel) ;
-
-- pour les industriels et développeurs pour pérenniser et fiabiliser
-  leurs investissements sur les formats d’échanges implémentés par les
-  systèmes qu’ils réalisent, tout en limitant fortement l’effort de
-  spécification lié aux formats d’échange ;
-
-Ce document est le fruit de la collaboration entre les différents
-partenaires des autorités organisatrices de transports, opérateurs,
-industriels et développeurs de solutions et de systèmes informatiques
-ayant pour objet l’aide à l’exploitation du transport public et
-l’information des voyageurs. Il a pour objet de présenter le profil
-d’échange Profil NeTEx Tarifs : "format de référence pour l'échange de
-données de description des offres tarifaires" (issu des travaux NeTEx,
-et Transmodel) qui aujourd’hui fait consensus dans les groupes de
-normalisation (CN03/GT7 – Transport public / information voyageur).
-
-Ce document a été validé et publié comme suit : 
-- travaux de révision : 2024-2025
-- date de validation en CN03 : 19 décembre 2025
-- date de publication : 6 mars 2026
-
-**Introduction**
-
-Le présent document fait partie du profil France de NeTEx.
-
-NeTEx (CEN/TS 16614 series) propose un format et des
-services d'échange de données de description de l'offre de transport
-planifiée, basé sur Transmodel (EN 12896 series) et l’ancienne norme IFOPT (EN
-28701). NeTEx permet non seulement d'assurer les échanges pour les
-systèmes d'information voyageur mais traite aussi l’ensemble des
-concepts nécessaires en entrée et sortie des systèmes de planification
-de l'offre (graphiquage, etc.) et des SAE (Systèmes d’Aide à
-l’Exploitation).
-
-NeTEx se décompose en six parties:
-
--   Partie 1 : topologie des réseaux (les réseaux, les lignes, les
-    parcours commerciaux les missions commerciales, les arrêts et lieux
-    d’arrêts, les correspondances et les éléments géographiques en se
-    limitant au strict minimum pour l’information voyageur)
-
--   Partie 2 : horaires théoriques (les courses commerciales, les heures
-    de passage graphiquées, les jours types associés ainsi que les
-    versions des horaires)
-
--   Partie 3 : information tarifaire (uniquement à vocation
-    d’information voyageur)
-
--   Partie 4 : profil européen pour l'information voyageur (EPIP)
-
--   Partie 5 : nouveaux modes (les véhicules partagés en libre service, les courses partagées, etc.)
-
--   Partie 6 : profil européen pour l'information voyageur en lien avec l'accessibilité (EPIAP)
-
-NeTEx a été développé dans le cadre du CEN/TC 278/WG 3/SG 9 piloté par
-la France. Les premières publications de NeTEx datent de 2014 et les plus récentes de mars 2026.
-
-Il faut noter que NeTEx a été l'occasion de renforcer les liens du
-CEN/TC278/WG3 avec le secteur ferrovaire, en particulier grâce à la
-participation de l'ERA (Agence Européen du Rail, qui a intégré NeTEx
-dans la directive Européenne 454/2011 TAP-TSI ) et de l'UIC (Union
-International des Chemins de fer).
-
-Les normes, dans leur définition même, sont des « documents établis par
-consensus ». Celles du CEN/TC278 sont de plus établies à un niveau
-européen, en prenant donc en compte des exigences qui dépassent souvent
-le périmètre national.
-
-Il en résulte des normes qui sont relativement volumineuses et dont le
-périmètre dépasse souvent largement les besoins d'une utilisation
-donnée. Ainsi, à titre d'exemple, SIRI propose toute une série d'options
-ou de mécanismes dont la vocation est d'assurer la compatibilité avec
-les systèmes développés en Allemagne dans le contexte des VDV 453/454.
-De même, SIRI propose des services dédiés à la gestion des
-correspondances garanties, services qui, s'ils sont dès aujourd'hui
-pertinents en Suisse ou en Allemagne, sont pratiquement inexistants en
-France.
-
-De plus, un certain nombre de spécificités locales ou nationales peuvent
-amener à préciser l'usage ou la codification qui sera utilisée pour
-certaines informations. Par exemple, les Anglais disposant d'un
-référentiel national d'identification des points d'arrêts (NaPTAN), ils
-imposeront naturellement que cette codification soit utilisée dans les
-échanges SIRI, ce que ne feront pas les autres pays européens.
-
-Enfin, certains éléments proposés par ces normes sont facultatifs et il
-convient, lors d'une implémentation, de décider si ces éléments seront
-ou non implémentés.
-
-L'utilisation des normes liées à l'implémentation de l'interopérabilité
-pour le transport en commun passe donc systématiquement par la
-définition d'un profil (local agreement, en anglais). Concrètement, le
-profil est un document complémentaire à la norme et qui en précise les
-règles de mise en œuvre dans un contexte donné. Le profil contient donc
-des informations comme :
-
-- détail des services utilisés,
-
-- détail des objets utilisés dans un échange,
-
-- précisions sur les options proposées par la norme,
-
-- précision sur les éléments facultatifs,
-
-- précision sur les codifications à utiliser,
-
-- etc.
-
-Ce document présente la partie Tarifs du profil France de NeTEx, tel que défini par le Groupe de Travail dédié à l'information voyageur et à l'exploitation des services de mobilité (GT7) au sein de la Commission Nationale de normalisation pour le transport public (CN03).
-
-D'autres parties du profil France de NeTEx sont disponibles (arrêts, réseau, horaire, accessibilité, parking). Ils
-sont tous complémentaires les uns des autres (sans recouvrement) et
-s'appuient tous sur le document: **NeTEx - Profil France - Éléments communs.** Il conviendra de se référer à ce document pour tous
-les éléments utilisés dans le présent document, et dont la structure
-n'est pas détaillée.
-
-
-Ce profil d’échange a pour objectif de décrire et de structurer
+Cette partie du profil France a pour objectif de décrire et de structurer
 précisément les éléments nécessaires à une bonne information de
-description des tarifs de transport public de façon :
-
-- à pouvoir les présenter d’une manière homogène et compréhensible à
-  l’usager des transports publics sur des supports différents (papier ou
-  Internet),
-
-- à pouvoir les échanger entre systèmes d’information (systèmes
-  d’information voyageurs et systèmes d’information multimodale,
-  systèmes d’aide à l’exploitation, systèmes de planification, systèmes
-  billettiques, etc.).
+description **des tarifs des services de transport public**.
 
 Les éléments présentés ci-dessous couvrent donc l’ensemble des concepts
-propres à la description des offres tarifaires (on notera que le prix
-n’est que l’un des élément possible de description de l’offre tarifaire,
-et que le prix n’est pas toujours connu, notamment dans le cas des
-tarifs dits « yieldés »).
-
-NOTE **IMPORTANTE** Ce document étant un profil d'échange de NeTEx, il
-ne se substitue en aucun cas à NeTEx, et un minimum de connaissance de
-NeTEx sera nécessaire à sa bonne compréhension.
+propres à la description des tarifs.
 
 # Domaine d'application
 
@@ -184,26 +25,6 @@ ainsi que pour leur présentation aux voyageurs.
 Ce sont les tarifications des services de transport au sens large
 qui sont pris en compte dans ce contexte, et non la structure de l'offre de transport
 (voir les autres parties du profil pour cela).
-
-# Références normatives
-
-Les documents de référence suivants sont indispensables pour
-l'application du présent document. Pour les références datées, seule
-l'édition citée s'applique. Pour les références non datées, la dernière
-édition du document de référence s'applique (y compris les éventuels
-amendements).
-
-CEN/TS 16614-1, Network and Timetable Exchange (NeTEx) — Part 1: Public
-transport network topology exchange format
-
-CEN/TS 16614-2, Network and Timetable Exchange (NeTEx) — Part 2: Public
-transport scheduled timetables exchange format
-
-CEN/TS 16614-3, Network and Timetable Exchange (NeTEx) — Part 3: Public transport fares exchange format
-
-EN 12896, Road transport and traffic telematics - Public transport -
-Reference data model (Transmodel)
-
 
 # Symboles et abréviations
 
@@ -5374,7 +5195,7 @@ grille tarifaire (***FareTable***) à une note (***Notice***) et à
 l’information sur la réduction correspondant (via un ***FarePrice***),
 ici de 30%.
 
-![](media/image26.png) *Exemple de tarif particulier pouvant justifier
+![Extrait d'une brochure tarifaire présentant un tarif entreprise : pour les salariés, les agents des administrations et les autres professionnels, sur des voyages réguliers ou occasionnels, 30% de réduction à l'achat d'un carnet de 10 billets, valable dans les deux sens.](media/image26.png) *Exemple de tarif particulier pouvant justifier
 l’usage d’une note pour le simplifier*
 
 <span class="mark">Autre élément important dans le cadre de ce profil :
