@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" version="2.5" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.netex.org.uk/netex ../../../../../../../Documents/GitHub/TransmodelEcosystem/NeTEx/xsd/NeTEx_publication.xsd">
+	<!--- =============== ENTETE =========== -->
+	<PublicationTimestamp>2026-12-19T09:30:47.0Z</PublicationTimestamp>
+	<ParticipantRef>GT9</ParticipantRef>
+	<!-- ========== DONNEES =========== -->
+	<dataObjects>
+		<!-- =========================================== -->
+		<GeneralFrame id="exemple:GeneralFrame:myFrame01" version="2.0:FR-NETEX-2.5">
+			<TypeOfFrameRef ref="FR:TypeOfFrame:NETEX_TARIF"/>
+			<members>
+				<!-- STRUCTURE TARIFAIRE ET DROITS DE BASE -->
+				<ParkingTariff id="exemple:75105:ParkingTariff:076:Qpark" version="any">
+				  <Name>Tarif principal</Name>
+				  <noticeAssignments>
+					<NoticeAssignmentView>
+					  <Text>Gratuit pour les personnes &#xE0; mobilit&#xE9; r&#xE9;duite</Text>
+					</NoticeAssignmentView>
+				  </noticeAssignments>
+				  <ParkingUserType>allUsers</ParkingUserType>
+				  <!-- peut prendre des valeurs comme "registeredDisabled" -->
+				  <appliesTo>
+					<ParkingRef ref="exemple:75105:Parking:076:Qpark"/>
+					<!-- Note: plusieurs Parkings peuvent partager la même tarification -->
+				  </appliesTo>
+				  <parkingChargeBands>
+					<ParkingChargeBand id="exemple:ParkingChargeBand:01" version="any">
+					  <MaximumStay>PT1H</MaximumStay>
+					  <prices>
+						<TimeIntervalPrice id="exemple:TimeIntervalPrice:01:LOC" version="any">
+						  <Amount>4.4</Amount>
+						</TimeIntervalPrice>
+					  </prices>
+					</ParkingChargeBand>
+					<ParkingChargeBand id="exemple:ParkingChargeBand:02" version="any">
+					  <MaximumStay>PT2H</MaximumStay>
+					  <prices>
+						<TimeIntervalPrice id="exemple:TimeIntervalPrice:02:LOC" version="any">
+						  <Amount>7.7</Amount>
+						</TimeIntervalPrice>
+					  </prices>
+					</ParkingChargeBand>
+					<ParkingChargeBand id="exemple:ParkingChargeBand:03" version="any">
+					  <MaximumStay>PT3H</MaximumStay>
+					  <prices>
+						<TimeIntervalPrice id="exemple:TimeIntervalPrice:03:LOC" version="any">
+						  <Amount>12.1</Amount>
+						</TimeIntervalPrice>
+					  </prices>
+					</ParkingChargeBand>
+					<ParkingChargeBand id="exemple:ParkingChargeBand:04" version="any">
+					  <MaximumStay>PT4H</MaximumStay>
+					  <prices>
+						<TimeIntervalPrice id="exemple:TimeIntervalPrice:04:LOC" version="any">
+						  <Amount>16.5</Amount>
+						</TimeIntervalPrice>
+					  </prices>
+					</ParkingChargeBand>
+					<ParkingChargeBand id="exemple:ParkingChargeBand:05" version="any">
+					  <MaximumStay>P1D</MaximumStay>
+					  <prices>
+						<TimeIntervalPrice id="exemple:TimeIntervalPrice:05:LOC" version="any">
+						  <Amount>39.6</Amount>
+						</TimeIntervalPrice>
+					  </prices>
+					</ParkingChargeBand>
+				  </parkingChargeBands>
+				</ParkingTariff>
+				<ParkingTariff id="exemple:75105:ParkingTariff:077:Qpark" version="any">
+				  <Name>Tarif abonnement</Name>
+				  <appliesTo>
+					<ParkingRef ref="exemple:75105:Parking:076:Qpark"/>
+					<!-- Note: plusieurs Parkings peuvent partager la même tarification -->
+				  </appliesTo>
+				</ParkingTariff>
+				<UserProfile id="exemple:UserProfile:001:LOC" version="any">
+				  <!-- Plein tarif classique -->
+				  <Name>R&#xE9;sident</Name>
+				  <Description>Profil r&#xE9;sident pour tarif r&#xE9;duit</Description>
+				  <LocalResident>true</LocalResident>
+				</UserProfile>
+				<UserProfile id="exemple:UserProfile:002:LOC" version="any">
+				  <!-- Plein tarif classique -->
+				  <Name>Non R&#xE9;sident</Name>
+				  <Description>Profil non r&#xE9;sident</Description>
+				  <LocalResident>false</LocalResident>
+				</UserProfile>
+				<UsageValidityPeriod version="any" id="exemple:UsageValidityPeriod:001:LOC">
+				  <ValidityPeriodType>seasonTicket</ValidityPeriodType>
+				  <StandardDuration>P1M</StandardDuration>
+				</UsageValidityPeriod>
+				<!-- FARE TABLE -->
+				<!-- Pour chaque cellule: Prix / ParkingTariff-UsageValidityPeriodRef-UserProfile -->
+				<FareTable version="any" id="exemple:FareTable:001:LOC">
+				  <Name> Tarifs particuliers the Parking PATRIARCHES</Name>
+				  <cells>
+					<Cell version="any" id="exemple:Cell:001:LOC" order="1">
+					  <ParkingPrice id="lFR-Tarif-Example:ParkingPrice:001:LOC" version="any">
+						<Name>Tarif r&#xE9;sident</Name>
+						<Amount>232</Amount>
+					  </ParkingPrice>
+					  <PriceableObjectRef ref="FR:75105:ParkingTariff:077:Qpark"/>
+					  <!-- Pour faire le lien avec le Parking -->
+					  <UserProfileRef version="any" ref="exemple:UserProfile:001:LOC"/>
+					  <!-- reference vers "résident" -->
+					  <UsageValidityPeriodRef ref="exemple:UsageValidityPeriod:001:LOC"/>
+					</Cell>
+					<Cell version="any" id="exemple:Cell:002:LOC" order="2">
+					  <ParkingPrice id="exemple:Cell:002:LOC" version="any">
+						<Name>Tarif non r&#xE9;sident</Name>
+						<Amount>290</Amount>
+					  </ParkingPrice>
+					  <PriceableObjectRef ref="FR:75105:ParkingTariff:077:Qpark"/>
+					  <!-- Pour faire le lien avec le Parking -->
+					  <UserProfileRef version="any" ref="exemple:UserProfile:002:LOC"/>
+					  <!-- reference vers "non résident" -->
+					  <UsageValidityPeriodRef ref="exemple:UsageValidityPeriod:001:LOC"/>
+					</Cell>
+					<!-- etc. -->
+				  </cells>
+				</FareTable>
+			</members>
+		</GeneralFrame>
+	</dataObjects>
+</PublicationDelivery>
