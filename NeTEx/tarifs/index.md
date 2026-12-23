@@ -7,171 +7,12 @@ autonumbering: true
 weight: 6
 ---
 
-**Avant-propos**
-
-L’harmonisation des pratiques dans l’échange des données relatives aux
-offres de transport est essentielle :
-
-- pour l’usager, aux fins d’une présentation homogène et compréhensible
-  de l’offre de transport et de l’engagement sous-jacent des
-  organisateurs (autorités organisatrices et opérateurs de transports) ;
-
-- pour les AOT, de manière à fédérer des informations homogènes venant
-  de chacun des opérateurs de transports qui travaillent pour elle.
-  L’harmonisation des échanges, et en particulier le présent profil,
-  pourra le cas échéant être imposé par voie contractuelle. Cette
-  homogénéité des formats d’information permet d’envisager la mise en
-  place de systèmes d’information multimodaux, produisant une
-  information globale de l’offre de transports sur un secteur donné, et
-  garantir le fonctionnement des services d’information, en particulier
-  des calculateurs d’itinéraires, et la cohérence des résultats, que ces
-  services soient directement intégrés dans ces systèmes d’information
-  multimodaux ou qu’ils puisent leurs informations sur des bases de
-  données réparties ;
-
-- pour les opérateurs, qui pourront utiliser ce format d’échange pour
-  leurs systèmes de planification, les systèmes d’aide à l’exploitation,
-  leurs systèmes billettiques et leurs systèmes d’information voyageur
-  (information planifiée et information temps réel) ;
-
-- pour les industriels et développeurs pour pérenniser et fiabiliser
-  leurs investissements sur les formats d’échanges implémentés par les
-  systèmes qu’ils réalisent, tout en limitant fortement l’effort de
-  spécification lié aux formats d’échange ;
-
-Ce document est le fruit de la collaboration entre les différents
-partenaires des autorités organisatrices de transports, opérateurs,
-industriels et développeurs de solutions et de systèmes informatiques
-ayant pour objet l’aide à l’exploitation du transport public et
-l’information des voyageurs. Il a pour objet de présenter le profil
-d’échange Profil NeTEx Tarifs : "format de référence pour l'échange de
-données de description des offres tarifaires" (issu des travaux NeTEx,
-et Transmodel) qui aujourd’hui fait consensus dans les groupes de
-normalisation (CN03/GT7 – Transport public / information voyageur).
-
-Ce document a été validé et publié comme suit : 
-- travaux de révision : 2024-2025
-- date de validation en CN03 : 19 décembre 2025
-- date de publication : 6 mars 2026
-
-**Introduction**
-
-Le présent document fait partie du profil France de NeTEx.
-
-NeTEx (CEN/TS 16614 series) propose un format et des
-services d'échange de données de description de l'offre de transport
-planifiée, basé sur Transmodel (EN 12896 series) et l’ancienne norme IFOPT (EN
-28701). NeTEx permet non seulement d'assurer les échanges pour les
-systèmes d'information voyageur mais traite aussi l’ensemble des
-concepts nécessaires en entrée et sortie des systèmes de planification
-de l'offre (graphiquage, etc.) et des SAE (Systèmes d’Aide à
-l’Exploitation).
-
-NeTEx se décompose en six parties:
-
--   Partie 1 : topologie des réseaux (les réseaux, les lignes, les
-    parcours commerciaux les missions commerciales, les arrêts et lieux
-    d’arrêts, les correspondances et les éléments géographiques en se
-    limitant au strict minimum pour l’information voyageur)
-
--   Partie 2 : horaires théoriques (les courses commerciales, les heures
-    de passage graphiquées, les jours types associés ainsi que les
-    versions des horaires)
-
--   Partie 3 : information tarifaire (uniquement à vocation
-    d’information voyageur)
-
--   Partie 4 : profil européen pour l'information voyageur (EPIP)
-
--   Partie 5 : nouveaux modes (les véhicules partagés en libre service, les courses partagées, etc.)
-
--   Partie 6 : profil européen pour l'information voyageur en lien avec l'accessibilité (EPIAP)
-
-NeTEx a été développé dans le cadre du CEN/TC 278/WG 3/SG 9 piloté par
-la France. Les premières publications de NeTEx datent de 2014 et les plus récentes de mars 2026.
-
-Il faut noter que NeTEx a été l'occasion de renforcer les liens du
-CEN/TC278/WG3 avec le secteur ferrovaire, en particulier grâce à la
-participation de l'ERA (Agence Européen du Rail, qui a intégré NeTEx
-dans la directive Européenne 454/2011 TAP-TSI ) et de l'UIC (Union
-International des Chemins de fer).
-
-Les normes, dans leur définition même, sont des « documents établis par
-consensus ». Celles du CEN/TC278 sont de plus établies à un niveau
-européen, en prenant donc en compte des exigences qui dépassent souvent
-le périmètre national.
-
-Il en résulte des normes qui sont relativement volumineuses et dont le
-périmètre dépasse souvent largement les besoins d'une utilisation
-donnée. Ainsi, à titre d'exemple, SIRI propose toute une série d'options
-ou de mécanismes dont la vocation est d'assurer la compatibilité avec
-les systèmes développés en Allemagne dans le contexte des VDV 453/454.
-De même, SIRI propose des services dédiés à la gestion des
-correspondances garanties, services qui, s'ils sont dès aujourd'hui
-pertinents en Suisse ou en Allemagne, sont pratiquement inexistants en
-France.
-
-De plus, un certain nombre de spécificités locales ou nationales peuvent
-amener à préciser l'usage ou la codification qui sera utilisée pour
-certaines informations. Par exemple, les Anglais disposant d'un
-référentiel national d'identification des points d'arrêts (NaPTAN), ils
-imposeront naturellement que cette codification soit utilisée dans les
-échanges SIRI, ce que ne feront pas les autres pays européens.
-
-Enfin, certains éléments proposés par ces normes sont facultatifs et il
-convient, lors d'une implémentation, de décider si ces éléments seront
-ou non implémentés.
-
-L'utilisation des normes liées à l'implémentation de l'interopérabilité
-pour le transport en commun passe donc systématiquement par la
-définition d'un profil (local agreement, en anglais). Concrètement, le
-profil est un document complémentaire à la norme et qui en précise les
-règles de mise en œuvre dans un contexte donné. Le profil contient donc
-des informations comme :
-
-- détail des services utilisés,
-
-- détail des objets utilisés dans un échange,
-
-- précisions sur les options proposées par la norme,
-
-- précision sur les éléments facultatifs,
-
-- précision sur les codifications à utiliser,
-
-- etc.
-
-Ce document présente la partie Tarifs du profil France de NeTEx, tel que défini par le Groupe de Travail dédié à l'information voyageur et à l'exploitation des services de mobilité (GT7) au sein de la Commission Nationale de normalisation pour le transport public (CN03).
-
-D'autres parties du profil France de NeTEx sont disponibles (arrêts, réseau, horaire, accessibilité, parking). Ils
-sont tous complémentaires les uns des autres (sans recouvrement) et
-s'appuient tous sur le document: **NeTEx - Profil France - Éléments communs.** Il conviendra de se référer à ce document pour tous
-les éléments utilisés dans le présent document, et dont la structure
-n'est pas détaillée.
-
-
-Ce profil d’échange a pour objectif de décrire et de structurer
+Cette partie du profil France a pour objectif de décrire et de structurer
 précisément les éléments nécessaires à une bonne information de
-description des tarifs de transport public de façon :
-
-- à pouvoir les présenter d’une manière homogène et compréhensible à
-  l’usager des transports publics sur des supports différents (papier ou
-  Internet),
-
-- à pouvoir les échanger entre systèmes d’information (systèmes
-  d’information voyageurs et systèmes d’information multimodale,
-  systèmes d’aide à l’exploitation, systèmes de planification, systèmes
-  billettiques, etc.).
+description **des tarifs des services de transport public**.
 
 Les éléments présentés ci-dessous couvrent donc l’ensemble des concepts
-propres à la description des offres tarifaires (on notera que le prix
-n’est que l’un des élément possible de description de l’offre tarifaire,
-et que le prix n’est pas toujours connu, notamment dans le cas des
-tarifs dits « yieldés »).
-
-NOTE **IMPORTANTE** Ce document étant un profil d'échange de NeTEx, il
-ne se substitue en aucun cas à NeTEx, et un minimum de connaissance de
-NeTEx sera nécessaire à sa bonne compréhension.
+propres à la description des tarifs.
 
 # Domaine d'application
 
@@ -184,572 +25,6 @@ ainsi que pour leur présentation aux voyageurs.
 Ce sont les tarifications des services de transport au sens large
 qui sont pris en compte dans ce contexte, et non la structure de l'offre de transport
 (voir les autres parties du profil pour cela).
-
-# Références normatives
-
-Les documents de référence suivants sont indispensables pour
-l'application du présent document. Pour les références datées, seule
-l'édition citée s'applique. Pour les références non datées, la dernière
-édition du document de référence s'applique (y compris les éventuels
-amendements).
-
-CEN/TS 16614-1, Network and Timetable Exchange (NeTEx) — Part 1: Public
-transport network topology exchange format
-
-CEN/TS 16614-2, Network and Timetable Exchange (NeTEx) — Part 2: Public
-transport scheduled timetables exchange format
-
-CEN/TS 16614-3, Network and Timetable Exchange (NeTEx) — Part 3: Public transport fares exchange format
-
-EN 12896, Road transport and traffic telematics - Public transport -
-Reference data model (Transmodel)
-
-# Termes et définitions
-
-Pour les besoins du présent document, les termes et définitions suivants
-s'appliquent. Ils sont directement issus de Transmodel et NeTEx. Pour
-une information complète, il conviendra toutefois de se référer au
-document normatif.
-
-NOTE Les définitions ci-dessus sont des traductions littérales du
-document normatif. Seules les définitions spécifiques du profil tarif sont
-proposées ici, celles relatives aux autres profils sont disponibles dans
-les profils correspondants.
-
-## ACCESS RIGHT IN PRODUCT (DROIT D’ACCÈS D’UN PRODUIT tarifaire)
-
-Un ÉLÉMENT VALIDABLE (VALIDABLE ELEMENT) faisant partie d’un PRODUIT
-TARIFAIRE PRÉDÉFINI (PRE-ASSIGNED FARE PRODUCT), éventuellement incluant
-un numéro d’ordre dans un ensemble d’ ÉLÉMENTs VALIDABLEs regroupés pour
-définir les droits d’accès de ce PRODUIT TARIFAIRE PRÉDÉFINI
-
-## ACCESS RIGHT PARAMETER ASSIGNMENT (AFFECTATION DES PARAMÈTRES DES DROITS D'ACCÈS)
-
-L'affectation d'un paramètre tarifaire (faisant référence à la
-géographie, au temps, à la qualité ou à l'usage) à un élément d'un
-système tarifaire (droit d'accès, accès validé, moyen de contrôle,
-etc.).
-
-## AMOUNT OF PRICE UNIT (MONTANT D’UNITÉS TARIFAIRE)
-
-PRODUIT TARIFAIRE constitué d'une valeur stockée d'UNITÉS TARIFAIRE : une
-somme d'argent sur un porte-monnaie électronique, une quantité d'unités
-transport sur une carte, etc.
-
-## BORDER POINT (POINT FRONTALIER)
-
-Un POINT sur le Réseau marquant une limite pour le calcul tarifaire.
-Peut ou non être un POINT D'ARRÊT PLANIFIÉ.
-
-## CAPPED DISCOUNT RIGHT (REDUCTION PAR PLAFONNEMENT)
-
-Spécialisation du DROIT A REDUCTION utilisé pour les tarifications de
-type « pay-as-you-go », où une fois qu'un certain niveau de consommation
-a été atteint dans un intervalle de temps donné, un plafond (tel que
-spécifié par une ou plusieurs RÈGLES DE PLAFONNEMENT) est appliqué, par
-exemple en limitant le coût, pour toute utilisation au cours d’une même
-journée, au prix d'un passe journalier.
-
-## CELL (CELLULE)
-
-Une combinaison unique de caractéristique au sein d'un GRILLE TARIFAIRE,
-utilisée pour associer un prix à un élément de tarif.
-
-## CHARGING MOMENT (MOMENT DE PAIMENT)
-
-Une classification des PRODUITS TARIFAIRES selon le mode de paiement et
-le type de compte : pré-paiement à usage unique, pré-paiement avec débit
-sur carte, pré-paiement sans enregistrement de consommation (pass),
-post- paiement etc...
-
-## CHARGING POLICY (POLITIQUE DE PAIEMENT)
-
-Paramètre régissant le montant minimum et le crédit autorisé lors de la
-consommation d'un PRODUIT TARIFAIRE.
-
-## CLASS OF USE (CLASSE D’UTILISATION)
-
-Une classification des tarifs et autres classes de services par
-catégorie d'utilisateur autorisé à les utiliser.
-
-## COMMERCIAL PROFILE (PROFIL COMMERCIALE)
-
-Catégorisation d'utilisateurs en fonction de leurs relations
-commerciales avec l'opérateur (fréquence d'utilisation, montant
-d'achat…), souvent utilisée pour les remises.
-
-## COMPANION PROFILE (PROFIL D’ACCOMPAGNATEUR)
-
-Le nombre et les caractéristiques des personnes autorisées à voyager en
-tant qu’accompagnateur d'un autre PROFIL UTILISATEUR.
-
-## DISTANCE MATRIX ELEMENT (ÉLÉMENT DE MATRICE DE DISTANCES)
-
-Une cellule d'une matrice origine-destination pour les ZONES TARIFAIRES
-ou POINTS D'ARRÊT, exprimant une distance tarifaire pour le trajet
-correspondant : valeur en km, nombre d'unités tarifaires etc.
-
-## DISTRIBUTION ASSIGNMENT (AFFECTATION DE DISTRIBUTION)
-
-Une affectation du CANAL DE DISTRIBUTION par lequel un produit peut ou
-non être distribué.
-
-## DISTRIBUTION CHANNEL (CANAL DE DISTRIBUTION)
-
-Un type de point de vente pour la vente d'un produit.
-
-## DISTRIBUTION VALIDITY PARAMETERS (PARAMÈTRE DE VALIDITÉ POUER LA DISTRIBUTION)
-
-Un type de PARAMÈTRE DE VALIDITÉ lié à la distribution des produits
-tarifaires.
-
-## ELIGIBILITY CHANGE POLICY (POLITIQUE POUR LE CHANGEMENT D’ÉLIGIBILITÉ)
-
-La politique à appliquer si l'éligibilité d'un utilisateur, en tant que
-PROFIL UTILISATEUR, change.
-
-## ENTITLEMENT GIVEN (DROIT OBTENU)
-
-Paramètre indiquant si un PRODUIT TARIFAIRE particulier donne le droit
-d'acheter ou d'utiliser un droit d'accès.
-
-## ENTITLEMENT PRODUCT (PRODUIT OUVRANT DES DROITS)
-
-Une condition préalable pour accéder à un service ou pour acheter un
-PRODUIT TARIFAIRE délivré par une organisation qui peut ne pas être un
-opérateur transport public (par exemple, une carte militaire).
-
-## ENTITLEMENT REQUIRED (DROIT REQUIS)
-
-Paramètre indiquant si un PRODUIT TARIFAIRE nécessite un droit ou
-autorisation particulière pour pouvoir l’acheter ou l’utiliser.
-
-## EXCHANGING (ÉCHANGE)
-
-Si et comment le droit d'accès peut être échangé contre un autre droit
-d'accès.
-
-## FARE DEMAND FACTOR (FACTEUR TARIFAIRE LIÉ À LA DEMENADE)
-
-Un ensemble nommé de paramètres définissant une période de déplacement
-avec un prix donné, par exemple heures creuses, heures pleines, super
-heures creuses, etc.
-
-## FARE ELEMENT IN SEQUENCE (D’ÉLÉMENT TARIFAIRE EN SÉQUENCE)
-
-Un ÉLÉMENT TARIFAIRE faisant partie d'un ensemble, y compris son ordre
-éventuel dans la séquence d'ÉLÉMENTS TARIFAIRE.
-
-## FARE POINT IN JOURNEY PATTERN (POINT TARIFAIRE DANS UN PARCOURS)
-
-Un POINT SUR PARCOURS qui représente le début ou la fin d'une SECTION
-TARIFAIRE, ou un point utilisé pour définir une CONTRAINTE DE SÉRIE.
-
-## FARE PRICE (PRIX)
-
-Caractéristiques de prix définies par défaut caractérisant les
-différents GROUPES DE PRIX.
-
-## FARE PRODUCT (PRODUIT TARIFAIRE)
-
-Un élément commercialisable immatériel (droits d'accès, droits de
-remise, etc.), propre à un MOMENT DE PAIEMENT.
-
-## FARE QUOTA FACTOR (FACTEUR DE QUOTA TARIFAIRE)
-
-Un ensemble paramètres définissant un nombre maximal de tarifs
-disponibles pour une dénomination donnée.
-
-## FARE SCHEDULED STOP POINT (POINT D’ARRÊT TARIFAIRE)
-
-Une spécialisation de POINT D'ARRÊT PLANIFIÉ décrivant un arrêt avec des
-caractéristiques tarifaires en lien avec l’itinéraire.
-
-## FARE SECTION (SECTION TARIFAIRE)
-
-Subdivision d'un PARCOURS constitué de POINTs consécutifs sur ce
-PARCOURS, utilisée pour définir un élément de la structure tarifaire.
-
-## FARE STRUCTURE ELEMENT (ÉLÉMENT DE STRUCTURE TARIFAIRE)
-
-Une séquence ou un ensemble d'éléments tarifaires auxquels sont
-appliquées des règles de limitation des droits d'accès et de calcul des
-prix (structure tarifaire).
-
-## FARE STRUCTURE ELEMENT IN SEQUENCE (ÉLÉMENTS DE STRUCTURE TARIFAIRE EN SÉQUENCE)
-
-Un ÉLÉMENT DE STRUCTURE TARIFAIRE faisant partie d'un ÉLÉMENT VALIDABLE,
-y compris son ordre éventuel dans la séquence d'ÉLÉMENTS DE STRUCTURE
-TARIFAIRE formant cet ÉLÉMENT VALIDABLE, et son éventuelle limitation
-quantitative.
-
-## FARE TABLE (GRILLE TARIFAIRE)
-
-Un regroupement de prix pouvant être associé à tout ou partie des
-éléments suivants : ÉLÉMENT DE MATRICE DE DISTANCE, ÉLÉMENT DE STRUCTURE
-TARIFAIRE INTERVALLE GÉOGRAPHIQUE, GROUPE DE PARAMÈTRE DE DROIT D'ACCÈS,
-CLASSE D'UTILISATION, OPÉRATEUR, MODE VÉHICULE, PRODUIT TARIFAIRE.
-
-## FARE VALIDITY PARAMETERS (PARAMETRES DE VALIDITÉ TARIFAIRE)
-
-Un type de PARAMÈTRE DE VALIDITÉ lié aux produits tarifaires et/ou à
-leur distribution.
-
-## FARE ZONE (ZONE BILLÉTIQUE)
-
-Specialisation d’une ZONE TARIFAIRE pour inclure les SECTIONs
-TARIFAIREs.
-
-## FREQUENCY OF USE (FÉQUENCE D’UTILISATION)
-
-Limites de fréquence d'utilisation d'un PRODUIT TARIFAIRE (ou d'un de
-ses composants) ou d'une OFFRE A LA VENTE pendant une PÉRIODE DE
-VALIDITÉ déterminée. Il peut y avoir des tarifications différentes selon
-la fréquence de consommation du droit au cours de la période.
-
-## FULFILMENT METHOD (MÉTHODE DE DÉLIVRANCE)
-
-Le moyen par lequel le billet est remis au CLIENT, par ex. en ligne,
-collecte, etc.
-
-## GENERIC PARAMETER ASSIGNMENT (AFFECTATION GÉNÉRIQUE DES PARAMÈTRES)
-
-Une AFFECTATION DE PARAMETRES DE VALIDITE spécifiant des droits d'accès
-génériques pour une classe de produits (par exemple une limite de
-tranche horaire - 7h à 10h - pour les trajets effectués avec un titre
-étudiant).
-
-## GEOGRAPHICAL INTERVAL (INTERVAL GÉOGRAPHIQUE)
-
-Un intervalle géographique précisant les droits d'accès pour les
-ÉLÉMENTS DE STRUCTURE TARIFAIRE dans la plage de cet intervalle : 0-5
-km, 4-6 zones etc.
-
-## GEOGRAPHICAL STRUCTURE FACTOR (FACTEUR D’INTERVAL GÉOGRAPHIQUE)
-
-La valeur d'un INTERVALLE GEOGRAPHIQUE ou d'un ELEMENT MATRICE DE
-DISTANCE exprimée par une UNITÉ GEOGRAPHIQUE.
-
-## GEOGRAPHICAL UNIT (UNITÉ GÉOGAPHIQUE)
-
-Une unité de calcul des tarifs géographiques dégressifs.
-
-## GROUP OF DISTANCE MATRIX ELEMENTS (GROUPE D’ÉLÉMENT MATRICES DE DISTANCE)
-
-Un regroupement d'ÉLÉMENTS DE MATRICE DE DISTANCE. Peut être utilisé
-pour fournir des paires Origine/Destination réutilisables (et leur
-associer un PRIX).
-
-## GROUP OF SALES OFFER PACKAGES (GROUPE D’OFFRES À LA VENTE)
-
-Un groupement d’OFFREs À LA VENTE
-
-## GROUP TICKET (TICKET DE GROUPE)
-
-Le nombre et les caractéristiques des personnes autorisées à voyager en
-plus du titulaire d'un droit d'accès.
-
-## LUGGAGE ALLOWANCE (BAGAGES AUTORISÉS)
-
-Le nombre et les caractéristiques (poids, volume) des bagages qu'un
-titulaire d'un droit d'accès est autorisé à transporter.
-
-## MINIMUM STAY (SÉJOUR MINIMUM)
-
-Détails de tout séjour minimum à la destination requis pour utiliser le
-produit.
-
-## NETWORK VALIDITY PARAMETERS (PARAMETRES DE VALIDITÉ DU RESEAU)
-
-Un type de PARAMÈTRE DE VALIDITÉ lié à la structure du réseau.
-
-## ORGANISATIONAL VALIDITY PARAMETERS (PARAMETRES DE VALIDITÉ ORGANISATIONELS)
-
-Un type de PARAMÈTRE DE VALIDITÉ relatifs à l'organisation.
-
-## PENALTY POLICY (POLITIQUE D’AMENDE)
-
-Politique concernant différents aspects des frais de pénalité, par
-exemple entrée répétée dans la même gare, ne pas avoir de billet, etc.
-
-## PLACE VALIDITY PARAMETERS (PARAMETRES DE VALIDITÉ DES LIEUX)
-
-Un type de PARAMÈTRE DE VALIDITÉ relatifs aux sites du réseau.
-
-## PRE-ASSIGNED FARE PRODUCT (PRODUIT TARIFAIRE PRÉDÉFINI)
-
-UN PRODUIT TARIFAIRE composé d'un ou plusieurs ÉLÉMENTS VALIDABLES,
-spécifiques à un MODE DE PAIEMENT.
-
-## PRICEABLE OBJECT (OBJET AVEC PRIX)
-
-Un élément qui peut avoir un PRIX.
-
-## PRODUCT VALIDITY PARAMETERS (PARAMETRES DE VALIDITÉ DU PRODUIT)
-
-Un type de PARAMÈTRE DE VALIDITÉ lié aux produits tarifaires.
-
-## PURCHASE WINDOW (FENÊTRE D’ACHAT)
-
-Période pendant laquelle le produit doit être acheté.
-
-## QUALITY STRUCTURE FACTOR (FACTEUR QUALITATIF)
-
-Un facteur influençant la définition des droits d'accès ou le calcul des
-prix, en fonction de la qualité : seuil de congestion du trafic,
-réservation anticipée/tardive, etc.
-
-## QUALITY STRUCTURE FACTOR PRICE (PRIX DE FACTEUR QUALITATIF)
-
-Un ensemble de toutes les caractéristiques de prix possibles d'un
-FACTEUR QUALITATIF, par ex. prix total par défaut, etc.
-
-## REFUNDING (REMBOURSEMENT)
-
-Indique si et comment le produit peut être remboursé.
-
-## REPLACING (REMPLACEMENT)
-
-Indique si et comment le produit peut être remplacé.
-
-## RESELLING (REVENTE)
-
-Conditions de revente (c'est-à-dire pour échange ou remboursement)
-attachées au produit.
-
-## RESERVING (RESERVATION)
-
-Indiquer si le droit d'accès nécessite une réservation.
-
-## RESIDENTIAL QUALIFICATION (QUALIFICATION RÉSIDENTIELLE)
-
-Décrit une exigence de résidence dans une certaine zone géographique.
-
-## ROUND TRIP (ALLER RETOUR)
-
-Propriétés relatives à l'usage pour un aller simple ou un aller-retour
-d'un droit d'accès.
-
-## ROUTING (ITINÉRAIRE)
-
-Limitations d'un droit d'accès relative à l’itinéraire réalisable.
-
-## ROUTING VALIDITY PARAMETERS (PARAMETRE DE VALIDITE DE L’ITINERAIRE)
-
-Un type de PARAMÈTRE DE VALIDITÉ lié à un itinéraire spécifique.
-
-## SALE DISCOUNT RIGHT (DROIT A REDUCTION)
-
-PRODUIT TARIFAIRE (FARE PRODUCT) qui permet à son porteur de bénéficier
-d’une déduction lors de l’achat d’OFFREs A LA VENTE (SALES OFFER
-PACKAGE) particulières.
-
-## SALE OFFER ENTITLEMENT GIVEN (DROIT D’ACCES A UNE OFFRE)
-
-DROIT accordé pour utiliser une OFFRE A LA VENTE.
-
-## SALE OFFER ENTITLEMENT REQUIRED (DROIT NÉCESSAIRE POUR ACCEDER A L’OFFRE)
-
-DROIT nécessaire pour utiliser une OFFRE A LA VENTE.
-
-## SALES NOTICE ASSIGNMENT (AFFECTATION D’UNE NOTE)
-
-Affectation d’une NOTE à un une OFFRE A LA VENTE ou à un GROUPE D’OFFREs
-A LA VENTE.
-
-## SALES OFFER PACKAGE (OFFRE A LA VENTE)
-
-Une offre à la vente dans son ensemble, composé d'un ou plusieurs
-PRODUITS TARIFAIRES matérialisé grâce à un ou plusieurs DOCUMENTS DE
-VOYAGE. Les PRODUITS TARIFAIRES peuvent être soit directement attachés
-aux DOCUMENTS DE VOYAGE, soit être rechargeables sur les DOCUMENTS DE
-VOYAGE.
-
-## SALES OFFER PACKAGE ELEMENT (ÉLÉMENT D’OFFRE A LA VENTE)
-
-L'affectation d'un PRODUIT TARIFAIRE à un TYPE DE DOCUMENT DE VOYAGE
-afin de définir une OFFRE A LA VENTE, réalisé sous forme d'affectation
-fixe (impression, stockage magnétique etc.) ou par la possibilité de
-recharger le PRODUIT TARIFAIRE sur le TYPE DU DOCUMENT DE VOYAGE.
-
-## SALES OFFER PACKAGE PRICE (PRIX D’UNE OFFRE A LA VENTE)
-
-Un ensemble de toutes les caractéristiques de prix possibles d'une OFFRE
-A LA VENTE : prix total par défaut, etc.
-
-## SCOPING VALIDITY PARAMETERS (CIBLAGE DES PARAMÈTRES DE VALIDITÉ)
-
-Regroupement des affectations de PARAMETRE DE VALIDITÉ aux éléments pour
-les associer à un ensemble de cibles (éléments auxquels ils
-s’appliquent).
-
-## SEATING VALIDITY PARAMETERS (PARAMÈTRES DE VALIDITÉ DES SIÈGES)
-
-Type de PARAMÈTRE DE VALIDITÉ lié aux caractéristiques des sièges (par
-exemple, siège d'autocar ou de passager).
-
-## SERIES CONSTRAINT (CONTRAINTE DE SÉRIE)
-
-Extension d'un ÉLÉMENT DE MATRICE DE DISTANCE (une cellule d'une matrice
-origine-destination pour les ZONES TARIFAIRES ou les POINTS D'ARRÊT
-PLANIFIÉS) exprimant une distance tarifaire pour le trajet correspondant
-(valeur en km, nombre d'unités tarifaires, etc.), limitée à des
-itinéraires spécifiques. Les CONTRAINTES DE SÉRIE sont principalement
-utilisées pour les tarifs ferroviaires.
-
-## SERVICE ACCESS RIGHT (DROIT D’ACCÈS AU SERVICE)
-
-Un élément commercialisable immatériel dédié à l'accès à certains
-services.
-
-## SERVICE VALIDITY PARAMETERS (PARAMÈTRE DE VALIDITÉ DU SERVICE)
-
-Un type de PARAMÈTRE DE VALIDITÉ lié aux caractéristiques du service
-(par exemple, la classe).
-
-## SITE VALIDITY PARAMETERS (PARAMÈTRE DE VALIDITÉ DU SITE)
-
-Un type de PARAMÈTRE DE VALIDITÉ lié aux caractéristiques du SITE.
-
-## START TIME AT STOP POINT (HORAIRE DE DÉBUT AU POINT D’ARRÊT)
-
-Heure à laquelle une tranche horaire tarifaire (tranche horaire pointe,
-heures creuses) commence pour les trajets au départ d'une gare
-particulière.
-
-## STEP LIMIT (LIMITATION DU NOMBRE D’ÉTAPES)
-
-Paramètre géographique limitant les droits d'accès par comptage
-d'arrêts, de tronçons ou de zones.
-
-## SUBSCRIBING (SOUSCRIPTION)
-
-Paramètres régissant la souscription à un produit permettant un paiement
-à intervalles réguliers.
-
-## SUPPLEMENT PRODUCT (SUPPLÉMENT)
-
-PRODUIT TARIFAIRE PRÉAFFECTÉ qui offrira un droit supplémentaire
-lorsqu'il est utilisé avec (en complément) d'un autre (siège réservé,
-surclassement de deuxième à première classe, etc.). PRODUIT
-SUPPLÉMENTAIRE signifie aussi généralement prix de supplément.
-
-## SUSPENDING (SUSPENSION)
-
-Conditions de suspension d'un PRODUIT TARIFAIRE, par ex. forfait période
-ou abonnement.
-
-## TARIFF (TARIF)
-
-Un tarif particulier, décrit par une combinaison de paramètres.
-
-## TARIFF VALIDITY PARAMETERS (PARAMÈTRES DE VALIDITÉ DU TARIF)
-
-Un type de PARAMÈTRE DE VALIDITÉ lié aux TARIFs.
-
-## TARIFF ZONE (ZONE TARIFAIRE)
-
-Une ZONE utilisée pour définir une structure tarifaire zonale dans un
-système de comptage de zones ou de matrice de zones.
-
-## TEMPORAL VALIDITY PARAMETERS (PARAMÈTRES DE VALIDITÉ TEMPORELS)
-
-Regroupement des paramètres de validité temporelle.
-
-## THIRD PARTY PRODUCT (PRODUIT TARIFAIRE TIER)
-
-PRODUIT TARIFAIRE (non lié au transport public) commercialisé avec un
-PRODUIT TARIFAIRE de transport public.
-
-## TIME BAND (PLAGE HORAIRE)
-
-Une période dans une journée, importante pour certains aspects des
-transports publics, par ex. conditions de circulation ou catégorie
-tarifaire similaires.
-
-## TIME DEMAND TYPE (NIVEAU DE SERVICE)
-
-Un indicateur des conditions de circulation ou d'autres facteurs (heure
-de pointe, heure creuse, etc.) qui peuvent affecter les temps de
-parcours ou d'attente des véhicules. Elle peut être saisie directement
-par la planification ou définie par l'utilisation de PLAGEs HORAIRES.
-
-## TIME INTERVAL (INTERVAL TEMPOREL)
-
-Un intervalle temporel précisant les droits d'accès aux ÉLÉMENTS DE
-STRUCTURE TARIFAIRE dans la plage de cet intervalle : 0-1 heure, 1-3
-jours etc.
-
-## TIME STRUCTURE FACTOR (FACTEUR DE STRUCTURE TEMPORELLE)
-
-La valeur d'un INTERVAL TEMPOREL exprimée par une UNITÉs TEMPORELLE.
-
-## TIME UNIT (UNITÉs TEMPORELLE)
-
-Unité temporelle de calcul des tarifs progressifs en fonction du temps.
-
-## TRANSFERABILITY (TRANSFÉRABILITÉ)
-
-Le nombre et les caractéristiques des personnes autorisées à utiliser le
-service de transport public à la place du client d'origine.
-
-## TYPE OF CONCESSION (TYPE DE CONCESSION)
-
-Une classification du PROFIL D'UTILISATEUR par type de personne éligible
-pour y correspondre.
-
-## TYPE OF FARE PRODUCT (TYPE DE PRODUIT TARIFAIRE)
-
-Classification de PRODUIT TARIFAIRE.
-
-## TYPE OF PAYMENT METHOD (TYPE DE MÉTHODE DE PAIEMENT)
-
-Une classification du mode de paiement (par exemple, espèces, carte de
-crédit, carte de débit, carte de voyage, carte de voyage sans contact,
-téléphone portable, jeton, etc.).
-
-## TYPE OF TRAVEL DOCUMENT (TYPE DE DOCUMENT DE VOYAGE)
-
-Une classification des DOCUMENTS DE VOYAGE exprimant leur fonctionnement
-et les caractéristiques fonctionnelles locales propres à l'opérateur.
-Des TYPEs DE DOCUMENTS DE VOYAGE comme par ex. ticket jetable, bloc
-ticket jetable, carte de valeur, porte-monnaie électronique permettant
-l'accès, carte de crédit de transport en commun, etc. peuvent être
-utilisés pour définir ces catégories.
-
-## USAGE DISCOUNT RIGHT (DROIT À RÉDUCTION LIÉ À L’USAGE)
-
-PRODUIT TARIFAIRE permettant à un client de bénéficier de remises lors
-de la consommation d'ÉLÉMENTS VALIDABLES.
-
-## USAGE PARAMETER (PARAMÈTRE D’UTILISATION)
-
-Paramètre utilisé pour spécifier l'utilisation d'une OFFRE À LA VENTE ou
-d'un PRODUIT TARIFAIRE.
-
-## USAGE VALIDITY PERIOD (PÉRIODE DE VALIDITÉ D’UTILISATON)
-
-Une limitation dans le temps de la validité d'un PRODUIT TARIFAIRE ou
-d'une OFFRE À LA VENTE. Il peut être composé d'une durée standard (par
-exemple 3 jours, 1 mois) et/ou de dates et heures de début/fin fixes.
-
-## USER PROFILE (PROFIL UTILISATEUR)
-
-Profil social d'un passager, basé sur la tranche d'âge, l'éducation, la
-profession, le statut social, le sexe etc., souvent utilisé pour
-permettre des réductions : 18-40 ans, diplômés, chauffeurs, chômeurs,
-femmes etc.
-
-## VALIDABLE ELEMENT (ÉLÉMENT VALIDABLE)
-
-Une séquence ou un ensemble d'ÉLÉMENTS DE STRUCTURE TARIFAIRE, regroupés
-pour être validés en une seule fois.
-
-## VALIDITY PARAMETER ASSIGNMENT (AFFECTATION DE PARAMÈTRES DE VALIDITÉ)
-
-Une AFFECTATION DE PARAMÈTRES DE DROIT D'ACCÈS associant un paramètre de
-perception tarifaire à un PRODUIT TARIFAIRE (ou à l'un de ses
-composants) ou à une OFFRE À LA VENTE.
 
 # Symboles et abréviations
 
@@ -1133,7 +408,7 @@ plus pour étayer les structures tarifaires.
 |                    | ***Name***                    | *xsd:MultilingualString*                                   | 1:1             | Nom de la zone tarifaire visible par le voyageur. Ce champ est rendu obligatoire dans tous les elements de type `GroupOfEntities` (cf. partie Elements Communs du profil France). Dans le cas où la zone tarifaire ne dispose que d'un nom court, il est recommandé de le diffuser dans les deux champs `ShortName` et `Name`. |
 |                    | ***Description***             | *xsd:MultilingualString*                                   | 0:1             | Description textuelle de la zone.                                                                        |
 | « enum »           | ***ZoneTopology***            | *ZoneTopologyEnum*                                       | 0:1             | Topologie de la FARE ZONE (en anneaux, tuiles adjacentes, etc.). Voir les valeurs autorisées ci-dessous. |
-| « FK »             | ***TransportOranisationRef*** | *(TransportOrganisationRef) OperatorRef \| AuthorityRef* | 0:1             | Reference à l’OPERATOR associé à la FARE ZONE.                                                           |
+| « FK »             | ***TransportOrganisationRef*** | *(TransportOrganisationRef) OperatorRef \| AuthorityRef* | 0:1             | Reference à l’OPERATOR associé à la FARE ZONE.                                                           |
 | « cntd »           | ***fareSections***            | *<u>FareSection</u>*                                     | 0:\*            | FARE SECTIONs de la FARE ZONE.                                                                           |
 | « cntd »           | ***contains***                | *<u>TariffZoneRef</u>*                                   | 0:\*            | Autre zone tarifaire entièrement incluse dans la FARE ZONE.                                              |
 | « cntd »           | ***neighbours***              | *FareZoneRef*                                            | 0:\*            | FARE ZONEs adjacentes.                                                                                   |
@@ -2672,7 +1947,7 @@ conceptuel*
 | « PK »             | ***id***                | *FareProductIdType*   | 0:1            | Identifiant du FARE PRODUCT.                             |
 | « FK »               | ***ChargingMomentRef***                | *ChargingMomentRef*   | 0:1            | Référence à CHARGING MOMENT associé au produit.  |
 | « enum »               | ***ChargingMomentType***                | *ChargingMomentTypeEnum*   | 0:1            | <p>Énumération des valeurs normalisées du moment de paiement.</p><p><ul><li>beforeTravel (avant le voyage)</li><li>onStartOfTravel (au départ du voyage)</li><li>beforeEndOfTravel (avant la fin du voyage)</li><li>onStartThenAdjustAtEndOfTravel (au départ avec ajustement à la fin du voyage)</li><li>onStarThenAdjustAtEndOfFareDay (au départ avec ajustement en fin de journée)</li><li>onStartThenAdjustAtEndOfChargePeriod (au départ avec ajustement en fin de période tarifaire)</li><li>atEndOfTravel (à la fin du voyage)</li><li>atEndOfFareDay (à la fin de la journée tarifaire)</li><li>atEndOfChargePeriod (à la fin de la période tarifaire)</li><li>free (gratuit)</li><li>anyTime (à n’importe quel moment)</li><li>other (autre)</li></ul></p> |
-| « FK »               | ***typesOfFareProductRef***                | *TypeOfFareProductRef*   | 0:\*            | Classifications du FARE PRODUCT.  |
+| « FK »               | ***typesOfFareProduct***                | *TypeOfFareProductRef*   | 0:\*            | Classifications du FARE PRODUCT.  |
 | « FK »               | ***TransportOrganisationRef***                | *(TransportOrganisationRef) OperatorRef / AuthorityRef*  | 0:1            | OPERATOR ou AUTHORITY en charge du FARE PRODUCT.  |
 | « cntd »               | ***ConditionSummary***                | *<u>ConditionSummary</u>*   | 0:1            | <p>Résumé des conditions associées au FARE PRODUCT.</p> <p><span class="hl">Note : dans le cadre du profil, seuls certains attributs des ***ConditionSummary*** sont acceptés pour le ***FareProduct*** (voir description des ***ConditionSummary***).</span></p>  |
 | XGRP               | ***FareProductValidityGroup***                | *FareProductRef*</em>*   | 0:1            | 	Informations de validité relatives au FARE PRODUCT.  |
@@ -3421,15 +2696,15 @@ puis à reprendre son trajet.</td>
 |                    | ***HasExchangeFee***           | *xsd:boolean* | 0:1             | Indique s'il y a des frais pour les échanges.                                                                 | **<span class="mark">OalV</span>** |
 |                    | ***HasDiscountedFares***       | *xsd:boolean* | 0:1             | Indique si les tarifs réduits sont autorisés.                                                                 | **<span class="mark">PT</span>**   |
 |                    | ***AllowAdditionalDiscounts*** | *xsd:boolean* | 0:1             | Indique si plusieurs remises peuvent être appliquées, par ex. Enfant + Accompagnateur.                        | **<span class="mark">PT</span>**   |
-|                    | ***AllowCompanionDiscount***   | *xsd:boolean* | 0:1             | Indique s'il y a une remise pour les accompagnateur.                                                          | **<span class="mark">PT</span>**   |
+|                    | ***AllowCompanionDiscounts***   | *xsd:boolean* | 0:1             | Indique s'il y a une remise pour les accompagnateur.                                                          | **<span class="mark">PT</span>**   |
 |                    | ***HasMinimumPrice***          | *xsd:boolean* | 0:1             | Indique s'il y a un prix minimum lors de la combinaison de remises.                                           | **<span class="mark">PT</span>**   |
 |                    | ***RequiresPositiveBalance***  | *xsd:boolean* | 0:1             | Indique si le produit nécessite un solde positif (généralement sur une carte de transport) pour être utilisé. | **<span class="mark">OalV</span>** |
 
-<div class='table-title'>ConditionSummaryReservationGroup – Group</div>
+<div class='table-title'>ConditionSummaryChargingGroup – Group</div>
 
 | **Classification** | **Name**                      | **Type**      | **Cardinality** | **Description**                                                                                                          |                                    |
 |--------------------|-------------------------------|---------------|-----------------|--------------------------------------------------------------------------------------------------------------------------|------------------------------------|
-|                    | ***PenaltyWIthoutTicket***    | *xsd:boolean* | 0:1             | Indique s'il y a une pénalité pour voyager sans billet, c'est-à-dire que les billets ne peuvent pas être achetés à bord. | **<span class="mark">OalV</span>** |
+|                    | ***PenaltyIfWithoutTicket***    | *xsd:boolean* | 0:1             | Indique s'il y a une pénalité pour voyager sans billet, c'est-à-dire que les billets ne peuvent pas être achetés à bord. | **<span class="mark">OalV</span>** |
 |                    | ***AvailableOnSubscription*** | *xsd:boolean* | 0:1             | Indique si le produit est disponible sur abonnement.                                                                     | **<span class="mark">OalV</span>** |
 
 <div class='table-title'>ConditionSummaryReservationGroup – Group</div>
@@ -3718,7 +2993,7 @@ utilisé.</td>
 </tr>
 <tr class="odd">
 <td>« FK »</td>
-<td><em><strong>TypeOfTravelDocumenRef</strong></em></td>
+<td><em><strong>TypeOfTravelDocumentRef</strong></em></td>
 <td><em>TypeOfTravelDocumentRef</em></td>
 <td>0:1</td>
 <td><p>Référence à un TYPE OF TRAVEL DOCUMENT.</p>
@@ -5537,7 +4812,7 @@ itinéraire indirect.</p>
 | « FK »             | ***TypeOfFareProductRef***           | *TypeOfFareProductRef*           | 0:1             | TYPE OF FARE PRODUCT pour lequel la CELL fournit un prix.                         |
 | « FK »             | ***DistributionChannelRef***         | *DistributionChannelRef*         | 0:1             | DISTRIBUTION CHANNEL pour laquelle la CELL fournit un prix.                       |
 | « FK »             | ***GroupOfDistributionChannelsRef*** | *GroupOfDistributionChannelsRef* | 0:1             | GROUP OF DISTRIBUTION CHANNELs pour laquelle la CELL fournit un prix.             |
-| « enum »           | ***PaymentMethods***                 | *PaymentMethodEnum*              | 0:1             | Valeur standard de ***PaymentMethod*** pour laquelle la CELL fournit un prix. |
+| « enum »           | ***PaymentMethod***                  | *PaymentMethodEnum*              | 0:1             | Valeur standard de ***PaymentMethod*** pour laquelle la CELL fournit un prix. |
 | « FK »             | ***TypeOfPaymentMethodRef***         | *TypeOfPaymentMethodRef*         | 0:1             | TYPE OF PAYMENT METHOD pour lequel la CELL fournit un prix.                       |
 
 <div class='table-title'>CellHeadingsGroup – Group</div>
@@ -5920,7 +5195,7 @@ grille tarifaire (***FareTable***) à une note (***Notice***) et à
 l’information sur la réduction correspondant (via un ***FarePrice***),
 ici de 30%.
 
-![](media/image26.png) *Exemple de tarif particulier pouvant justifier
+![Extrait d'une brochure tarifaire présentant un tarif entreprise : pour les salariés, les agents des administrations et les autres professionnels, sur des voyages réguliers ou occasionnels, 30% de réduction à l'achat d'un carnet de 10 billets, valable dans les deux sens.](media/image26.png) *Exemple de tarif particulier pouvant justifier
 l’usage d’une note pour le simplifier*
 
 <span class="mark">Autre élément important dans le cadre de ce profil :
@@ -6334,7 +5609,7 @@ allowed values.</td>
 </tr>
 <tr class="even">
 <td></td>
-<td><em><strong>MaximumNumberOfChanges</strong></em></td>
+<td><em><strong>MaximumNumberOfInterchanges</strong></em></td>
 <td><em>xsd:integer</em></td>
 <td>0:1</td>
 <td>Maximum number of transfers that can be made on a trip.</td>
@@ -6435,7 +5710,7 @@ shall be from the specified nights.</em></p></li>
 </tr>
 <tr class="even">
 <td>« enum »</td>
-<td><em><strong>RequiredNightsAway</strong></em></td>
+<td><em><strong>RequiresNightsAway</strong></em></td>
 <td><em>DayOfWeekEnum</em></td>
 <td>0:7</td>
 <td>Specific nights which shall be spent away. See NeTEx Part1.</td>
@@ -7330,8 +6605,8 @@ PLACE.</td>
 </tr>
 <tr class="odd">
 <td>« FK »</td>
-<td><em><strong>TopographicalPlaceRef</strong></em></td>
-<td><em>TopographicalPlaceRef</em></td>
+<td><em><strong>TopographicPlaceRef</strong></em></td>
+<td><em>TopographicPlaceRef</em></td>
 <td>0:1</td>
 <td>TOPOGRAPHIC PLACE for which residency rule applies. See NeTEx
 Part1.</td>
@@ -7417,7 +6692,7 @@ a companion.</td>
 </tr>
 <tr class="odd">
 <td>« enum »</td>
-<td><em><strong>CompanionRelationship</strong></em></td>
+<td><em><strong>CompanionRelationshipType</strong></em></td>
 <td><em>CompanionRelationshipEnum</em></td>
 <td>0:1</td>
 <td><p>Required relationship of companion to eligible user. See allowed
@@ -7973,7 +7248,7 @@ Wheelchair.</em></p></li>
 </tr>
 <tr class="even">
 <td></td>
-<td><em><strong>MaximumNumberOfItems</strong></em></td>
+<td><em><strong>MaximumNumberItems</strong></em></td>
 <td><em>xsd:nonNegativeInteger</em></td>
 <td>0:1</td>
 <td>Number of bags allowed.</td>
@@ -8206,7 +7481,7 @@ values.</td>
 </tr>
 <tr class="even">
 <td></td>
-<td><em><strong>MustReserveWholeCompartment.</strong></em></td>
+<td><em><strong>MustReserveWholeCompartment</strong></em></td>
 <td><em>xsd:boolean</em></td>
 <td>0:1</td>
 <td>Whether a whole compartment shall be reserved.</td>
@@ -8994,8 +8269,8 @@ failed to validate it.</em></p></li>
 </tr>
 <tr class="even">
 <td>« enum »</td>
-<td><em><strong>SameStationEntryPolicy</strong></em></td>
-<td><em>SameStationEntryPolicyEnum</em></td>
+<td><em><strong>SameStationRentryPolicy</strong></em></td>
+<td><em>SameStationReentryPolicyEnumeration</em></td>
 <td>0:1</td>
 <td><p>Policy for allowing re-entry at the same station within a certain
 time. See below.</p>
@@ -9010,7 +8285,7 @@ journey.</em></p></li>
 </tr>
 <tr class="odd">
 <td></td>
-<td><em><strong>MinimumTimeBeforeRentry</strong></em></td>
+<td><em><strong>MinimumTimeBeforeReentry</strong></em></td>
 <td><em>xsd:duration</em></td>
 <td>0:1</td>
 <td>Minimum time before can re-enter at the same station before

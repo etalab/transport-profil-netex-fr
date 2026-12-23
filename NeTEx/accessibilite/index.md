@@ -9,168 +9,12 @@ aliases:
 - /normes/netex/accessibilité/
 ---
 
-**Avant-propos**
-
-L’harmonisation des pratiques dans l’échange des données relatives aux
-offres de transport est essentielle :
-
-- pour l’usager, aux fins d’une présentation homogène et compréhensible de
-l’offre de transport et de l’engagement sous-jacent des organisateurs
-(autorités organisatrices et opérateurs de transports) ;
-
-- pour les AOT, de manière à fédérer des informations homogènes venant de
-chacun des opérateurs de transports qui travaillent pour elles.
-L’harmonisation des échanges, et en particulier le présent profil,
-pourra le cas échéant être imposée par voie contractuelle. Cette
-homogénéité des formats d’information permet d’envisager la mise en
-place de systèmes d’information multimodaux, produisant une information
-globale de l’offre de transports sur un secteur donné, et garantir le
-fonctionnement des services d’information, en particulier des
-calculateurs d’itinéraires, et la cohérence des résultats, que ces
-services soient directement intégrés dans ces systèmes d’information
-multimodaux ou qu’ils puisent leurs informations sur des bases de
-données réparties ;
-
-- pour les opérateurs, qui pourront utiliser ce format d’échange pour
-leurs systèmes de planification, les systèmes d’aide à l’exploitation,
-leurs systèmes billettiques et leurs systèmes d’information voyageur
-(information planifiée et information temps réel) ;
-
-- pour les industriels et développeurs pour pérenniser et fiabiliser leurs
-investissements sur les formats d’échanges implémentés par les systèmes
-qu’ils réalisent, tout en limitant fortement l’effort de spécification
-lié aux formats d’échange.
-
-Ce document est le fruit de la collaboration entre les différents
-partenaires des autorités organisatrices de transports, opérateurs,
-industriels, développeurs de solutions et de systèmes informatiques, et
-associations d'usagers ayant pour objet l’aide à l’exploitation du
-transport public et l’information des voyageurs. Il a pour objet de
-présenter le profil d’échange Profil NeTEx Accessibilité: "format de
-référence pour l'échange de données de description de l'accessibilité
-des réseaux de transport en commun" (issu des travaux *NeTEx* et
-*Transmodel)* qui aujourd’hui fait consensus dans les groupes de
-normalisation (CN03/GT7 – Transport public / information voyageur).
-
-Ce document a été validé et publié comme suit : 
-- travaux de révision : 2024-2025
-- date de validation en CN03 : 19 décembre 2025
-- date de publication : 6 mars 2026
-
-**Introduction**
-
-Le présent document fait partie du profil France de NeTEx.
-
-NeTEx (CEN/TS 16614 series) propose un format et des
-services d'échange de données de description de l'offre de transport
-planifiée, basé sur Transmodel (EN 12896 series) et l’ancienne norme IFOPT (EN
-28701). NeTEx permet non seulement d'assurer les échanges pour les
-systèmes d'information voyageur mais traite aussi l’ensemble des
-concepts nécessaires en entrée et sortie des systèmes de planification
-de l'offre (graphiquage, etc.) et des SAE (Systèmes d’Aide à
-l’Exploitation).
-
-NeTEx se décompose en six parties:
-
--   Partie 1 : topologie des réseaux (les réseaux, les lignes, les
-    parcours commerciaux les missions commerciales, les arrêts et lieux
-    d’arrêts, les correspondances et les éléments géographiques en se
-    limitant au strict minimum pour l’information voyageur)
-
--   Partie 2 : horaires théoriques (les courses commerciales, les heures
-    de passage graphiquées, les jours types associés ainsi que les
-    versions des horaires)
-
--   Partie 3 : information tarifaire (uniquement à vocation
-    d’information voyageur)
-
--   Partie 4 : profil européen pour l'information voyageur (EPIP)
-
--   Partie 5 : nouveaux modes (les véhicules partagés en libre service, les courses partagées, etc.)
-
--   Partie 6 : profil européen pour l'information voyageur en lien avec l'accessibilité (EPIAP)
-
-NeTEx a été développé dans le cadre du CEN/TC278/WG3/SG9 piloté par la
-France. Les premières publications de NeTEx datent de 2014 et les plus récentes de mars 2026.
-
-Il faut noter que NeTEx a été l'occasion de renforcer les liens du
-CEN/TC278/WG3 avec le secteur ferroviaire, en particulier grâce à la
-participation de l'ERA (Agence Européen du Rail, qui a intégré NeTEx
-dans la directive Européenne 454/2011 TAP-TSI) et de l'UIC (Union
-International des Chemins de fer).
-
-Les normes, dans leur définition même, sont des « documents établis par
-consensus ». Celles du CEN/TC278 sont de plus établies à un niveau
-européen, en prenant donc en compte des exigences qui dépassent souvent
-le périmètre national.
-
-Il en résulte des normes qui sont relativement volumineuses et dont le
-périmètre dépasse souvent largement les besoins d'une utilisation
-donnée. Ainsi, à titre d'exemple, SIRI propose toute une série d'options
-ou de mécanismes dont la vocation est d'assurer la compatibilité avec
-les systèmes développés en Allemagne dans le contexte des VDV 453/454.
-De même, SIRI propose des services dédiés à la gestion des
-correspondances garanties, services qui, s'ils sont dès aujourd'hui
-pertinents en Suisse ou en Allemagne, sont pratiquement inexistants en
-France.
-
-De plus, un certain nombre de spécificités locales ou nationales peuvent
-amener à préciser l'usage ou la codification qui sera utilisée pour
-certaines informations. Par exemple, les Anglais disposant d'un
-référentiel national d'identification des points d'arrêts (NaPTAN), ils
-imposeront naturellement que cette codification soit utilisée dans les
-échanges SIRI, ce que ne feront pas les autres pays européens.
-
-Enfin, certains éléments proposés par ces normes sont facultatifs et il
-convient, lors d'une implémentation, de décider si ces éléments seront
-ou non implémentés.
-
-L'utilisation des normes liées à l'implémentation de l'interopérabilité
-pour le transport en commun passe donc systématiquement par la
-définition d'un profil (local agreement, en anglais). Concrètement, le
-profil est un document complémentaire à la norme et qui en précise les
-règles de mise en œuvre dans un contexte donné. Le profil contient donc
-des informations comme :
-
--   détail des services utilisés,
-
--   détails des objets utilisés dans un échange,
-
--   précisions sur les options proposées par la norme,
-
--   précision sur les éléments facultatifs,
-
--   précision sur les codifications à utiliser,
-
--   etc.
-
-Ce document présente la partie Accessibilité du profil France de NeTEx, tel que défini par le Groupe de Travail dédié à l'information voyageur et à l'exploitation des services de mobilité (GT7) au sein de la Commission Nationale de normalisation pour le transport public (CN03).
-
-D'autres parties du profil France de NeTEx sont disponibles (arrêts, réseaux, horaire, tarif, parking). Ils
-sont tous complémentaires les uns des autres (sans recouvrement) et
-s'appuient tous sur le document: **NeTEx - Profil France - Éléments communs.** Il conviendra de se référer à ce document pour tous
-les éléments utilisés dans le présent document, et dont la structure
-n'est pas détaillée.
-
-Ce profil d’échange a pour objectif de décrire et de structurer
+Cette partie du profil France a pour objectif de décrire et de structurer
 précisément les éléments nécessaires à une bonne information de
-l'accessibilité des services de transport public de façon :
-
--   à pouvoir les présenter d’une manière homogène et compréhensible à
-    l’usager des transports publics sur des supports différents (papier
-    ou Internet),
-
--   à pouvoir les échanger entre systèmes d’information (systèmes
-    d’information voyageurs et systèmes d’information multimodale,
-    systèmes d’aide à l’exploitation, systèmes de planification,
-    systèmes billettiques, etc.).
+**l'accessibilité des services de transport public**.
 
 Les éléments présentés ci-dessous couvrent donc l’ensemble des concepts
 propres à la description de l'accessibilité.
-
-**NOTE IMPORTANTE** Ce document étant un profil d'échange de NeTEx, il
-ne se substitue en aucun cas à NeTEx, et un minimum de connaissance de
-NeTEx sera nécessaire à sa bonne compréhension.
 
 # Domaine d'application
 
@@ -217,514 +61,6 @@ informations contenues (en particulier concernant les équipements et les
 cheminements) ont été généralisées pour un usage de type information
 voyageur sans restriction particulière à l'accessibilité (ce qui
 correspond bien à l'approche de NeTEx).
-
-# Références normatives
-
-Les documents de référence suivants sont indispensables pour
-l'application du présent document. Pour les références datées, seule
-l'édition citée s'applique. Pour les références non datées, la dernière
-édition du document de référence s'applique (y compris les éventuels
-amendements).
-
-TS 16614-1, Network and Timetable Exchange (NeTEx) — Part 1: Public
-transport network topology exchange format
-
-TS 16614-2, Network and Timetable Exchange (NeTEx) — Part 2: Public
-transport scheduled timetables exchange format
-
-EN 12896, Public transport - Reference data model (Transmodel)
-
-# Termes et définitions
-
-NOTE Pour les besoins du présent document, les termes et définitions
-suivants s'appliquent. Ils sont directement issus de la traduction
-française de Transmodel et NeTEx <span class="hl">(on notera que
-certaines traductions sont un peu « étonnantes », toutefois il a été
-jugé préférable de rester cohérent avec la traduction officielle). Il
-conviendra souvent de se référer au corps du document car certaines
-traductions officielles peuvent amener à une totale incompréhension des
-concepts.</span>
-
-Pour une information complète, il conviendra toutefois de se référer au
-document normatif.
-
-**ACCESSIBILITY ASSESSMENT (ÉVALUATION D'ACCESSIBILITÉ)**
-
-Caractéristiques d'accessibilité d'une entité utilisée par les
-passagers, telles qu'un LIEU D’ARRET ou un COMPOSANT DE LIEU D’ARRET.
-Décrites par LIMITES D'ACCESSIBILITÉ et / ou un ensemble de d’APTITUDEs
-(pour l’accessibilité).
-
-**ACCESSIBILITY LIMITATION (LIMITE D'ACCESSIBILITÉ)**
-
-Catégorisation des caractéristiques d'accessibilité d'un SITE (p. ex. :
-LIEU D'ARRÊT ou COMPOSANT DE LIEU D'ARRÊT) pour indiquer son
-utilisabilité par les passagers ayant des besoins spécifiques, notamment
-ceux nécessitant un accès par fauteuil roulant, un accès sans marche ou
-ceux voulant éviter les espaces confinés tels que les ascenseurs.
-Quelques catégories bien définies sont utilisées, choisies pour
-permettre la saisie efficace des données et le calcul efficace
-d'itinéraires pour les différentes classes d'usager.
-
-**ACCESS (ACCÈS)**
-
-Possibilité matérielle (spatiale) pour un usager d'accéder à un système
-de transports publics ou de le quitter. Ce tronçon peut être utilisé
-pendant un déplacement pour permettre au voyageur d'effectuer : - le
-trajet à pied d'un LIEU (origine du déplacement) vers un POINT D'ARRÊT
-PLANIFIÉ (origine du DÉPLACEMENT SUR RÉSEAU), ou - le trajet à pied
-depuis un POINT D'ARRÊT PLANIFIÉ (destination du DÉPLACEMENT SUR RÉSEAU)
-vers un LIEU (destination du déplacement).
-
-**ACCESS END (FIN D'ACCÈS)**
-
-Origine ou destination d'un tronçon d'ACCÈS. Peut indiquer un POINT
-et/ou un LIEU.
-
-**ACCESS MODE (MODE D'ACCÈS)**
-
-Caractérisation du trajet d'un passager lorsqu'il emprunte un moyen de
-transport autre que les transports publics (p. ex : à pied, à vélo, etc.).
-
-**ACCOMODATION (HÉBERGEMENT)**
-
-Combinaison de caractéristiques d'hébergement disponibles sur un service
-(p. ex : "Couchette première classe douche/2 lits").
-
-**ACTUAL VEHICLE EQUIPMENT (ÉQUIPEMENT VÉHICULE RÉEL)**
-
-Équipement d'un type particulier sur un VÉHICULE donné.
-
-**ASSISTANCE SERVICE (SERVICE D'ASSISTANCE)**
-
-SERVICE LOCAL spécialisé dans l'ASSISTANCE, fournissant des informations
-telles que la langue, le personnel formé à l'accessibilité, etc.
-
-**CATERING SERVICE (SERVICE DE RESTAURATION)**
-
-Spécialisation de SERVICE LOCAL dédiée aux services de restauration.
-
-**COMMUNICATION SERVICE (SERVICE DE COMMUNICATIONS)**
-
-Spécialisation de SERVICE LOCAL dédiée aux services de communications.
-
-**COMPLAINTS SERVICE (SERVICE DE RÉCLAMATIONS)**
-
-Spécialisation du SERVICE CLIENT pour les RÉCLAMATIONS.
-
-**CROSSING EQUIPMENT (ÉQUIPEMENT DE CROISEMENT)**
-
-ÉQUIPEMENT D'ACCÈS À LA PLACE spécialisé pour ÉQUIPEMENTS DE
-FRANCHISSEMENT (passages piétons, éclairage piétons, dispositif
-acoustique, capteurs, bandes de guidage tactiles, etc.).
-
-**CUSTOMER SERVICE (SERVICE CLIENT)**
-
-SERVICE LOCAL générique spécial pour SERVICE CLIENT (objets perdus,
-point de rencontre, réclamations, etc.).
-
-**CYCLE STORAGE EQUIPMENT (ÉQUIPEMENT DE STOCKAGE DE CYCLE)**
-
-Spécialisation de l'ÉQUIPEMENT DE PLACE décrivant les équipements de
-parc pour deux-roues.
-
-**ENCUMBRANCE NEED (BESOIN DE TRANSPORT DE BAGAGES)**
-
-BESOIN D'USAGER spécifique, à savoir une exigence d'un passager
-voyageant avec des bagages, un animal ou tout autre objet, et qui
-nécessite donc des dispositions particulières pour accéder aux
-transports publics.
-
-**ENTRANCE EQUIPMENT (ÉQUIPEMENT D'ENTRÉE)**
-
-Spécialisation d'ÉQUIPEMENT D'ACCÈS À LA PLACE pour ENTRÉES (portes,
-barrières, portes tournantes, etc.)
-
-**EQUIPMENT (ÉQUIPEMENT)**
-
-Équipement installé de manière fixe (ÉQUIPEMENT DE LIEU) ou à bord des
-véhicules (ÉQUIPEMENT VÉHICULE). Un service (SERVICE LOCAL de type
-CONSIGNE, SERVICE DE BILLETTERIE) est considéré comme un équipement
-immatériel.
-
-**EQUIPMENT PLACE (LIEU DES EQUIPEMENTS)**
-
-COMPOSANT DE SITE comprenant un ÉQUIPEMENT
-
-**EQUIPMENT POSITION (POSITION DES EQUIPEMENTS)**
-
-La place précise au sein d'un LIEU DES ÉQUIPEMENTS d'équipements
-particuliers.
-
-**ESCALATOR EQUIPMENT (ÉQUIPEMENT D'ESCALIER ROULANT)**
-
-Spécialisation de l'ÉQUIPEMENT D'ESCALIER pour des ESCALIERS ROULANTS.
-
-**FACILITY (INSTALLATION)** 
-
-*note : la traduction SERVICE aurait probablement été plus appropriée*
-
-Commodité nommée mise à la disposition du public sur un SITE ou un
-SERVICE. Une prestation ne possède pas d'autres propriétés qu'un nom. Un
-ÉQUIPEMENT ou SERVICE LOCAL est utilisé pour décrire les autres
-propriétés fournies dans le cadre d'une prestation particulière.
-
-**FACILITY SET (ENSEMBLE D'INSTALLATIONS)**
-
-Ensemble d'INSTALLATIONS disponibles pour une COURSE COMMERCIALE ou un
-MORCEAU DE COURSE. L'ensemble peut être disponible uniquement pour un
-TYPE DE VÉHICULE spécifique du SERVICE (p. ex : voiture équipée d'un
-plancher surbaissé).
-
-**GENERAL SIGN (SIGNALISATION GÉNÉRALE)**
-
-Spécialisation d'ÉQUIPEMENT DE SIGNALISATION différent des INDICATIONS
-DE DIRECTION et de LIEU.
-
-**HEADING SIGN (SIGNALISATION DE TITRE)** 
-
-*note : GIROUETTE aurait été une traduction plus appropriée*
-
-Spécialisation d'ÉQUIPEMENT DE SIGNALISATION indiquant le nom d'une
-direction, d'une ligne, etc.
-
-**HIRE SERVICE (SERVICE DE LOCATION)**
-
-Spécialisation de SERVICE LOCAL dédiée aux services de location (cycles,
-voitures).
-
-**INSTALLED EQUIPMENT (ÉQUIPEMENT INSTALLÉ)**
-
-Équipement installé de manière fixe (ÉQUIPEMENT DE LIEU) ou embarqué
-(associé à des véhicules). Cet équipement est matérialisé par opposition
-à un service (SERVICE LOCAL), considéré comme un équipement immatériel.
-
-**LEFT LUGGAGE SERVICE (SERVICE DE CONSIGNE)**
-
-Spécialisation du SERVICE CLIENTÈLE pour les consignes à bagages
-(casiers en libre-service, gratuits, etc.).
-
-**LIFT EQUIPMENT (ÉQUIPEMENT D'ASCENSEUR)**
-
-Spécialisation d'ÉQUIPEMENT D'ACCÈS À LA PLACE pour ASCENSEURS (indique
-des caractéristiques telles que la profondeur, la charge maximale,
-etc.).
-
-**LOCAL SERVICE (SERVICE LOCAL)**
-
-Service identifié en fonction de l'utilisation du SITE ou des services
-de transport à un lieu particulier (p. ex :porteur, assistance aux
-usagers handicapés, bureaux de réservation). Le service peut posséder
-une CONDITION DE VALIDITÉ qui lui est associée. Un SERVICE LOCAL est
-traité comme une forme d'ÉQUIPEMENT immatériel.
-
-**LOST PROPERTY SERVICE (SERVICE DES OBJETS TROUVÉS)**
-
-Spécialisation du SERVICE CLIENTÈLE pour les objets trouvés.
-
-**LUGGAGE SERVICE (SERVICE BAGAGES)**
-
-Spécialisation du SERVICE CLIENTÈLE pour les bagages
-(installations/équipements et caractéristiques telles que les chariots à
-bagages, l'utilisation gratuite, etc.).
-
-**LUGGAGE LOCKER EQUIPMENT (ÉQUIPEMENT DE CONSIGNE À BAGAGES)**
-
-Spécialisation de l'ÉQUIPEMENT DE POINT D'ARRÊT pour les consignes à
-bagages.
-
-**MEDICAL NEED (BESOIN MÉDICAL)**
-
-BESOIN D'USAGER spécifique, à savoir une exigence d'un passager en ce
-qui concerne une contrainte médicale (p. ex : allergie) pour accéder aux
-transports publics.
-
-**MEETING POINT SERVICE (SERVICE DE POINT DE RENCONTRE)**
-
-Spécialisation du SERVICE CLIENT pour les points de rencontre
-(caractéristiques telles que la description, le libellé, etc.).
-
-**MOBILITY NEED (BESOIN DE MOBILITÉ)**
-
-BESOIN D'USAGER spécifique, à savoir une contrainte d'un passager en ce
-qui concerne sa mobilité (p. ex : fauteuil roulant, fauteuil roulant
-motorisé).
-
-**MONEY SERVICE (SERVICE DE CHANGE)**
-
-Spécialisation de SERVICE LOCAL dédiée aux services d'argent.
-
-**NAVIGATION PATH (CHEMINEMENT USAGER)**
-
-Un tronçon désigné entre deux endroits. Peut inclure une séquence triée
-de TRONÇONS DE CHEMINEMENT.
-
-**NAVIGATION PATH ASSIGNMENT (AFFECTATION DE CHEMINEMENT DE NAVIGATION)**
-
-Affectation d'un CHEMINEMENT USAGER à une AFFECTATION DE POINT D'ARRÊT
-spécifique, par exemple, pour indiquer le chemin à prendre pour établir
-une CONNEXION.
-
-**ONBOARD STAY (SÉJOUR À BORD)**
-
-Permission d'embarquer avant la course ou de rester à bord après la
-course.
-
-**PASSENGER EQUIPMENT (ÉQUIPEMENT USAGER)**
-
-Équipement d'un type particulier réellement disponible au niveau d'un
-LIEU ou d'un VÉHICULE.
-
-**PASSENGER INFORMATION EQUIPMENT (ÉQUIPEMENT D'INFORMATIONS AUX PASSAGERS)**
-
-Un équipement destiné à fournir des informations sur les transports en
-commun, tels que des terminaux (dans la rue, aux guichets ou reliés à un
-central, etc.) ou des supports papier (affichettes aux points d'arrêt,
-fascicules, etc.).
-
-**PASSENGER SAFETY EQUIPMENT (ÉQUIPEMENT DE SÉCURITÉ DES PASSAGERS)**
-
-Spécialisation ÉQUIPEMENT PASSAGER pour la sécurité des passagers.
-
-**PATH JUNCTION (NŒUD DE CHEMINEMENT)**
-
-Un point précis, à l'intérieur ou à l'extérieur d'un LIEU D'ARRÊT ou
-d'un POINT D'INTERÊT, au niveau duquel deux TRONÇONS DE CHEMINEMENTS
-peuvent se connecter
-
-**PATH LINK (TRONÇON DE CHEMINEMENT)**
-
-Un tronçon dans un LIEU ou entre plusieurs LIEUX (par exemple, LIEUX
-D'ARRÊT, ESPACES D'ACCÈS ou QUAIS, POINTS D'EMBARQUEMENT, POINTS
-D'INTÉRÊT, etc., NŒUDS DE CHEMINEMENT), qui représente une étape d'un
-itinéraire possible pour les piétons, les cyclistes ou les autres
-passagers non véhiculés au sein d'un LIEU ou entre des LIEUX.
-
-NOTE Il est possible, mais pas obligatoire, qu'un TRONÇON DE CHEMINEMENT
-projette sur un ensemble d'infrastructures ou de tronçons de mapping
-plus détaillés qui tracent l'itinéraire dans l'espace, ce qui permet de
-le représenter sur des plans et des systèmes de suivi.
-
-**PATH LINK END (FIN DE TRONÇON DE CHEMINEMENT)**
-
-SITE de départ ou d'arrivée d'un TRONÇON DE CHEMINEMENT. Il peut être
-lié à un NIVEAU spécifique du SITE.
-
-**PATH LINK IN SEQUENCE (TRONÇON DE CHEMINEMENT EN SÉQUENCE)**
-
-Étape d'un CHEMINEMENT USAGER indiquant la traversée d'un TRONÇON DE
-CHEMINEMENT particulier au sein d'un itinéraire recommandé.
-
-**PLACE ACCESS EQUIPMENT (ÉQUIPEMENT D'ACCÈS À LA PLACE)**
-
-Spécialisation d'ÉQUIPEMENT DE LIEU dédiée à l'accès (ascenseurs,
-entrées, escaliers, rampes, etc.).
-
-**PLACE EQUIPMENT (ÉQUIPEMENT DE LIEU)**
-
-Équipement d'un type particulier réellement disponible au niveau d'un
-LIEU.
-
-**PLACE IN SEQUENCE (LIEUX ACCESSIBLES EN SEQUENCE)**
-
-Point traversé par un CHEMINEMENT USAGER en séquence, connecté par un
-TRONÇON DE CHEMINEMENT jusqu'au point suivant. Il peut s'agir d'un lieu,
-d'un NŒUD ou d'un POINT.
-
-**PLACE LIGHTING (ÉCLAIRAGE DE LA PLACE)**
-
-Spécialisation de l'ÉQUIPEMENT DE LIEU pour ÉQUIPEMENT D'ÉCLAIRAGE (par
-ex., réverbère).
-
-**PLACE SIGN (SIGNALISATION DE PLACE)**
-
-Panneau portant le nom d'un LIEU.
-
-**POINT OF INTEREST (POINTS D'INTÉRÊT)**
-
-Type de LIEU vers ou à travers lequel les passagers peuvent souhaiter
-circuler au cours de leur course et qui est modélisé en détail par les
-calculateurs d'itinéraire.
-
-**PSYCHOSENSORY NEED (BESOIN PSYCHOSENSORIEL)**
-
-BESOIN D'USAGER spécifique, à savoir une contrainte d'un passager
-relative à un handicap psychosensoriel (p. ex : troubles visuels ou
-auditifs, aversion pour les espaces confinés).
-
-**QUEUING EQUIPMENT (ÉQUIPEMENT DE FILE D'ATTENTE)**
-
-Spécialisation d'ÉQUIPEMENT D'ACCÈS AU LIEU dédiée aux files d'attente.
-
-**RAMP EQUIPMENT (ÉQUIPEMENT DE RAMPE)**
-
-Spécialisation d'ÉQUIPEMENT D'ACCÈS AU LIEU pour rampes (indique des
-caractéristiques telles que la profondeur, la pente, etc.).
-
-**RETAIL SERVICE (SERVICE DE DÉTAIL)**
-
-Spécialisation de SERVICE LOCAL dédiée aux services de distribution.
-
-**ROUGH SURFACE (SURFACE RUGUEUSE)**
-
-Spécialisation de l'ÉQUIPEMENT DE LIEU pour surfaces rugueuses, qui
-indique la texture des surfaces, principalement pour informer les
-personnes handicapées.
-
-**RUBBISH DISPOSAL (ÉLIMINATION DES DÉCHETS)**
-
-Spécialisation des ÉQUIPEMENTS pour évacuation des déchets, indiquant
-les types de déchets, etc.
-
-**SANITARY EQUIPMENT (ÉQUIPEMENT SANITAIRE)**
-
-Spécialisation ÉQUIPEMENT PASSAGER pour les installations sanitaires.
-
-**SEATING EQUIPMENT (ÉQUIPEMENT DE SIÈGES)**
-
-Spécialisation de l'ÉQUIPEMENT DE LIEU décrivant les propriétés des
-sièges
-
-**SERVICE FACILITY SET (ENSEMBLE D'INSTALLATIONS DE SERVICE)**
-
-Ensemble d'INSTALLATIONS disponibles pour un TYPE DE VÉHICULE spécifique
-(p. ex : voiture équipée d'un plancher surbaissé), éventuellement pour
-un service uniquement (ou pour une COURSE ou une COURSE COMMERCIALE).
-
-**SHELTER EQUIPMENT (ÉQUIPEMENT D'ABRIS)**
-
-Spécialisation de l'ÉQUIPEMENT D'ATTENTE pour un abri.
-
-**SIGN EQUIPMENT (ÉQUIPEMENT DE SIGNALISATION)**
-
-Spécialisation de l'ÉQUIPEMENT DE LIEU pour la signalisation
-(directions, etc.).
-
-**SITE EQUIPMENT (ÉQUIPEMENT DE SITE)**
-
-Spécialisation d'ÉQUIPEMENT DE LIEU pour SITES (CASIER À BAGAGES,
-ÉQUIPEMENT D'ATTENTE, STAND DE CHARIOTS, etc.)
-
-**SITE FACILITY SET (ENSEMBLE D'INSTALLATIONS SUR SITE)**
-
-Ensemble d'INSTALLATIONS disponibles pour un ÉLÉMENT DE SITE.
-
-**STAIR EQUIPMENT (ÉQUIPEMENT D'ESCALIER)**
-
-Specialisation of ACCESS EQUIPMENT for stairs (stair, escalator,
-staircase, etc.).
-
-**STAIRCASE EQUIPMENT (ÉQUIPEMENT D'ESCALIER)**
-
-Spécialisation d'ÉQUIPEMENT D'ACCÈS AU LIEU pour escaliers (escalier,
-escalier mécanique, cage d'escalier, etc.).
-
-**SUITABILITY (APPROPRIATION)**
-
-Déclaration stipulant si un BESOIN D'USAGER particulier peut être
-satisfait. Elle peut être utilisée pour indiquer si un SITE est
-accessible par un passager ayant un BESOIN particulier.
-
-**TICKET VALIDATOR EQUIPMENT (ÉQUIPEMENT DE VALIDATION DE TITRES DE TRANSPORT)**
-
-Spécialisation de l'ÉQUIPEMENT PASSAGER (ÉQUIPEMENT DE LIEU) décrivant
-les contrôleurs de billets.
-
-**TICKETING EQUIPMENT (ÉQUIPEMENT DE DISTRIBUTION DE TITRES DE TRANSPORT)**
-
-Spécialisation de l'ÉQUIPEMENT PASSAGER pour la billetterie.
-
-**TICKETING SERVICE (SERVICE DE DISTRIBUTION DE TITRES DE TRANSPORT)**
-
-Spécialisation de SERVICE LOCAL pour billetterie, fournissant des
-informations sur les guichets de billetterie et les achats en ligne,
-également associée à la méthode de paiement et au TYPE DE BILLET.
-
-**TRAVELATOR EQUIPMENT (ÉQUIPEMENT DE TAPIS ROULANT)**
-
-Spécialisation d'ÉQUIPEMENT D'ACCÈS AU LIEU pour tapis roulants
-(propriétés telles que la vitesse, etc.).
-
-**TROLLEY STAND EQUIPMENT (ÉQUIPEMENT DE STANDS DE CHARIOTS)**
-
-Spécialisation de l'ÉQUIPEMENT DE POINT D'ARRÊT pour les stands de
-chariots.
-
-**TYPE OF ACCESSIBILITY TOOLS (TYPE D'OUTILS D'ACCESSIBILITÉ)**
-
-Classification des OUTILS D'ACCESSIBILITÉ utilisés ou mis à disposition
-par le SERVICE D'ASSISTANCE (fauteuils roulants, cannes, navigateurs
-audio, navigateurs visuels, etc.).
-
-**TYPE OF ASSISTANCE SERVICE (SERVICE DE TYPE D'ASSISTANCE)**
-
-Classification de SERVICE D'ASSISTANCE (assistance à l'embarquement, à
-bord, portage, langues étrangères, traduction en langage des signes,
-etc.).
-
-**TYPE OF EMERGENCY SERVICE (SERVICE DE TYPE D'URGENCE)**
-
-Typologie des services d'urgence (police, premiers secours, borne
-d'appel, vidéosurveillance).
-
-**TYPE OF GENDER LIMITATION (SERVICE DE LIMITATION DE SEXE)** 
-
-*Note le
-traducteur officiel aurait peut-être pu se relire ici !!* 
-
-Classification des LIMITATIONS SELON LE GENRE (principalement pour
-ÉQUIPEMENTS SANITAIRES, par ex., réservé aux hommes/femmes, ou les
-deux).
-
-**TYPE OF HANDRAIL (TYPE DE MAIN COURANTE)**
-
-Classification de MAIN COURANTE (un côté, deux côtés).
-
-**TYPE OF SANITARY FACILITY (SERVICE D'INSTALLATION SANITAIRE)**
-
-Classification d'ÉQUIPEMENT SANITAIRE (toilettes, toilettes pour
-handicapés, douches, table à langer, table à langer pour handicapés)
-
-**TYPE OF STAFFING (TYPE DE PERSONNEL)**
-
-Classification de disponibilité du PERSONNEL associé à un SERVICE
-D'ASSISTANCE (plein temps, temps partiel)
-
-**TYPE OF USER NEED (TYPE DE BESOIN D'USAGER)**
-
-Classification des BESOINS D'USAGERS.
-
-**USER NEED (BESOIN D'USAGER)**
-
-Besoin d'un usager exigeant une APPROPRIATION particulière.
-
-**VEHICLE ACCESS EQUIPMENT (ÉQUIPEMENT D'ACCÈS AU VÉHICULE)**
-
-Spécialisation de l'ÉQUIPEMENT VÉHICULE permettant l'accès aux
-véhicules, qui fournit différentes
-
-informations (p. ex : plancher surbaissé, rampe, dimensions de la zone
-d'accès).
-
-**VEHICLE CHARGING EQUIPMENT (ÉQUIPEMENT DE RECHARGE DE VÉHICULE)**
-
-Spécialisation de l'ÉQUIPEMENT DE PLACE pour la recharge de véhicule.
-
-**WAITING EQUIPMENT (ÉQUIPEMENT D'ATTENTE)**
-
-Spécialisation de l'ÉQUIPEMENT DE LIEU D'ARRÊT pour ÉQUIPEMENTS
-D'ATTENTE (abri, salle d'attente, etc.).
-
-**WAITING ROOM EQUIPMENT (ÉQUIPEMENT DE SALLE D'ATTENTE)**
-
-Spécialisation de l'ÉQUIPEMENT D'ATTENTE pour salle d'attente, classée
-par TYPE DE SALLE D'ATTENTE.
-
-**WHEELCHAIR VEHICLE EQUIPMENT (ÉQUIPEMENT VÉHICULE POUR FAUTEUILS ROULANTS)**
-
-Spécialisation de l'ÉQUIPEMENT VÉHICULE permettant l'accès des fauteuils
-roulants à bord d'un VÉHICULE, qui fournit différentes informations (p.
-ex : nombre de places pour fauteuils roulants et dimensions de l'accès).
 
 # Symboles et abréviations
 
@@ -1290,208 +626,250 @@ etc.) et POSSIBILITÉ DE RESTER À BORD (<span lang="en">ONBOARD STAY</span>).
 Les SERVICES DISPONIBLES communs à toutes ces spécialisations et <span
 class="hl">retenus dans le cadre du profil sont les suivants </span>:
 
-***<u>-Information d'accessibilité</u>***
+**- AccessibilityInfoFacilityList (Information d'accessibilité)**
 
-* *<span lang="en">audioInformation</span> (information audio)*
-
-* *<span lang="en">audioForHearingImpaired</span> (information audio adaptée pour les
+* *audioInformation (information audio)*
+* *audioForHearingImpaired (information audio adaptée pour le
 malentendants)*
-
-* *<span lang="en">visualDisplays</span> (écran d’affichage)*
-
-* *<span lang="en">displaysForVisuallyImpaired</span> (écran d’affichage adapté pour les mal
+* *visualDisplays (écran d’affichage)*
+* *displaysForVisuallyImpaired (écran d’affichage adapté pour les mal
 voyants)*
+* *largePrintTimetables (grand panneau d’affichage)*
 
-* *<span lang="en">largePrintTimetables</span> (grand panneau d’affichage)*
+**- AssistanceFacilityList (Assistance)**
 
-***<u>-Assistance</u>***
-
-* *<span lang="en">personalAssistance</span> (assistance personnalisée)*
-
-* *<span lang="en">boardingAssistance</span> (assistance à l’embarquement)*
-
-* *<span lang="en">wheechairAssistance</span> (assistance pour les fauteuils roulants)*
-
-* *<span lang="en">unaccompaniedMinorAssistance</span> (assistance pour les mineurs non
+* *personalAssistance (assistance personnalisée)*
+* *boardingAssistance (assistance à l’embarquement)*
+* *wheelchairAssistance (assistance pour les fauteuils roulants)*
+* *unaccompaniedMinorAssistance (assistance pour les mineurs non
 accompagnés)*
+* *conductor (chef de train ou de station disponible)*
+* *information (information disponible)*
+* *none (aucun service d'assistance proposé)*. <span
+class="hl">À utiliser comme valeur unique.</span>
 
-* *<span lang="en">conductor</span> (chef de train ou de station disponible)*
+**- AccessibilityToolList (Outils à disposition pour l'accessibilité)**
 
-* *<span lang="en">information</span> (information disponible)*
+* *wheelchair (fauteuils roulants disponibles)*
+* *walkingstick (cannes disponibles)*
+* *audioNavigator (navigateurs audios disponibles)*
+* *visualNavigator (navigateurs visuels disponibles)*
+* *passengerCart (caddies disponibles)*
+* *pushchair (poussettes disponibles)*
+* *umbrella (parapluies disponibles)*
+* *buggy (voiturettes disponibles)*
 
-***<u>-A disposition pour l'accessibilité</u>***
+**- ClimateControlList (Contrôle de la température)**
 
-* *<span lang="en">wheelchair</span> (fauteuils roulants disponibles)*
+* *airConditioning (climatisation)*
+* *heating (chauffage)*
+* *noConditioning (pas de climatisation)*
+* *windowsCanBeOpened (fenêtres pouvant être ouvertes)*
+* *sealedWindows (fenêtres scellées)*
+* *none (aucun mécanisme de variation de la température)*
 
-* *<span lang="en">walkingstick</span> (cannes disponibles)*
+**- FamilyFacilityList (Famille)**
 
-* *<span lang="en">audioNavigator</span> (navigateurs audios disponibles)*
+* *servicesForChildren (services et activités pour les enfants)*
+* *nurseryService (service de garderie)*
+* *none (aucun service spécifique pour les familles)*. <span
+class="hl">À utiliser comme valeur unique.</span>
 
-* *<span lang="en">visualNavigator</span> (navigateurs visuels disponibles)*
+**- LightingControlFacilityList (Éclairage)**
 
-* *<span lang="en">passengerCart</span> (caddies disponibles)*
+* *tintedWindows (vitres teintées)*
+* *blinds (stores)*
+* *curtains (rideaux)*
+* *dimmableLights (lumières à intensité réglable)*
+* *lightsAlwaysOn (lumière toujours allumée)*
+* *noNaturalLight (pas de lumière naturelle)*
+* *none (aucun mécanisme de variation de l'éclairage)*
 
-* *<span lang="en">pushchair</span> (poussettes disponibles)*
+**- MedicalFacilityList (Médical)**
 
-* *<span lang="en">umbrella</span> (parapluies disponibles)*
+* *defibrillator (défibrillateur)*
+* *alcoholTest (test d'alcoolémie)*
 
-* *<span lang="en">buggy</span> (voiturettes disponibles)*
+**- MobilityFacilityList (Mobilité/Accessibilité)**
 
-***<u>-Famille</u>***
-
-* *<span lang="en">servicesForChildren</span> (services et activités pour les enfants)*
-
-* *<span lang="en">nurseryService</span> (service de garderie)*
-
-***<u>-Médical</u>***
-
-* *<span lang="en">defibrillator</span> (défibrillateur)*
-
-* *<span lang="en">alcoholTest</span> (test d'alcoolémie)*
-
-***<u>-Mobilité/Accessibilité</u>***
-
-* *<span lang="en">lowFloor</span> (plancher bas)*
-
-* *<span lang="en">stepFreeAccess</span> (accès sans marches)*
-
-* *<span lang="en">suitableForWheelchairs</span> (adapté aux fauteuils roulants)*
-
-* *<span lang="en">suitableForHeavilyDisabled</span> (adapté aux handicaps lourds ; <span class="hl">
+* *lowFloor (plancher bas)*
+* *stepFreeAccess (accès sans marches)*
+* *suitableForWheelchairs (adapté aux fauteuils roulants)*
+* *suitableForHeavilyDisabled (adapté aux handicaps lourds ; <span class="hl">
 note : prendre contact avec le gestionnaire pour plus de précisions</span>)*
+* *suitableForPushchairs (adapté aux poussettes)*
+* *boardingAssistance (assistance à l’embarquement)*
+* *onboardAssistance (assistance à bord)*
+* *unaccompaniedMinorAssistance (assistance pour les mineurs non accompagnés)*
+* *tactilePlatformEdges (marquage podotactile sur le bord des quais)*
+* *tactileGuidingStrips (bandes de guidage podotactiles)*
+* *raisedKerb (quai surélevé)*
+* *none (aucun service pour faciliter la mobilité et l'accessibilité)*. <span
+class="hl">À utiliser comme valeur unique.</span>
 
-* *<span lang="en">suitableForPushchairs</span> (adapté aux poussettes)*
+**- PassengerCommsFacilityList (Loisir)**
 
-* *<span lang="en">boardingAssistance</span> (assistance à l’embarquement)*
+* *freeWifi (Wifi gratuit)*
+* *publicWifi (Wifi public)*
+* *internet (accès internet disponible)*
+* *telephone (téléphone public)*
+* *audioEntertainment (divertissements audio)*
+* *videoEntertainment (divertissements vidéo)*
+* *businessServices (centre d'affaires)*
+* *postOffice (services postaux)*
+* *postBox (boîte à lettres)*
+* *powerSupplySockets (prises électriques)*
+* *usbAPowerSocket (prises électriques avec connecteur USB A)*
+* *usbCPowerSocket (prises électriques avec connecteur USB C)*
 
-* *<span lang="en">onboardAssistance</span> (assistance à bord)*
+**- PassengerInformationEquipmentList (Information Voyageur)**
 
-* *<span lang="en">unaccompaniedMinorAssistance</span> (assistance pour les mineurs non accompagnés)*
+* *informationDesk (comptoir d’information voyageur)*
+* *realTimeDepartures (horaires de départ temps-réel)*
+* *fareInformation (informations tarifaires)*
+* *lineNetworkPlan (plan de la ligne ou du réseau)*
+* *lineTimetable (horaires de la ligne)*
+* *stopTimetable (horaire à l'arrêt)*
+* *interactiveKiosk (kiosque interactif)*
+* *realTimeDisruptions (perturbations en temps réel)*
+* *stationMap (plan de la station)*
+* *acousticStationMap (plan audio de la station)*
+* *tactileStationMap (plan tactile de la station)*
 
-* *<span lang="en">tactilePlatformEdges</span> (marquage podotactile sur le bord des quais)*
+**- PassengerInformationFacilityList (Dispositif d'information voyageur)**
 
-* *<span lang="en">tactileGuidingStrips</span> (bandes de guidage podotactiles)*
+* *nextStopIndicator (indicateur des prochains arrêts)*
+* *stopAnnouncements (annonce des arrêts)*
+* *passengerInformationDisplay (écran d'affichage pour l’information voyageur)*
+* *realTimeConnections (information temps-réel sur les correspondances)*
 
-* *<span lang="en">raisedKerb</span> (quai surélevé)*
+**- SanitaryFacilityList(Sanitaire)**
 
-***<u>-Loisir</u>***
-
-* *<span lang="en">freeWifi</span> (Wifi gratuit)*
-
-* *<span lang="en">publicWifi</span> (Wifi public)*
-
-* *internet (accès Internet disponible)*
-
-* *<span lang="en">powerSupplySockets</span> (prises de courant)*
-
-***<u>-Information Voyageur</u>***
-
-* *<span lang="en">informationDesk</span> (comptoir d’information voyageur)*
-
-* *<span lang="en">realTimeDepartures</span> (horaires de départ <span lang="en">temps-réel</span>)*
-
-**<u>-Dispositif d'information voyageur</u>***
-
-* *<span lang="en">nextStopIndicator</span> (indicateur des prochains arrêts)*
-
-* *<span lang="en">stopAnnouncements</span> (annonce des arrêts)*
-
-* *<span lang="en">passengerInformationDisplay</span> (affichage pour l’information voyageur)*
-
-* *<span lang="en">realTimeConnections</span> (information <span lang="en">temps-réel</span> sur les correspondances)*
-
-***<u>-Sanitaire</u>***
-
-* *<span lang="en">None</span>* *(pas de sanitaires)*
-
-* *<span lang="en">toilet</span> (toilettes)*
-
-* *<span lang="en">wheelChairAccessToilet</span> (toilettes accessible pour les fauteuils
+* *none (pas de sanitaires)*. <span
+class="hl">À utiliser comme valeur unique.</span>
+* *toilet (toilettes)*
+* *wheelchairAccessToilet (toilettes accessible pour les fauteuils
 roulants)*
+* *shower (douches)*
+* *washingAndChangeFacilities (espace pour se laver et se changer)*
+* *babyChange (espace bébé)*
+* *wheelchairBabyChange (espace bébé accessible en fauteuil roulant)*
 
-* *<span lang="en">shower</span> (douches)*
+**- TicketingFacilityList (Billet et Billettique)**
 
-* *<span lang="en">washingAndChangeFacilities</span> (espace pour se laver et se changer)*
-
-* *<span lang="en">babyChange</span> (espace bébé)*
-
-* *<span lang="en">wheelchairBabyChange</span> (espace bébé accessible en fauteuil roulant)*
-
-***<u>-Billet et Billettique</u>***
-
-* *<span lang="en">ticketMachines</span> (machine de vente de billet)*
-
-* *<span lang="en">ticketOffice</span> (guichet de vente de billet)*
-
-* *<span lang="en">ticketOnDemandMachines</span> (machine d’impression de billet acheté en
+* *ticketMachines (machine de vente de billet)*
+* *ticketOffice (guichet de vente de billet)*
+* *ticketOnDemandMachines (machine d’impression de billet acheté en
 ligne)*
+* *mobileTicketing (billettique mobile – sur smartphone)*
 
-* *<span lang="en">mobileTicketing</span> (billettique mobile – sur smartphone)*
-
-Les SERVICES DISPONIBLES de type Service (sans redondance des catégories
-précédentes) <span class="hl">retenus dans le cadre du profil sont les
+Les SERVICES À BORD (SERVICE FACILITY), sans redondance des catégories
+précédentes, <span class="hl">retenus dans le cadre du profil sont les
 suivants </span>:
 
-***<u>-Services Réservés</u>***
+**- ServiceReservationFacilityList (Services Réservés)**
 
 * *<span lang="en">wheelchairOnlyReservations</span> (service réservé pour fauteuil roulant, sur
 réservation)*
 
-***<u>-Accès à la place</u>***
+**- AccommodationAccessList (Accès à la place)**
 
+* *reservation (places réservées)*
+* *freeSeating (placement libre)*
 * *standing (debout)*
 
-***<u>-Bagages</u>***
+**- LuggageCarriageFacilityList (Bagages)**
 
 * *<span lang="en">extraLargeLuggageRacks</span> (espace pour les bagages très larges – incluant
 les fauteuils roulants notamment)*
+* *cyclesAllowed (vélos autorisés en bagage)*
+* *pushchairsAllowed (poussettes autorisées en bagage)*
 
-* *<span lang="en">cyclesAllowed</span> (vélos autorisés en bagage)*
-
-Les SERVICES DISPONIBLES spécifiques aux lieux (sans redondance des
-catégories précédentes) <span class="hl">retenus dans le cadre du profil
+Les SERVICES SUR SITE (SITE FACILITY SET), sans redondance des
+catégories précédentes, <span class="hl">retenus dans le cadre du profil
 sont les suivants </span>:
 
-***<u>-Urgence</u>***
+**- EmergencyServiceList (Urgence)**
 
-* *<span lang="en">police</span> (police)*
+* *police (police)*
+* *fire (incendie)*
+* *firstAid (premiers secours)*
+* *sosPoint (point SOS, appel d’urgence)*
 
-* *<span lang="en">fire</span> (incendie)*
+**- LuggageServiceFacilityList (Service Bagage)**
 
-* *<span lang="en">firstAid</span> (premiers secours)*
-
-* *<span lang="en">sosPoint</span> (point SOS, appel d’urgence)*
-
-***<u>-Service Bagage</u>***
-
-* *<span lang="en">porterage</span> (porteur)*
-
-* *<span lang="en">collectAndDeliverToStation</span> (service de collecte et livraison en
+* *porterage (porteur)*
+* *collectAndDeliverToStation (service de collecte et livraison en
 station)*
+* *leftLuggage (consigne, bagagerie)*
 
-***<u>-Parking</u>***
+**- ParkingFacilityList (Parking)**
 
-* *<span lang="en">carPark</span> (parking auto)*
+* *carPark (parking auto)*
+* *cyclePark (parking vélo)*
+* *parkAndRidePark (Park & Ride)*
+* *motorcyclePark (parking pour motos)*
+* *rentalCarPark (parking pour locations de voitures)*
 
-* *<span lang="en">cyclePark</span> (parking vélo)*
+**- Staffing (Personnel)**
 
-***<u>-Personnel</u>***
+* *fullTime (personnel présent en permanence)*
+* *partTime (personnel présent à temps partiel)*
+* *unmanned (sans personnel)*
 
-* *<span lang="en">fullTime</span> (personne présente en permanence)*
-
-* *<span lang="en">partTime</span> (personne présente à temps partiel)*
-
-* *<span lang="en">unmanned</span> (sans personnel)*
-
-Les SERVICES DISPONIBLES disponible au niveau de la place, lors du
-voyage (sans redondance des catégories précédentes) <span
+Les SERVICE D’INSTALLATION (ACCOMMODATION) disponibles au niveau de la place, lors du
+voyage, sans redondance des catégories précédentes <span
 class="hl">retenus dans le cadre du profil sont les suivants :</span>
 
-***<u>Installation</u>***
+**- AccommodationFacilityList (Installation)**
 
-* *<span lang="en">specialSleeper</span> (couchettes spéciales/adaptées)*
+* *specialSleeper (couchettes spéciales/adaptées)*
+* *specialSeating (sièges spéciaux/adaptés)*
 
-* *<span lang="en">specialSeating</span> (sièges spéciaux/adaptés)*
+Voici un exemple indiquant les SERVICES DISPONIBLES dans un LIEU D'ARRÊT :
+
+```xml
+<StopPlace id="doc:StopPlace:42:LOC" version="any">
+    (...)
+    <AccessibilityAssessment id="doc:AccessibilityAssessment:42:" version="any">
+        (...)
+    </AccessibilityAssessment>
+    <facilities>
+        <SiteFacilitySet id="doc:SiteFacilitySet:42:" version="any">
+          <AccessibilityInfoFacilityList>audioInformation audioForHearingImpaired visualDisplays displaysForVisuallyImpaired</AccessibilityInfoFacilityList>
+          <MedicalFacilityList>defibrillator</MedicalFacilityList>
+          <MobilityFacilityList>suitableForWheelchairs tactilePlatformEdges</MobilityFacilityList>
+          <PassengerInformationEquipmentList>informationDesk realTimeDepartures</PassengerInformationEquipmentList>
+          <SanitaryFacilityList>none</SanitaryFacilityList>
+          <TicketingFacilityList>ticketMachines ticketOffice</TicketingFacilityList>
+          <ParkingFacilityList>carPark cyclePark parkAndRidePark</ParkingFacilityList>
+          <Staffing>partTime</Staffing>
+        </SiteFacilitySet>
+    </facilities>
+    (...)
+</StopPlace>
+```
+
+Voici un exemple indiquant les SERVICES DISPONIBLES d'une COURSE COMMERCIALE :
+
+```xml
+<ServiceJourney version="any" id="doc:ServiceJourney:142:LOC">
+    (...)
+  <facilities>
+    <ServiceFacilitySet version="any" id="doc:SiteFacilitySet:142:">
+      <AssistanceFacilityList>boardingAssistance wheelchairAssistance</AssistanceFacilityList>
+      <ClimateControlList>airConditioning heating sealedWindows</ClimateControlList>
+      <MobilityFacilityList>lowFloor stepFreeAccess suitableForWheelchairs suitableForPushchairs </MobilityFacilityList>
+      <PassengerInformationFacilityList>stopAnnouncements</PassengerInformationFacilityList>
+      <SanitaryFacilityList>toilet wheelchairAccessToilet</SanitaryFacilityList>
+      <AccommodationAccessList>standing freeSeating</AccommodationAccessList>
+      <LuggageCarriageFacilityList>cyclesAllowed extraLargeLuggageRacks</LuggageCarriageFacilityList>
+      <ServiceReservationFacilityList>wheelchairOnlyReservations</ServiceReservationFacilityList>
+    </ServiceFacilitySet>
+  </facilities>
+  (...)
+</ServiceJourney>
+```
 
 ## Les Équipements
 
@@ -1859,8 +1237,8 @@ partager des SÉQUENCES DE TRONÇONS entre plusieurs CHEMINEMENTs).
 
 La figure ci-dessous en donne une illustration.
 
-![image](media/image13.png)
-*vue schématiques des CHEMINEMENTs*
+![Le CHEMINEMENT est constitué de SÉQUENCEs DE TRONÇONS. Une SÉQUENCE DE TRONÇONS est constituée de plusieurs PATH LINKs, qui commencent et se terminent sur des EXTRÉMITÉS DE TRONÇONS.](media/image13.png)
+*vue schématique des CHEMINEMENTs*
 
 Le schéma UML ci-dessous décrit la structure des cheminements dans NeTEx
 (et Transmodel).
@@ -3498,7 +2876,7 @@ Remarque : <span class="hl">plusieurs modélisations sont possibles pour les asc
 
 exemple :
 
-![schéma présentant une coupe d'un ascenseur, avec 3 <span lang="en">SitePathLink</span> dessinés](media/image19.png)
+![Schéma présentant une coupe d'un ascenseur desservant 2 étages : 3 tronçons de cheminements sont dessinés, l'un représente le trajet vertical de l'ascenseur, les deux autres sont les cheminements à chaque étage pour entrer et sortir de l'ascenseur.](media/image19.png)
 
 - l'équipement de l'ascenseur :
 
@@ -4287,7 +3665,7 @@ Remarque : ces définitions sont également valables pour les lignes de transpor
 
 L'espace de manœuvre (ou aire de rotation) désigne à un espace situé juste devant la porte, permettant de la manœuvrer correctement et de faire demi-tour en fauteuil roulant afin de l'emprunter. Un diamètre d'1,50 m est attendu et on peut en retrouver de chaque côté de la porte (attribut **<span lang="en">TurningSpacePosition</span>**).
 
-![Diamètre de giration](./media/image18.jpg)
+![Croquis d'une vue de haut d'un fauteuil roulant qui tourne sur lui-même : un diamètre de 1,50m est nécessaire pour effectuer un tour complet.](./media/image18.jpg)
 
 
 # Bibliographie
@@ -4320,12 +3698,12 @@ cette étude ne porte que sur les modes de surface)*
 Identification of Fixed Objects in Public Transport (IFOPT)</span>
 
 Standard CNIG Accessibilité du cheminement en voirie : 
-http://cnig.gouv.fr/IMG/documents_wordpress/2022/05/220504_Standard_CNIG_Accessibilite_v2022-05.pdf 
+<http://cnig.gouv.fr/IMG/documents_wordpress/2022/05/220504_Standard_CNIG_Accessibilite_v2022-05.pdf>
 (v2021-10 rev. 2022-05)
 
 Documentation collaborative sur la cartographie des cheminements piétons
 et de l'accessibilité dans OpenStreetMap : 
-https://wiki.openstreetmap.org/wiki/FR:Cheminements_pi%C3%A9tons
+<https://wiki.openstreetmap.org/wiki/FR:Cheminements_pi%C3%A9tons>
 
 Règles de conversion vers le présent profil, depuis OpenStreetMap et depuis le standard CNIG Accessibilité :
-https://doc.transport.data.gouv.fr/documentation/normes-europeennes/accessibilite
+<https://doc.transport.data.gouv.fr/documentation/normes-europeennes/accessibilite>
