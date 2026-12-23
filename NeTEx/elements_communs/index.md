@@ -1,6 +1,6 @@
 ---
-title: "NeTEx - Profil France v2.4 - Éléments communs"
-date: 2025-12-191T11:05:00+00:00
+title: "NeTEx - Profil France v2.5 - Éléments communs"
+date: 2026-12-191T11:05:00+00:00
 draft: false
 tags: ["NeTEx"]
 autonumbering: true
@@ -12,24 +12,13 @@ précisément les éléments communs aux autres parties du profil France
 pour une bonne information sur l'ensemble des **services de transport public**.
 
 Les éléments présentés ci-dessous couvrent donc l’ensemble des concepts
-partagés entre les autres parties du profil France.
-
-# Domaine d'application
-
-Le profil français de la CEN/ TS 16614 (NeTEx) pour les éléments communs
-à l’ensemble des profils décrit les concepts génériques mis à
-disposition par NeTEx dont il est fait usage dans plusieurs des profils
-spécialisés.
-
-Il contient essentiellement des objets techniques (ENTITÉ, VERSION,
-etc.) mais aussi quelques objets fonctionnels utilisés par plusieurs
-profils (MODE DE TRANSPORT, INSTITUTION, information de CONTACT, etc.).
-
-# Symboles et abréviations
-
-* **AO** : Autorité Organisatrice de Transports
-
-* **PMR** : Personne à Mobilité Réduite
+partagés entre les autres parties du profil France. Il présente donc 
+à la fois :
+- des concepts génériques mis à disposition par NeTEx dont 
+  il est fait usage dans les autres parties du profil, considérés
+  objets techniques (ENTITÉ, VERSION, etc.),
+- des objets fonctionnels utilisés par plusieurs parties du profil France
+  (MODE DE TRANSPORT, INSTITUTION, information de CONTACT, etc.)
 
 # Exigences minimales liées au code des transports et la réglementation européenne
 

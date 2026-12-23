@@ -1,6 +1,6 @@
 ---
-title: "NeTEx - Profil France v2.4 - Description des arrêts"
-date: 2025-12-191T11:05:00+00:00
+title: "NeTEx - Profil France v2.5 - Description de la topologie"
+date: 2026-12-191T11:05:00+00:00
 draft: false
 tags: ["NeTEx"]
 autonumbering: true
@@ -9,41 +9,15 @@ weight: 2
 
 Cette partie du profil France a pour objectif de décrire et de structurer
 précisément les éléments nécessaires à une bonne information de
-**description des arrêts de transport public**.
+**description de la topologie des réseaux de transport public**.
 
 Les éléments présentés ci-dessous couvrent donc l’ensemble des concepts
-propres à la description des arrêts.
-
-# Domaine d'application
-
-Le présent document constitue la partie du profil France de la CEN/TS 16614 (NeTEx) pour
-l'échange de données de description d'arrêt en France. Il permet de
-décrire les arrêts de transports publics et la manière dont ils pourront
-être structurés pour des échanges entre systèmes d'information ainsi que
-pour leur présentation aux voyageurs.
+propres à la description des arrêts. 
 
 C'est la structure de l'arrêt lui-même (ses composants, ses attributs et
 sa géographie) qui est prise en compte dans ce contexte, et non son
 insertion dans le contexte de l'offre de transport (pas de références
 aux lignes, aux horaires, etc.).
-
-# Symboles et abréviations
-
-AO
-
-<div class="Definition">
-
-Autorité Organisatrice de Transports
-
-</div>
-
-PMR
-
-<div class="Definition">
-
-Personne à Mobilité Réduite
-
-</div>
 
 # Rappel sur la structuration des arrêts
 

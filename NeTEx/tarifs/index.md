@@ -1,6 +1,6 @@
 ---
-title: "NeTEx - Profil France v2.4 - Tarifs"
-date: 2025-12-191T11:05:00+00:00
+title: "NeTEx - Profil France v2.5 - Tarifs"
+date: 2026-12-191T11:05:00+00:00
 draft: false
 tags: ["NeTEx"]
 autonumbering: true
@@ -12,29 +12,11 @@ précisément les éléments nécessaires à une bonne information de
 description **des tarifs des services de transport public**.
 
 Les éléments présentés ci-dessous couvrent donc l’ensemble des concepts
-propres à la description des tarifs.
-
-# Domaine d'application
-
-Le présent document est le profil de la CEN/TS 16614 (NeTEx) pour
-l'échange de données de description de l'offre en France et permet de
-décrire les tarifs des transports publics et la manière dont ils
-pourront être structurés pour des échanges entre systèmes d'information
-ainsi que pour leur présentation aux voyageurs.
+propres à la description des tarifs. 
 
 Ce sont les tarifications des services de transport au sens large
 qui sont pris en compte dans ce contexte, et non la structure de l'offre de transport
 (voir les autres parties du profil pour cela).
-
-# Symboles et abréviations
-
-## AO
-
-Autorité Organisatrice de Transports
-
-## PMR
-
-Personne à Mobilité Réduite
 
 # Exigences minimales liées au code des transports et la règlementation européenne
 
