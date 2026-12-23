@@ -626,205 +626,205 @@ etc.) et POSSIBILITÉ DE RESTER À BORD (<span lang="en">ONBOARD STAY</span>).
 Les SERVICES DISPONIBLES communs à toutes ces spécialisations et <span
 class="hl">retenus dans le cadre du profil sont les suivants </span>:
 
-**- AccessibilityInfoFacilityList (Information d'accessibilité)**
+**- <span lang="en">AccessibilityInfoFacilityList</span> (Information d'accessibilité)**
 
-* *audioInformation (information audio)*
-* *audioForHearingImpaired (information audio adaptée pour le
+* *<span lang="en">audioInformation</span> (information audio)*
+* *<span lang="en">audioForHearingImpaired</span> (information audio adaptée pour le
 malentendants)*
-* *visualDisplays (écran d’affichage)*
-* *displaysForVisuallyImpaired (écran d’affichage adapté pour les mal
+* *<span lang="en">visualDisplays</span> (écran d’affichage)*
+* *<span lang="en">displaysForVisuallyImpaired</span> (écran d’affichage adapté pour les mal
 voyants)*
-* *largePrintTimetables (grand panneau d’affichage)*
+* *<span lang="en">largePrintTimetables</span> (grand panneau d’affichage)*
 
-**- AssistanceFacilityList (Assistance)**
+**- <span lang="en">AssistanceFacilityList</span> (Assistance)**
 
-* *personalAssistance (assistance personnalisée)*
-* *boardingAssistance (assistance à l’embarquement)*
-* *wheelchairAssistance (assistance pour les fauteuils roulants)*
-* *unaccompaniedMinorAssistance (assistance pour les mineurs non
+* *<span lang="en">personalAssistance</span> (assistance personnalisée)*
+* *<span lang="en">boardingAssistance</span> (assistance à l’embarquement)*
+* *<span lang="en">wheelchairAssistance</span> (assistance pour les fauteuils roulants)*
+* *<span lang="en">unaccompaniedMinorAssistance</span> (assistance pour les mineurs non
 accompagnés)*
-* *conductor (chef de train ou de station disponible)*
-* *information (information disponible)*
-* *none (aucun service d'assistance proposé)*. <span
+* *<span lang="en">conductor</span> (chef de train ou de station disponible)*
+* *<span lang="en">information</span> (information disponible)*
+* *<span lang="en">none</span> (aucun service d'assistance proposé)*. <span
 class="hl">À utiliser comme valeur unique.</span>
 
-**- AccessibilityToolList (Outils à disposition pour l'accessibilité)**
+**- <span lang="en">AccessibilityToolList</span> (Outils à disposition pour l'accessibilité)**
 
-* *wheelchair (fauteuils roulants disponibles)*
-* *walkingstick (cannes disponibles)*
-* *audioNavigator (navigateurs audios disponibles)*
-* *visualNavigator (navigateurs visuels disponibles)*
-* *passengerCart (caddies disponibles)*
-* *pushchair (poussettes disponibles)*
-* *umbrella (parapluies disponibles)*
-* *buggy (voiturettes disponibles)*
+* *<span lang="en">wheelchair</span> (fauteuils roulants disponibles)*
+* *<span lang="en">walkingstick</span> (cannes disponibles)*
+* *<span lang="en">audioNavigator</span> (navigateurs audios disponibles)*
+* *<span lang="en">visualNavigator</span> (navigateurs visuels disponibles)*
+* *<span lang="en">passengerCart </span>(caddies disponibles)*
+* *<span lang="en">pushchair</span> (poussettes disponibles)*
+* *<span lang="en">umbrella</span> (parapluies disponibles)*
+* *<span lang="en">buggy</span> (voiturettes disponibles)*
 
-**- ClimateControlList (Contrôle de la température)**
+**- <span lang="en">ClimateControlList</span> (Contrôle de la température)**
 
-* *airConditioning (climatisation)*
-* *heating (chauffage)*
-* *noConditioning (pas de climatisation)*
-* *windowsCanBeOpened (fenêtres pouvant être ouvertes)*
-* *sealedWindows (fenêtres scellées)*
-* *none (aucun mécanisme de variation de la température)*
+* *<span lang="en">airConditioning</span> (climatisation)*
+* *<span lang="en">heating</span> (chauffage)*
+* *<span lang="en">noConditioning</span> (pas de climatisation)*
+* *<span lang="en">windowsCanBeOpened</span> (fenêtres pouvant être ouvertes)*
+* *<span lang="en">sealedWindows</span> (fenêtres scellées)*
+* *<span lang="en">none</span> (aucun mécanisme de variation de la température)*
 
-**- FamilyFacilityList (Famille)**
+**- <span lang="en">FamilyFacilityList (Famille)**
 
-* *servicesForChildren (services et activités pour les enfants)*
-* *nurseryService (service de garderie)*
-* *none (aucun service spécifique pour les familles)*. <span
+* *<span lang="en">servicesForChildren</span> (services et activités pour les enfants)*
+* *<span lang="en">nurseryService</span> (service de garderie)*
+* *<span lang="en">none</span> (aucun service spécifique pour les familles)*. <span
 class="hl">À utiliser comme valeur unique.</span>
 
-**- LightingControlFacilityList (Éclairage)**
+**- <span lang="en">LightingControlFacilityList</span> (Éclairage)**
 
-* *tintedWindows (vitres teintées)*
-* *blinds (stores)*
-* *curtains (rideaux)*
-* *dimmableLights (lumières à intensité réglable)*
-* *lightsAlwaysOn (lumière toujours allumée)*
-* *noNaturalLight (pas de lumière naturelle)*
-* *none (aucun mécanisme de variation de l'éclairage)*
+* *<span lang="en">tintedWindows</span> (vitres teintées)*
+* *<span lang="en">blinds</span> (stores)*
+* *<span lang="en">curtains</span> (rideaux)*
+* *<span lang="en">dimmableLights</span> (lumières à intensité réglable)*
+* *<span lang="en">lightsAlwaysOn</span> (lumière toujours allumée)*
+* *<span lang="en">noNaturalLight</span> (pas de lumière naturelle)*
+* *<span lang="en">none</span> (aucun mécanisme de variation de l'éclairage)*
 
-**- MedicalFacilityList (Médical)**
+**- <span lang="en">MedicalFacilityList</span> (Médical)**
 
-* *defibrillator (défibrillateur)*
-* *alcoholTest (test d'alcoolémie)*
+* *<span lang="en">defibrillator</span> (défibrillateur)*
+* *<span lang="en">alcoholTest</span> (test d'alcoolémie)*
 
-**- MobilityFacilityList (Mobilité/Accessibilité)**
+**- <span lang="en">MobilityFacilityList</span> (Mobilité/Accessibilité)**
 
-* *lowFloor (plancher bas)*
-* *stepFreeAccess (accès sans marches)*
-* *suitableForWheelchairs (adapté aux fauteuils roulants)*
-* *suitableForHeavilyDisabled (adapté aux handicaps lourds ; <span class="hl">
+* *<span lang="en">lowFloor</span> (plancher bas)*
+* *<span lang="en">stepFreeAccess</span> (accès sans marches)*
+* *<span lang="en">suitableForWheelchairs</span> (adapté aux fauteuils roulants)*
+* *<span lang="en">suitableForHeavilyDisabled</span> (adapté aux handicaps lourds ; <span class="hl">
 note : prendre contact avec le gestionnaire pour plus de précisions</span>)*
-* *suitableForPushchairs (adapté aux poussettes)*
-* *boardingAssistance (assistance à l’embarquement)*
-* *onboardAssistance (assistance à bord)*
-* *unaccompaniedMinorAssistance (assistance pour les mineurs non accompagnés)*
-* *tactilePlatformEdges (marquage podotactile sur le bord des quais)*
-* *tactileGuidingStrips (bandes de guidage podotactiles)*
-* *raisedKerb (quai surélevé)*
-* *none (aucun service pour faciliter la mobilité et l'accessibilité)*. <span
+* *<span lang="en">suitableForPushchairs</span> (adapté aux poussettes)*
+* *<span lang="en">boardingAssistance</span> (assistance à l’embarquement)*
+* *<span lang="en">onboardAssistance</span> (assistance à bord)*
+* *<span lang="en">unaccompaniedMinorAssistance</span> (assistance pour les mineurs non accompagnés)*
+* *<span lang="en">tactilePlatformEdges</span> (marquage podotactile sur le bord des quais)*
+* *<span lang="en">tactileGuidingStrips</span> (bandes de guidage podotactiles)*
+* *<span lang="en">raisedKerb</span> (quai surélevé)*
+* *<span lang="en">none</span> (aucun service pour faciliter la mobilité et l'accessibilité)*. <span
 class="hl">À utiliser comme valeur unique.</span>
 
-**- PassengerCommsFacilityList (Loisir)**
+**- <span lang="en">PassengerCommsFacilityList</span> (Loisir)**
 
-* *freeWifi (Wifi gratuit)*
-* *publicWifi (Wifi public)*
-* *internet (accès internet disponible)*
-* *telephone (téléphone public)*
-* *audioEntertainment (divertissements audio)*
-* *videoEntertainment (divertissements vidéo)*
-* *businessServices (centre d'affaires)*
-* *postOffice (services postaux)*
-* *postBox (boîte à lettres)*
-* *powerSupplySockets (prises électriques)*
-* *usbAPowerSocket (prises électriques avec connecteur USB A)*
-* *usbCPowerSocket (prises électriques avec connecteur USB C)*
+* *<span lang="en">freeWifi</span> (Wifi gratuit)*
+* *<span lang="en">publicWifi</span> (Wifi public)*
+* *<span lang="en">internet</span> (accès internet disponible)*
+* *<span lang="en">telephone</span> (téléphone public)*
+* *<span lang="en">audioEntertainment</span> (divertissements audio)*
+* *<span lang="en">videoEntertainment</span> (divertissements vidéo)*
+* *<span lang="en">businessServices</span> (centre d'affaires)*
+* *<span lang="en">postOffice</span> (services postaux)*
+* *<span lang="en">postBox</span> (boîte à lettres)*
+* *<span lang="en">powerSupplySockets</span> (prises électriques)*
+* *<span lang="en">usbAPowerSocket</span> (prises électriques avec connecteur USB A)*
+* *<span lang="en">usbCPowerSocket</span> (prises électriques avec connecteur USB C)*
 
-**- PassengerInformationEquipmentList (Information Voyageur)**
+**- <span lang="en">PassengerInformationEquipmentList</span> (Information Voyageur)**
 
-* *informationDesk (comptoir d’information voyageur)*
-* *realTimeDepartures (horaires de départ temps-réel)*
-* *fareInformation (informations tarifaires)*
-* *lineNetworkPlan (plan de la ligne ou du réseau)*
-* *lineTimetable (horaires de la ligne)*
-* *stopTimetable (horaire à l'arrêt)*
-* *interactiveKiosk (kiosque interactif)*
-* *realTimeDisruptions (perturbations en temps réel)*
-* *stationMap (plan de la station)*
-* *acousticStationMap (plan audio de la station)*
-* *tactileStationMap (plan tactile de la station)*
+* *<span lang="en">informationDesk</span> (comptoir d’information voyageur)*
+* *<span lang="en">realTimeDepartures</span> (horaires de départ temps-réel)*
+* *<span lang="en">fareInformation</span> (informations tarifaires)*
+* *<span lang="en">lineNetworkPlan</span> (plan de la ligne ou du réseau)*
+* *<span lang="en">lineTimetable</span> (horaires de la ligne)*
+* *<span lang="en">stopTimetable</span> (horaire à l'arrêt)*
+* *<span lang="en">interactiveKiosk</span> (kiosque interactif)*
+* *<span lang="en">realTimeDisruptions</span> (perturbations en temps réel)*
+* *<span lang="en">stationMap</span> (plan de la station)*
+* *<span lang="en">acousticStationMap</span> (plan audio de la station)*
+* *<span lang="en">tactileStationMap</span> (plan tactile de la station)*
 
-**- PassengerInformationFacilityList (Dispositif d'information voyageur)**
+**- <span lang="en">PassengerInformationFacilityList</span> (Dispositif d'information voyageur)**
 
-* *nextStopIndicator (indicateur des prochains arrêts)*
-* *stopAnnouncements (annonce des arrêts)*
-* *passengerInformationDisplay (écran d'affichage pour l’information voyageur)*
-* *realTimeConnections (information temps-réel sur les correspondances)*
+* *<span lang="en">nextStopIndicator</span> (indicateur des prochains arrêts)*
+* *<span lang="en">stopAnnouncements</span> (annonce des arrêts)*
+* *<span lang="en">passengerInformationDisplay</span> (écran d'affichage pour l’information voyageur)*
+* *<span lang="en">realTimeConnections</span> (information temps-réel sur les correspondances)*
 
-**- SanitaryFacilityList(Sanitaire)**
+**- <span lang="en">SanitaryFacilityList</span> (Sanitaire)**
 
-* *none (pas de sanitaires)*. <span
+* *<span lang="en">none</span> (pas de sanitaires)*. <span
 class="hl">À utiliser comme valeur unique.</span>
-* *toilet (toilettes)*
-* *wheelchairAccessToilet (toilettes accessible pour les fauteuils
+* *<span lang="en">toilet</span> (toilettes)*
+* *<span lang="en">wheelchairAccessToilet</span> (toilettes accessible pour les fauteuils
 roulants)*
-* *shower (douches)*
-* *washingAndChangeFacilities (espace pour se laver et se changer)*
-* *babyChange (espace bébé)*
-* *wheelchairBabyChange (espace bébé accessible en fauteuil roulant)*
+* *<span lang="en">shower</span> (douches)*
+* *<span lang="en">washingAndChangeFacilities</span> (espace pour se laver et se changer)*
+* *<span lang="en">babyChange</span> (espace bébé)*
+* *<span lang="en">wheelchairBabyChange</span> (espace bébé accessible en fauteuil roulant)*
 
-**- TicketingFacilityList (Billet et Billettique)**
+**- <span lang="en">TicketingFacilityList</span> (Billet et Billettique)**
 
-* *ticketMachines (machine de vente de billet)*
-* *ticketOffice (guichet de vente de billet)*
-* *ticketOnDemandMachines (machine d’impression de billet acheté en
+* *<span lang="en">ticketMachines</span> (machine de vente de billet)*
+* *<span lang="en">ticketOffice</span> (guichet de vente de billet)*
+* *<span lang="en">ticketOnDemandMachines</span> (machine d’impression de billet acheté en
 ligne)*
-* *mobileTicketing (billettique mobile – sur smartphone)*
+* *<span lang="en">mobileTicketing</span> (billettique mobile – sur smartphone)*
 
 Les SERVICES À BORD (SERVICE FACILITY), sans redondance des catégories
 précédentes, <span class="hl">retenus dans le cadre du profil sont les
 suivants </span>:
 
-**- ServiceReservationFacilityList (Services Réservés)**
+**- <span lang="en">ServiceReservationFacilityList</span> (Services Réservés)**
 
 * *<span lang="en">wheelchairOnlyReservations</span> (service réservé pour fauteuil roulant, sur
 réservation)*
 
-**- AccommodationAccessList (Accès à la place)**
+**- <span lang="en">AccommodationAccessList</span> (Accès à la place)**
 
-* *reservation (places réservées)*
-* *freeSeating (placement libre)*
-* *standing (debout)*
+* *<span lang="en">reservation</span> (places réservées)*
+* *<span lang="en">freeSeating</span> (placement libre)*
+* *<span lang="en">standing</span> (debout)*
 
-**- LuggageCarriageFacilityList (Bagages)**
+**- <span lang="en">LuggageCarriageFacilityList</span> (Bagages)**
 
 * *<span lang="en">extraLargeLuggageRacks</span> (espace pour les bagages très larges – incluant
 les fauteuils roulants notamment)*
-* *cyclesAllowed (vélos autorisés en bagage)*
-* *pushchairsAllowed (poussettes autorisées en bagage)*
+* *<span lang="en">cyclesAllowed</span> (vélos autorisés en bagage)*
+* *<span lang="en">pushchairsAllowed</span> (poussettes autorisées en bagage)*
 
 Les SERVICES SUR SITE (SITE FACILITY SET), sans redondance des
 catégories précédentes, <span class="hl">retenus dans le cadre du profil
 sont les suivants </span>:
 
-**- EmergencyServiceList (Urgence)**
+**- <span lang="en">EmergencyServiceList</span> (Urgence)**
 
-* *police (police)*
-* *fire (incendie)*
-* *firstAid (premiers secours)*
-* *sosPoint (point SOS, appel d’urgence)*
+* *<span lang="en">police</span> (police)*
+* *<span lang="en">fire</span> (incendie)*
+* *<span lang="en">firstAid</span> (premiers secours)*
+* *<span lang="en">sosPoint</span> (point SOS, appel d’urgence)*
 
-**- LuggageServiceFacilityList (Service Bagage)**
+**- <span lang="en">LuggageServiceFacilityList</span> (Service Bagage)**
 
-* *porterage (porteur)*
-* *collectAndDeliverToStation (service de collecte et livraison en
+* *<span lang="en">porterage</span> (porteur)*
+* *<span lang="en">collectAndDeliverToStation</span> (service de collecte et livraison en
 station)*
-* *leftLuggage (consigne, bagagerie)*
+* *<span lang="en">leftLuggage</span> (consigne, bagagerie)*
 
-**- ParkingFacilityList (Parking)**
+**- <span lang="en">ParkingFacilityList</span> (Parking)**
 
-* *carPark (parking auto)*
-* *cyclePark (parking vélo)*
-* *parkAndRidePark (Park & Ride)*
-* *motorcyclePark (parking pour motos)*
-* *rentalCarPark (parking pour locations de voitures)*
+* *<span lang="en">carPark</span> (parking auto)*
+* *<span lang="en">cyclePark</span> (parking vélo)*
+* *<span lang="en">parkAndRidePark</span> (Park & Ride)*
+* *<span lang="en">motorcyclePark</span> (parking pour motos)*
+* *<span lang="en">rentalCarPark</span> (parking pour locations de voitures)*
 
-**- Staffing (Personnel)**
+**- <span lang="en">Staffing</span> (Personnel)**
 
-* *fullTime (personnel présent en permanence)*
-* *partTime (personnel présent à temps partiel)*
-* *unmanned (sans personnel)*
+* *<span lang="en">fullTime</span> (personnel présent en permanence)*
+* *<span lang="en">partTime</span> (personnel présent à temps partiel)*
+* *<span lang="en">unmanned</span> (sans personnel)*
 
 Les SERVICE D’INSTALLATION (ACCOMMODATION) disponibles au niveau de la place, lors du
-voyage, sans redondance des catégories précédentes <span
-class="hl">retenus dans le cadre du profil sont les suivants :</span>
+voyage, sans redondance des catégories précédentes 
+<span class="hl">retenus dans le cadre du profil sont les suivants :</span>
 
-**- AccommodationFacilityList (Installation)**
+**- <span lang="en">AccommodationFacilityList</span> (Installation)**
 
-* *specialSleeper (couchettes spéciales/adaptées)*
-* *specialSeating (sièges spéciaux/adaptés)*
+* *<span lang="en">specialSleeper</span> (couchettes spéciales/adaptées)*
+* *<span lang="en">specialSeating</span> (sièges spéciaux/adaptés)*
 
 Voici un exemple indiquant les SERVICES DISPONIBLES dans un LIEU D'ARRÊT :
 
