@@ -1,5 +1,5 @@
 ---
-title: "NeTEx - Profil France v2.5 - Description dee l'offre"
+title: "NeTEx - Profil France v2.5 - Description de l'offre"
 date: 2026-12-191T11:05:00+00:00
 draft: false
 tags: ["NeTEx"]
