@@ -175,7 +175,7 @@ niveau national.</span>
 ### Codification des identifiants d'arrêt
 
 <span class="hl">Les arrêts sont un cas particulier et donneront lieu à
-une codification spécifique. La forme actuellement envisagée étant
+une codification spécifique. La forme actuellement préconisée étant
 </span>**<span class="hl">\[Code PAYS\]:\[Code commune INSEE\]:\[Type
 d’objet\]:\[Code arrêt spécifique\]:\[Code émetteur du code technique ou
 LOC\]</span>**<span class="hl">, on aura donc :</span>
