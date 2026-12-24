@@ -779,4 +779,3 @@ Voici un exemple de cadre du fichier `resource.xml` :
     </CompositeFrame>
   </dataObjects>
 </PublicationDelivery>
-```
