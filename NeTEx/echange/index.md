@@ -1,7 +1,7 @@
 # Modalités d’échange
 
 Deux grandes typologies d’échange peuvent être envisagées : par échange
-de fichier (sous quelque forme que ce soit : FTP, mail, etc.) ou au
+de fichiers (sous plusieurs formes : FTP, mail, etc.) ou au
 travers de web service.
 
 ## Règles générales
