@@ -13,7 +13,7 @@ travers de web service.
 Un export NeTEx au profil France est une archive ZIP respectant plusieurs contraintes : 
 - le nom du fichier est libre, mais il est recommandé de préciser qu'il s'agit d'un fichier NeTEx ;
 - l'archive ne contient pas de dossiers, tous les fichiers sont listés à la racine ; 
-- les fichiers binaires, exécutables et sous archives sont interdits ;
+- les fichiers binaires, exécutables et sous-archives sont interdits ;
 - d'autres fichiers de type texte ou json peuvent figurer dans l’archive mais seront ignorés à l’import ;
 - des mesures de sécurité “propres à chaque consommateur” pourront conduire à des exigences complémentaires.
 
