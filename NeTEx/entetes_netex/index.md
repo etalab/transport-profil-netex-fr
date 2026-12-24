@@ -234,7 +234,7 @@ de CADRE spécifique pour chaque partie du profil France (voir plus bas).
 </tbody>
 </table>
 
-<div class="table-title">GeneralFrame</div>
+<div class="table-title">GeneralFrame - Élément</div>
 
 | **Classifi­cation** | **Nom**       | **Type**        | **Cardinalité** | **Description**                       |
 |---------------------|---------------|-----------------|-----------------|---------------------------------------|
