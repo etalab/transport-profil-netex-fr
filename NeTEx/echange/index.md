@@ -2,7 +2,7 @@
 
 Deux grandes typologies d’échange peuvent être envisagées : par échange
 de fichiers (sous plusieurs formes : FTP, mail, etc.) ou au
-travers de web service.
+travers de web services.
 
 ## Règles générales
 - **Pas de duplication de ressources NeTEx** : pas de duplication des données “classe - identifiant - version” ce qui signifie que deux versions différentes d’un même objet peuvent coexister
@@ -21,8 +21,8 @@ Les noms des fichiers doivent respecter les contraintes suivantes :
 - pas de majuscule ;
 - le séparateur est “_” ;
 - pas de caractère accentué ;
-- pas d'espace
-- une taille maximale de 250 caractères hors extension
+- pas d'espace ;
+- une taille maximale de 250 caractères hors extension.
 
 Les fichiers attendus dans l'archive sont les suivants : 
 | **Fichier** |  **Description** |
@@ -136,7 +136,7 @@ conséquence **toute analyse (segmentation, parsing, extraction
 d’information, etc.) de l’identifiant est à proscrire** !
 
 Pour mémoire, le profil **SIRI Ile-de-France** propose la codification
-suivante pour tous les identifiants:
+suivante pour tous les identifiants :
 
 `[Fournisseur]:[type d'objet]:[typeObjetDétaillé]:[identifiantTechnique]:LOC`
 
@@ -155,7 +155,7 @@ codification suivante est proposée :</span>
 -   <span class="hl">`[type d'objet]`</span> : <span class="hl">
     classe de l'objet sous la forme du nom du tag XML qui le porte</span>
 
--   <span class="hl">`[identifiantTechnique]`</span><span class="hl">: est naturellement conservé</span>
+-   <span class="hl">`[identifiantTechnique]`</span><span class="hl"> : est naturellement conservé</span>
 
 -   <span class="hl">`LOC` : est conservé
     pour permettre de préciser que l'identifiant a été défini de façon
@@ -177,7 +177,7 @@ codification suivante est proposée :</span>
 "</span>**<span class="hl">:</span>**<span class="hl">" de fin même
 s’il n’y a pas de valeur \[NomAttributaire\] ou LOC (même si, encore une
 fois, l’analyse du contenu d’un identifiant est plus que fortement
-déconseillée, et d’autres structures peuvent être utilisée, en fonction
+déconseillée, et d’autres structures peuvent être utilisées, en fonction
 des systèmes attributaires, pour peu que l’unicité soit conservée au
 niveau national.</span>
 
@@ -321,8 +321,8 @@ il peut être interessant d'indiquer des propriétés complémentaires de cet ob
 | **Classification** | **Nom**              | **Type**              | **Cardinalité** | **Description** |
 |--------------------|----------------------|-----------------------|-----------------|-----------------|
 |                    | ***NameOfRefClass*** | NameOfClass           | 0:1             | Nom de la classe de l'objet référencé |
-|                    | ***created***        | *xsd:dateTime*        | 0:1             | <span class="hl">Date à laquelle la référence a été créée: ATTENTION il ne s'agit pas ici de la date de création de l'objet, mais bien de la **date à laquelle la référence a été créée**. Cela permettra, en cas d'absence de mécanisme de version, de retrouver la version de l'objet considérée (dernière version à la date du…).</span> |
-| «FK»               | versionRef           | VersionRef            | 0:1             | Version de l'objet référencé.<br><span class="hl">Si les objets n'ont pas de version, mais que le jeu de donnée en a, on utilisera celle du jeu de données en utilisant le CODESPACE en prefixe (ex: `versionRef='TeleAtlas:MapMarker_USA_v04_Data/USA_TPT_2014_09'`). </span><br><span class="hl">Le référencement de la version de l'objet n'est naturellement pas obligatoire: si elle est absente on considère qu'il s'agit de la version courante.</span> |
+|                    | ***created***        | *xsd:dateTime*        | 0:1             | <span class="hl">Date à laquelle la référence a été créée. <br />ATTENTION il ne s'agit pas ici de la date de création de l'objet, mais bien de la **date à laquelle la référence a été créée**. Cela permettra, en cas d'absence de mécanisme de version, de retrouver la version de l'objet considérée (dernière version à la date du…).</span> |
+| «FK»               | versionRef           | VersionRef            | 0:1             | Version de l'objet référencé.<br><span class="hl">Si les objets n'ont pas de version, mais que le jeu de donnée en a, on utilisera celle du jeu de données en utilisant le CODESPACE en prefixe (ex. `versionRef='TeleAtlas:MapMarker_USA_v04_Data/USA_TPT_2014_09'`). </span><br><span class="hl">Le référencement de la version de l'objet n'est naturellement pas obligatoire : si elle est absente on considère qu'il s'agit de la version courante.</span> |
 | «FK»               | **ref**              | ObjectRefObjectIdType | 1:1             | Identifiant de l'objet référencé <span class="hl">précédé de son CODESPACE.</span> |
 
 ## Version du profil

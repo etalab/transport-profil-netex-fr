@@ -1,4 +1,4 @@
-# Échange de données NeTEx sous forme de web service
+# Échange de données NeTEx sous forme de web services
 
 ## Partage des principes avec SIRI
 
@@ -7,22 +7,22 @@ ce Web Service est identique à celle proposée par la norme SIRI. Il
 conviendra donc de se référer à la documentation SIRI (partie 2) pour
 disposer d’une description détaillée de ce mode d’accès : le présent
 chapitre ne traite que des éléments spécifiques à NeTEx et leur
-personnalisation dans le cadre des profils de NeTEx.
+personnalisation dans le cadre du profil France de NeTEx.
 
-De plus SIRI dispose déjà d’un profil (élaboré à l’origine par le STIF
-et devenu profil national). Sauf précision contraire, l’ensemble des
-éléments techniques du profil SIRI sont repris dans les profils NeTEx,
+De plus, SIRI dispose également d'un profil national.
+Sauf précision contraire, l’ensemble des
+éléments techniques du profil SIRI sont repris dans le profil de NeTEx,
 en particulier :
 
 -   la supervision des connexions avec CheckStatus *(chapitre -
-    **Vérification de la disponibilité des partenaires** du profil SIRI
-    version France)*
+    **Vérification de la disponibilité des partenaires** du profil
+    France de SIRI)*
 -   la gestion des erreurs (*chapitre* - **Gestion des erreurs** *du
-    profil SIRI France)*
--   la gestion de la sécurité et des communications *(voir profil SIRI
-    France*)
+    profil France de SIRI)*
+-   la gestion de la sécurité et des communications *(voir profil 
+    France de SIRI*)
 
-Toutefois l’utilisation du mécanisme d’abonnement n’est pas retenue dans
+Toutefois, l’utilisation du mécanisme d’abonnement n’est pas retenue dans
 le cadre des profils NeTEx (ce mécanisme ne prend tout son intérêt que
 dans un contexte de forte variabilité de l’information, ce qui n’est pas
 le cas pour les arrêts, le réseau et les horaires planifiés).
@@ -38,8 +38,8 @@ cadre des profils NeTEx.
 
 La figure ci-dessous présente le point d’accès ***GetNetexService*** qui
 permet de solliciter n’importe quel service NeTEx (à ce titre il permet
-aussi la sollicitation du ***CheckStatus***, mais dans le cadre des
-profils NeTEx et afin d’être cohérent avec le profil SIRI, le
+aussi la sollicitation du ***CheckStatus***, mais dans le cadre du
+profil NeTEx et afin d’être cohérent avec le profil SIRI, le
 ***CheckStatus*** sera sollicité à partir de l’accès direct proposé dans
 la WSDL. Seule la partie ***ServiceRequest*** est donc retenue pour le
 profil.
@@ -91,7 +91,7 @@ profil.
 <tr class="even">
 <td><em><strong>RequestorRef</strong></em></td>
 <td><strong>1:1</strong></td>
-<td><em>Participant­Code</em></td>
+<td><em>Participant­Code</em></td>
 <td>Identifiant du demandeur</td>
 </tr>
 <tr class="odd">
@@ -208,7 +208,7 @@ n'est pas pris en charge).
 <td colspan="2"><em><strong>ConfirmReceipt</strong></em></td>
 <td>0:1</td>
 <td><em>xsd:boolean</em></td>
-<td><span class="hl">Confirmation des réceptions: </span><strong><span class="hl">Non</span></strong> <span class="hl">dans le profil</span>.</td>
+<td><span class="hl">Confirmation des réceptions : </span><strong><span class="hl">Non</span></strong> <span class="hl">dans le profil</span>.</td>
 </tr>
 </tbody>
 </table>
@@ -286,7 +286,7 @@ réponse).
 <td><em><strong>VersionFrameRef</strong></em></td>
 <td><em>VersionFrame­RefStructure</em></td>
 <td>1:* (inside a choice)</td>
-<td>Permets de ne consulter que les données d’un cadre de version spécifique.</td>
+<td>Permet de ne consulter que les données d’un cadre de version spécifique.</td>
 </tr>
 <tr class="odd">
 <td><em><strong>NetworkFilter­ByValue</strong></em></td>
@@ -303,7 +303,7 @@ réponse).
 |---------------------------|-------------------------|------------------------|------|---------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Object By Value           | ***BoundingBox***       | *BoundingBoxStructure* | 0:\* | Ce filtre permet de ne demander que les données à l’intérieur d’un périmètre géographique spécifié.                                                     |
 |                           | ***object­References*** | *VersionOfObjectRef*   | 0:\* | Permet de spécifier l’identifiant de l’objet recherché. Si l’identifiant n’est pas précisé, tous les objets de la classe correspondante sont retournés. |
-| *Network Filter By Value* | ***NetworkRef***        | *NetworkRefStructure*  | 0:1  | Permets de n’obtenir que les objets d’un réseau (NETWORK) <span class="hl">ou d’un groupe de lignes (GROUP OF LINES)</span> spécifique.                |
+| *Network Filter By Value* | ***NetworkRef***        | *NetworkRefStructure*  | 0:1  | Permet de n’obtenir que les objets d’un réseau (NETWORK) <span class="hl">ou d’un groupe de lignes (GROUP OF LINES)</span> spécifique.                |
 
 <div class="table-title">FrameRequestPolicy – Element</div>
 
@@ -465,7 +465,7 @@ la requête, seul le ***ServiceDelivery*** de la réponse sera utilisé.
 <td colspan="2"><em><strong>dataObjects</strong></em></td>
 <td>0:*</td>
 <td><em>VersionFrame</em></td>
-<td>Données échangées dans un contexte de CADRE DE VERSION (voir 7.1).</td>
+<td>Données échangées dans un contexte de CADRE DE VERSION.</td>
 </tr>
 
 </tbody>

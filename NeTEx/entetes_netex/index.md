@@ -65,13 +65,13 @@ spécifiques sont décrits dans les lignes ci-dessous.
 <td><em><strong>ParticipantRef</strong></em></td>
 <td><em>ParticipantCodeType</em></td>
 <td>1:1</td>
-<td>Identifiant du système ayant produit la donnée. De manière générale il sera identique au DATA SOURCE, mais il arrive que plusieurs systèmes soient constitutifs d’une même source de données: il est alors utile de pouvoir les différencier.</td>
+<td>Identifiant du système ayant produit la donnée. De manière générale il sera identique au DATA SOURCE, mais il arrive que plusieurs systèmes soient constitutifs d’une même source de données : il est alors utile de pouvoir les différencier.</td>
 </tr>
 <tr class="even">
 <td><em><strong>Publication­Request</strong></em></td>
 <td><em>PublicationRequestStructure</em></td>
 <td>0:1</td>
-<td>Description de la requête ayant donné lieu à la publication. <span class="hl">Ce champ ne sera utilisé que dans le cadre d’une réponse dans le contexte d’un appel de web service (voir 8.2).</span></td>
+<td>Description de la requête ayant donné lieu à la publication. <span class="hl">Ce champ ne sera utilisé que dans le cadre d’une réponse dans le contexte d’un appel de web service.</span></td>
 </tr>
 <tr class="odd">
 <td><em><strong>Publication­RefreshInterval</strong></em></td>
@@ -126,10 +126,10 @@ après la période de la FRAME qui le contient).</span>
 ***VersionFrame*** lui-même est abstrait : NeTEx fournit un ensemble de
 cadres « spécifiques » spécialisés à des fins spécifiques (ServiceFrame,
 ***SiteFrame,*** etc.) couvrant chacun un sous-ensemble fonctionnel des
-éléments de données NeTEx; ainsi qu'un ***GeneralFrame*** qui peut
+éléments de données NeTEx ; ainsi qu'un ***GeneralFrame*** qui peut
 contenir n'importe quel type d'ENTITY IN VERSION.
 
-Une ***VersionFrame*** peut se voir attribuer une ***TypeOfFrame***; une
+Une ***VersionFrame*** peut se voir attribuer une ***TypeOfFrame*** ; une
 classification arbitraire définie par l'utilisateur (et qui est ici
 utilisée pour identifier le profil).
 
@@ -142,7 +142,7 @@ de CADRE spécifique pour chaque partie du profil France (voir plus bas).
 ![image](media/image8.svg)
 *predefined Frames– XSD*
 
-<div class="table-title">VersionFrame – Element</div>
+<div class="table-title">VersionFrame – Élément</div>
 
 <table>
 <colgroup>
@@ -189,7 +189,7 @@ de CADRE spécifique pour chaque partie du profil France (voir plus bas).
 <td><em>TypeOfFrameRef</em></td>
 <td>0:1</td>
 <td><p>Référence au TYPE OF VERSION FRAME utilisé.</p>
-<p><span class="hl">Imposé à NETEX_COMMUN, NETEX_ARRET, NETEX_LIGNE, NETEX_RESEAU, NETEX_HORAIRE, NETEX_CALENDRIER, NETEX_TARIF pour les GeneralFrame et pour les CompositeFrame on utilisera NETEX_FRANCE, NETEX_LIGNE ou NETEX_N_LIGNE.</span> </p></td>
+<p><span class="hl">Imposé à NETEX_COMMUN, NETEX_ARRET, NETEX_LIGNE, NETEX_RESEAU, NETEX_HORAIRE, NETEX_CALENDRIER, NETEX_TARIF pour les GeneralFrame et pour les CompositeFrame on utilisera NETEX_FRANCE, NETEX_LIGNE ou NETEX_N_LIGNE.</span></p></td>
 </tr>
 <tr class="odd">
 <td>«FK»</td>
