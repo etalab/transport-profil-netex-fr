@@ -311,6 +311,7 @@ Le présent profil utilise des valeurs précises de *TypeOfFrame* pour spécifie
 | `parking.xml`       | `NETEX_PARKING`                                                       |
 | `poi.xml`           | `NETEX_POI`                                                           |
 | `resource.xml`      | `NETEX_FRANCE`, composée de `NETEX_COMMUN` et `NETEX_CALENDRIER`      |
+| `fleet.xml`             | `NETEX_FLEET`                                                                                                         |
 
 Attention : les identifiants sont construits selon les recommandations du présent profil. Par exemple, `NETEX_LIGNE` sera présent dans un fichier
 avec la valeur complète `FR:TypeOfFrame:NETEX_LIGNE:`.
