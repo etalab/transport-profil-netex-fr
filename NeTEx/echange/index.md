@@ -18,7 +18,7 @@ Un export NeTEx au profil France est une archive ZIP respectant plusieurs contra
 - des mesures de sécurité “propres à chaque consommateur” pourront conduire à des exigences complémentaires.
 
 Les noms des fichiers doivent respecter les contraintes suivantes : 
-- pas de majuscule
+- pas de majuscule ;
 - le séparateur est “_”
 - pas d’accent
 - pas d'espace
