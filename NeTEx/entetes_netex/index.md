@@ -245,7 +245,7 @@ de CADRE spécifique pour chaque partie du profil France (voir plus bas).
 
 | **Classifi­cation** | **Nom**                            | **Type**               |     | **Description**                                                                                  |
 |---------------------|------------------------------------|------------------------|-----|--------------------------------------------------------------------------------------------------|
-| «FK»                | ***Default­CodeSpaceRef***         | *CodeSpaceRef*         | 0:1 | Codespace par défaut (voir 7.3) qui sera utilisé pour tous les éléments qui ne le précisent pas. |
+| «FK»                | ***Default­CodeSpaceRef***         | *CodeSpaceRef*         | 0:1 | Codespace par défaut qui sera utilisé pour tous les éléments qui ne le précisent pas. |
 | «FK»                | ***Default­DataSourceRef***        | *DataSourceRef*        | 0:1 | Source de données par défaut (pour tous les éléments qui ne le précisent pas)                    |
 | «FK»                | ***Default­ResponsibilitySetRef*** | *ResponsibilitySetRef* | 0:1 | RESPONSIBILITY SET par défaut (pour tous les éléments qui ne le précisent pas)                   |
 |                     | ***DefaultLocale***                | *Locale*               | 0:1 | Valeur de LOCALE par défaut (pour tous les éléments qui ne le précisent pas)                     |
