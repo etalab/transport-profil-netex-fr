@@ -1,6 +1,6 @@
 ---
 title: "Profil NeTEx accessibilité France - v2.4"
-date: 2025-12-191T11:05:00+00:00
+date: 2026-12-191T11:05:00+00:00
 draft: false
 tags: ["NeTEx"]
 autonumbering: true
@@ -16,20 +16,12 @@ précisément les éléments nécessaires à une bonne information de
 Les éléments présentés ci-dessous couvrent donc l’ensemble des concepts
 propres à la description de l'accessibilité.
 
-# Domaine d'application
-
-Le présent document est un profil de la spécification technique NeTEx CEN/TS 16614 pour
-l'échange de données de description de l'accessibilité des réseaux en
-France. Il permet de décrire et de structurer l'information pour des
-échanges entre systèmes d'information ainsi que pour en proposer des
-présentations aux voyageurs.
-
-Ce document se positionne en complément des profils existants (Éléments
-Communs, Arrêts, Réseaux et Horaires) qui ont déjà introduit les notions
+Cette partie se positionne en complément des autres (Éléments
+Communs, Topologie, Offre et Horaires) qui ont déjà introduit les notions
 de base de l'accessibilité via les concepts d'**ACCESSIBILITÉ**
 (ACCESSIBILITY ASSEMENT) et de **LIMITATION D'ACCESSIBILITÉ**
 (ACCESSIBILITY LIMITATION), détaillées dans le profil Éléments Communs
-et utilisées par tous les autres. On notera aussi que le profil Réseaux
+et utilisées par tous les autres. On notera aussi que la partie Offre
 propose une vue très limitée du CHEMINEMENT (NAVIGATION PATH) dont la
 vocation est de porter les ***AccessFeatureList*** (types
 d'équipement rencontrés sur un cheminement) pour les correspondances
@@ -55,46 +47,12 @@ Des compléments permettant d'assurer la mise en relation avec l'ontologie
  proposant une base de données géographiques libre du monde
 entier.
 
-Si la première motivation pour la définition de ce profil est bien
+Si la première motivation pour la définition de cette partie est bien
 l'accessibilité, cet objet n'est en aucun cas limitatif et les
 informations contenues (en particulier concernant les équipements et les
 cheminements) ont été généralisées pour un usage de type information
 voyageur sans restriction particulière à l'accessibilité (ce qui
 correspond bien à l'approche de NeTEx).
-
-# Symboles et abréviations
-
-AO
-
-<div class="Definition">
-
-Autorité Organisatrice de Transports
-
-</div>
-
-CNIG
-
-<div class="Definition">
-
-Conseil National de l'Information Géographique
-
-</div>
-
-OSM
-
-<div class="Definition">
-
-OpenStreetMap
-
-</div>
-
-PMR
-
-<div class="Definition">
-
-Personne à Mobilité Réduite
-
-</div>
 
 # Exigences minimales liées au code des transports et la règlementation européenne
 
