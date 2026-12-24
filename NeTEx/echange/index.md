@@ -327,17 +327,16 @@ Le principe de gestion de version est simple : il s'appuie sur les
 versions du CADRE DE VERSION spécifique utilisé par le profil.
 
 La codification de la version de profil se fait obligatoirement de la façon suivante :
-`.x.y:FR-NETEX-a.b-c`. Par exemple :
+`.x.y:FR-NETEX-a.b`. Par exemple :
 
 * `1.0:FR-NETEX-1.0`
-* `1.1:FR-NETEX-1.2-4`
+* `2.0:FR-NETEX-2.5`
 
 1.  **x.y** étant la version de NeTEx (obligatoire): il s'agit ici du
     numero de version XSD (et WSDL) NeTEx
 2.  **a.b** est la version du profil (obligatoire). a et b sont des
     chiffres entiers.
-3.  **-c** est le numéro de version de l'implémentation locale facultative. **c** est
-    constitué de chiffres et de "." uniquement
+
 
 exemple d'utilisation : 
 ```xml
