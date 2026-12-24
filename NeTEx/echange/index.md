@@ -6,7 +6,7 @@ travers de web service.
 
 ## Règles générales
 - **Pas de duplication de ressources NeTEx** : pas de duplication des données “classe - identifiant - version” ce qui signifie que deux versions différentes d’un même objet peuvent coexister
-- **Éviter les sur-informations** : Eviter l'ajout d'informations dont l'utilité n'est pas clairement identifiée.  
+- **Éviter les sur-informations** : Éviter l'ajout d'informations dont l'utilité n'est pas clairement identifiée.  
 
 ## Export sous forme de fichier
 
