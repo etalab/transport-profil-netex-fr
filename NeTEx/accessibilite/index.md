@@ -668,7 +668,7 @@ class="hl">À utiliser comme valeur unique.</span>
 * *<span lang="en">sealedWindows</span> (fenêtres scellées)*
 * *<span lang="en">none</span> (aucun mécanisme de variation de la température)*
 
-**- <span lang="en">FamilyFacilityList (Famille)**
+**- <span lang="en">FamilyFacilityList</span> (Famille)**
 
 * *<span lang="en">servicesForChildren</span> (services et activités pour les enfants)*
 * *<span lang="en">nurseryService</span> (service de garderie)*
@@ -895,7 +895,7 @@ propose deux spécialisations : SERVICE LOCAL (<span lang="en">LOCAL SERVICE</sp
 *Structure générique des ÉQUIPEMENT*
 
 L'ÉQUIPEMENT INSTALLÉ (<span lang="en">INSTALLED EQUIPMENT</span>) peut lui-même être
-spécialisé en ÉQUIPEMENT DE LIEU ( <span lang="en">PLACE EQUIPMENT</span>), ÉQUIPEMENT POUR
+spécialisé en ÉQUIPEMENT DE LIEU (<span lang="en">PLACE EQUIPMENT</span>), ÉQUIPEMENT POUR
 PASSAGER (<span lang="en">PASSENGER EQUIPMENT</span>) ou ÉQUIPEMENT DE VÉHICULE (<span lang="en">ACTUAL VEHICLE EQUIPMENT</span>). On notera que l'ÉQUIPEMENT POUR PASSAGER est particulier car
 il peut soit être localisé dans un lieu (LIEU D'ARRÊT) soit dans un
 VÉHICULE (par exemple pour des équipements sanitaires comme les toilettes
@@ -1033,9 +1033,9 @@ position et ses caractéristiques propres.
 | ::>                 | ::>                       | *<span lang="en">Place</span>*           | ::>              | <span lang="en">EQUIPMENT PLACE</span> hérite de <span lang="en">PLACE</span>.                                                                                              |
 | «PK»                | id                        | <span lang="en">EquipmentPlaceId</span>  | 0:1              | Identifiant de l’<span lang="en">EQUIPMENT PLACE</span>.                                                                                               |
 | «<span lang="en">cntd</span>»              | ***<span lang="en">equipment</span>­Positions*** | <span lang="en">EquipmentPosition</span> | 0:\*             | <span lang="en">EQUIPMENT POSITIONs</span> au sein <span lang="en">EQUIPMENT PLACE</span> (notez que plusieurs équipement peuvent être placés dans un même lieu d’équipement) |
-|                     | ***<span lang="en">placeEquipments</span>***     | <span lang="en">Equipment</span>         | 0:\*             | Liste des <span lang="en">EQUIPMENTs</span> au sein de l’<span lang="en">EQUIPMENT</span> PLACE</span>.                                                                              |
+|                     | ***<span lang="en">placeEquipments</span>***     | <span lang="en">Equipment</span>         | 0:\*             | Liste des <span lang="en">EQUIPMENTs</span> au sein de l’<span lang="en">EQUIPMENT PLACE</span>.                                                                              |
 
-10 — *<span lang="en">EquipmentPosition</span> – Élément*
+<div class="table-title"><span lang="en">EquipmentPosition</span> – Élément</div>
 
 |                     |                          |                         |                  |                                                                                                                                                                                                                                                                                                                             |
 |---------------------|--------------------------|-------------------------|------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -1337,7 +1337,7 @@ Sa définition détaillée est en Table 11 plus bas. </span>
 <td><p>0:1</p>
 <p><span class="hl">1:1</span></p></td>
 <td><p>Géométrie du tronçon de cheminement.</p>
-<p><span class="hl">Dans le contexte du profil pour l'accessibilité, la géométrie des <span lang="en">PATH LINKs</span> sera systématiquement décrite avec l'attribut <em><strong><span lang="en">LineString</span></strong></em> (GML) hérité de LINK. Il est important de bien noter que cette géométrie peut être différente, notamment au niveau des extrémités, des centroïdesdes objets référencés par <em><strong><span lang="en">From</span></strong></em> et <em><strong><span lang="en">To</span></strong></em> (qui sont généralement des centroïdes de zone, relativement imprécis). De plus les extrémités du <span lang="en">LineString</span> devront coïncider avec ceux des autres <span lang="en">PATH LINK</span> connectés dans le cadre d'un <span lang="en">NAVIGATION PATH</span>.</span></p></td>
+<p><span class="hl">Dans le contexte du profil pour l'accessibilité, la géométrie des <span lang="en">PATH LINKs</span> sera systématiquement décrite avec l'attribut <em><strong><span lang="en">LineString</span></strong></em> (GML) hérité de LINK. Il est important de bien noter que cette géométrie peut être différente, notamment au niveau des extrémités, des centroïdes des objets référencés par <em><strong><span lang="en">From</span></strong></em> et <em><strong><span lang="en">To</span></strong></em> (qui sont généralement des centroïdes de zone, relativement imprécis). De plus les extrémités du <span lang="en">LineString</span> devront coïncider avec ceux des autres <span lang="en">PATH LINK</span> connectés dans le cadre d'un <span lang="en">NAVIGATION PATH</span>.</span></p></td>
 </tr>
 <tr class="even">
 <td>«FK»</td>
@@ -1352,7 +1352,7 @@ Sa définition détaillée est en Table 11 plus bas. </span>
 <td><span lang="en">PathLinkEnd</span></td>
 <td>1:1</td>
 <td><p>Point ou lieu de fin du <span lang="en">PATH LINK</span>. Voir tableau suivant</p>
-<p><span class="hl"><em><strong><span lang="en">From</span></strong></em> et <em><strong><span lang="en">To</span></strong></em> peuvent référencer le même espace, mais avec des <em><strong><span lang="en">LineString</span></strong>(voir ci-dessus)</em> différentes. On utilisera notamment cette particularité pour traverser des équipements long (comme un tapis roulant) situés dans un <span lang="en">EQUIPMENT PLACE</span> (ZONE).</span></p></td>
+<p><span class="hl"><em><strong><span lang="en">From</span></strong></em> et <em><strong><span lang="en">To</span></strong></em> peuvent référencer le même espace, mais avec des <em><strong><span lang="en">LineString</span></strong> (voir ci-dessus)</em> différentes. On utilisera notamment cette particularité pour traverser des équipements long (comme un tapis roulant) situés dans un <span lang="en">EQUIPMENT PLACE</span> (ZONE).</span></p></td>
 </tr>
 <tr class="even">
 <td></td>
@@ -1763,19 +1763,14 @@ est obligatoire de renseigner les tronçons de cheminement correspondants.</span
 
 <div class="table-title"><span lang="en">PathLinkInSequence</span> – Élément</div>
 
-|                     |                   |                      |                  |                                                                                                                                                             |
-|---------------------|-------------------|----------------------|------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Classification** | **Nom**          | **Type**             | **Cardinalité** | **Description**                                                                                                                                             |
-| *::>*               | *::>*             | *<span lang="en">VersionedChild</span>*     | *::>*            | <span lang="en">PATH LINK IN SEQUENCE</span> hérite de <span lang="en">VERSIONED CHILD</span>                                                                                                             |
-| «PK»                | id                | <span lang="en">LinkInSequenceIdType</span> | 1:1              | Identifiant du <span lang="en">PATH LINK IN SEQUENCE</span>.                                                                                                                       |
-| «FK»                | <span lang="en">PathLinkRef</span>       | <span lang="en">PathLinkRef</span>          | 1:1              | Référence à un <span lang="en">PATH LINK</span>.                                                                                                                                   |
-|                     |                   |                      |                  |                                                                                                                                                             |
-|                     | ***<span lang="en">Reverse</span>***     | xsd:<span lang="en">boolean</span>          | 0:1              | Indique si, dans le cadre de la séquence, on emprunte le cheminent en sens inverse (de *<span lang="en">To</span>* vers *<span lang="en">From</span>*). La valeur par défaut est *<span lang="en">false</span>* (sens direct). |
-|                     |                   |                      |                  |                                                                                                                                                             |
-|                     |                   |                      |                  |                                                                                                                                                             |
-|                     | ***<span lang="en">Instruction</span>*** | *<span lang="en">MultilingualString</span>* | 0:1              | Instruction de guidage sur le cheminement.                                                                                                                  |
-|                     | <span lang="en">Label</span>             | <span lang="en">MultilingualString</span>   | 0:1              | Label associé au <span lang="en">PATH LINK IN SEQUENCE</span>.                                                                                                                     |
-|                     |                   |                      |                  |                                                                                                                                                             |
+| **Classification** | **Nom**     | **Type**             | **Cardinalité** | **Description**                                                                                                                                            |
+| ------------------ | ----------- | -------------------- | --------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| *::>*              | *::>*       | *<span lang="en">VersionedChild</span>*     | *::>*           | <span lang="en">PATH LINK IN SEQUENCE</span> hérite de <span lang="en">VERSIONED CHILD</span>                                                                                                            |
+| «PK»               | id          | <span lang="en">LinkInSequenceIdType</span> | 1:1             | Identifiant du <span lang="en">PATH LINK IN SEQUENCE</span>.                                                                                                                      |
+| «FK»               | <span lang="en">PathLinkRef</span> | <span lang="en">PathLinkRef</span>          | 1:1             | Référence à un <span lang="en">PATH LINK</span>.                                                                                                                                  |
+|                    | <span lang="en">Reverse</span>     | xsd:<span lang="en">boolean</span>          | 0:1             | Indique si, dans le cadre de la séquence, on emprunte le cheminent en sens inverse (de *<span lang="en">To</span>* vers *<span lang="en">From</span>*). La valeur par défaut est *<span lang="en">false</span>* (sens direct). |
+|                    | <span lang="en">Instruction</span> | <span lang="en">MultilingualString</span>   | 0:1             | Instruction de guidage sur le cheminement.                                                                                                                 |
+|                    | <span lang="en">Label</span>       | <span lang="en">MultilingualString</span>   | 0:1             | Label associé au <span lang="en">PATH LINK IN SEQUENCE</span>.                                                                                                                    |
 
 <div class="table-title"><span lang="en">NavigationPath</span> – Élément</div>
 
@@ -1831,39 +1826,39 @@ est obligatoire de renseigner les tronçons de cheminement correspondants.</span
 <td>0:1</td>
 <td><p>Type de <span lang="en">NAVIGATION PATH</span>:</p>
 <ul>
-<li><blockquote>
+<li>
 <p><em><span lang="en">hallToQuay</span> (hall vers quai)</em></p>
-</blockquote></li>
-<li><blockquote>
+</li>
+<li>
 <p><em><span lang="en">hallToStreet</span> (hall vers rue)</em></p>
-</blockquote></li>
-<li><blockquote>
+</li>
+<li>
 <p><em><span lang="en">quayToHall</span> (quai vers hall)</em></p>
-</blockquote></li>
-<li><blockquote>
+</li>
+<li>
 <p><em><span lang="en">quayToQuay</span> (quai vers quai)</em></p>
-</blockquote></li>
-<li><blockquote>
+</li>
+<li>
 <p><em><span lang="en">quayToStreet</span> (qui vers rue)</em></p>
-</blockquote></li>
-<li><blockquote>
+</li>
+<li>
 <p><em><span lang="en">streetToHall</span> (rue vers hall)</em></p>
-</blockquote></li>
-<li><blockquote>
+</li>
+<li>
 <p><em><span lang="en">streetToQuay</span> (rue vers quai)</em></p>
-</blockquote></li>
-<li><blockquote>
+</li>
+<li>
 <p><em><span lang="en">streetToSpace</span> (rue vers espace/esplanade)</em></p>
-</blockquote></li>
-<li><blockquote>
+</li>
+<li>
 <p><em><span lang="en">spaceToStreet</span> (vers esplanade vers rue)</em></p>
-</blockquote></li>
-<li><blockquote>
+</li>
+<li>
 <p><em><span lang="en">spaceToHall</span> (vers esplanade vers hall)</em></p>
-</blockquote></li>
-<li><blockquote>
+</li>
+<li>
 <p><em><span lang="en">hallToSpace</span> (hall vers vers esplanade)</em></p>
-</blockquote></li>
+</li>
 <li><p><em><span lang="en">spaceToSpace</span></em> (<em>esplanade vers esplanade)</em></p></li>
 </ul></td>
 </tr>
@@ -1958,16 +1953,14 @@ descriptions des objets qu'ils complètent.
 
 ## <span lang="en">Passenger Service Equipment</span>
 
-<div class="table-title"><span lang="en">PassengerEquipment</span> (équipement pour les passagers) –</div>
-Élément
+<div class="table-title"><span lang="en">PassengerEquipment</span> (équipement pour les passagers) – Élément</div>
 
 | **Classification** | **Nom**             | **Type**         | **Cardinalité** | **Description**                        |
 | --------------- | ------------- | ---------------------- | ------------ | --------------------------------------------- |
 | ::>                | ::>      | *<span lang="en">Equipment</span>*   | ::>             | <span lang="en">PASSENGER EQUIPMENT</span> hérite de <span lang="en">EQUIPMENT</span>.                                                           |
 |                    | <span lang="en">Fixed</span>    | *xsd:*<span lang="en">boolean</span> | 0:1             | Indique si l’<span lang="en">EQUIPMENT</span> est fixe au sein d’une <span lang="en">PLACE</span> ou s’il est à bord d’un <span lang="en">VEHICLE</span> (donc mobile). |
 
-<div class="table-title"><span lang="en">PassengerSafetyEquipment</span> (équipement pour la sécurité des</div>
-passagers)* *–* Élément
+<div class="table-title"><span lang="en">PassengerSafetyEquipment</span> (équipement pour la sécurité des passagers) – Élément</div>
 
 <table>
 <colgroup>
@@ -2463,7 +2456,7 @@ et plus particulièrement les attributs *<span lang="en">RevolvingDoor</span>*, 
 |                     | <span lang="en">WheelchairPassable</span>          | xsd:<span lang="en">boolean</span>            | 0:1              | Signale la possibilité de franchissement en fauteuil roulant.                              |
 |                     | <span lang="en">WheelchairUnaided</span>           | xsd:<span lang="en">boolean</span>            | 0:1              | Signale la possibilité de franchissement en fauteuil roulant sans aide.                    |
 |                     | <span lang="en">EntranceAttention</span>           | <span lang="en">EntranceAttentionEnum</span>  | 0:1              | Nature de la sonnette ou du signal d’appel <li><p><em><span lang="en">doorbell</span></em> (sonnette)</p></li> <li><p><em><span lang="en">helpPoint</span></em> (point d'aide)</p></li><li><p><em><span lang="en">intercom</span></em> (<span lang="en">intercom</span>)</p></li><li><p><em><span lang="en">none</span></em> (aucun)</p></li><li><p><em><span lang="en">other</span></em> (autre)</p></li>                 |
-|                     | <span lang="en">AudioOrVideoIntercom</span>        | xsd:<span lang="en">boolean</span>            | 0:1              | Signale la nécessité d’une communication audioou vidéo pour pouvoir entrer                |
+|                     | <span lang="en">AudioOrVideoIntercom</span>        | xsd:<span lang="en">boolean</span>            | 0:1              | Signale la nécessité d’une communication audio ou vidéo pour pouvoir entrer                |
 |                     | <span lang="en">Airlock</span>                     | xsd:<span lang="en">boolean</span>            | 0:1              | Signale la présence d’un sas                                                               |
 |                     | <span lang="en">DoorstepMark</span>                | xsd:<span lang="en">boolean</span>            | 0:1              | Signale la présente d’une marque de seuil (de franchissement) podotactile.                 |
 |                     | <span lang="en">AudioPassthroughIndicator</span>   | xsd:<span lang="en">boolean</span>            | 0:1              | Signale la présente d’un signal sonore de franchissement.                                  |
@@ -2811,6 +2804,45 @@ et plus particulièrement les attributs *<span lang="en">RevolvingDoor</span>*, 
 | --------------- | ------------- | ---------------------- | ------------ | --------------------------------------------- |
 | «PK»                | id                  | <span lang="en">StairFlightIdType</span> | 1:1              | Identifiant du <span lang="en">STAIR FLIGHT</span>.                                            |
 |                     | <span lang="en">ContinuingHandrail</span> | xsd:<span lang="en">boolean</span>       | 0:1              | Signale une main courante continue avec la volée de marches précédente |
+
+Exemple de modélisation recommandée pour un escalier dans le cadre du profil :
+
+![schéma présentant un escalier en 3D, avec 3 SitePathLink dessinés](media/image20.png)
+
+- l'équipement de l'escalier :
+
+```xml
+<StaircaseEquipment id="doc:StaircaseEquipment:1" version="1">
+    <StepColourContrast>true</StepColourContrast>
+    <HandrailType>bothSides</HandrailType>
+    <TopEnd>
+        <ContinuingHandrail>true</ContinuingHandrail>
+        <TexturedSurface>true</TexturedSurface>
+        <VisualContrast>true</VisualContrast>
+    </TopEnd>
+    <BottomEnd>
+        <ContinuingHandrail>true</ContinuingHandrail>
+        <TexturedSurface>false</TexturedSurface>
+        <VisualContrast>true</VisualContrast>
+    </BottomEnd>
+</StaircaseEquipment>
+```
+
+- le tronçon de cheminement de l'escalier :
+
+```xml
+<SitePathLink id="doc:SPL:1" version="1"> 
+    (...)
+    <NumberOfSteps>3</NumberOfSteps>
+    <AccessFeatureType>stairs</AccessFeatureType>
+    <TactileWarningStrip>tactileStripAtEnd</TactileWarningStrip>
+    <placeEquipments>
+            <StaircaseEquipmentRef ref="doc:StaircaseEquipment:1"/>
+    </placeEquipments>
+</SitePathLink>
+```
+
+Quelques exemples plus détaillés se trouvent dans le [répertoire GitHub du profil France](https://github.com/etalab/transport-profil-netex-fr).
 
 <div class="table-title"><span lang="en">EscalatorEquipment</span> (escalator) – Élément</div>
 
@@ -3183,7 +3215,7 @@ Si d'autres étages sont desservis, d'autres tronçons de cheminements avec <spa
 <ul>
 <li><p><em><span lang="en">personalAssistance</span></em> (personnel d’assistance)</p></li>
 <li><p><em><span lang="en">boardingAssistance</span> <span class="hl">(le champ Description sera utilisé pour préciser l'assistant à l'embarquement/débarquement, notamment dans le cas des correspondances multimodales)</span></em></p></li>
-<li><p><em><span lang="en">wheechairAssistance</span></em> (assistance pour les fauteuils roulants)</p></li>
+<li><p><em><span lang="en">wheelchairAssistance</span></em> (assistance pour les fauteuils roulants)</p></li>
 <li><p><em><span lang="en">unaccompaniedMinorAssistance</span></em> (assistance pour les mineurs non accompagnés)</p></li>
 <li><p><em><span lang="en">wheelchairUse</span></em> (utilisation de fauteuil roulant)</p></li>
 <li><p><em><span lang="en">conductor</span></em> (controleur)</p></li>
@@ -3234,7 +3266,7 @@ Si d'autres étages sont desservis, d'autres tronçons de cheminements avec <spa
 </tr>
 <tr class="odd">
 <td></td>
-<td><span lang="en">AccessibilityTrained­Staff</td>
+<td><span lang="en">AccessibilityTrained­Staff</span></td>
 <td>xsd:<span lang="en">boolean</span></td>
 <td>0:1</td>
 <td>Indique que le personnel a été formé à la prise en compte des problématiques d’accessibilité</td>
@@ -3443,10 +3475,10 @@ En particulier :
 - on pourra également utiliser *<span lang="en">partial</span>* pour qualifier une rampe conforme à la réglementation
  française mais pas à cette définition ;
 - *<span lang="en">false</span>* sera systématiquement utilisé pour les *<span lang="en">AccessFeatureType</span>* suivants :
-* <span lang="en">stairs</span>
-* <span lang="en">seriesOfStairs</span>
-* <span lang="en">escalator</span>
-* <span lang="en">travelator</span>
+    * <span lang="en">stairs</span>
+    * <span lang="en">seriesOfStairs</span>
+    * <span lang="en">escalator</span>
+    * <span lang="en">travelator</span>
 
 
 **<span lang="en">AllAreasWheelchairAccessible</span>** vaudra *<span lang="en">true</span>* si **<span lang="en">WheelchairAccess</span>** vaut *<span lang="en">true</span>*, 
@@ -3516,10 +3548,10 @@ si **<span lang="en">AudibleSignalsAvailable</span>** vaut *<span lang="en">true
 
 
 **<span lang="en">VisualSignsAvailable</span>**
-- Pour les **<span lang="en">AccessFeatureType</span>** valant *<span lang="en">hall</span* ou *<span lang="en">concourse</span>* : il existe des panneaux
- <span lang="en">directionnels</span> le long de ce cheminement
+- Pour les **<span lang="en">AccessFeatureType</span>** valant *<span lang="en">hall</span>* ou *<span lang="en">concourse</span>* : il existe des panneaux
+ directionnels le long de ce cheminement
 - Pour les **<span lang="en">AccessFeatureType</span>** valant *<span lang="en">crossing</span>* : il y a un marquage au sol en bon état de
- type <span lang="en">zébra</span> guidant la traversée 
+ type zébra guidant la traversée 
 - Pour les **<span lang="en">AccessFeatureType</span>** valant *<span lang="en">lift</span>* : l’ascenseur est équipé d’un panneau
  d’affichage en cabine indiquant l’étage.
 
