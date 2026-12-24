@@ -241,7 +241,7 @@ de CADRE spécifique pour chaque partie du profil France (voir plus bas).
 | ::>                 | ::>           | *VersionFrame*  | ::>             | GENERAL FRAME hérite de VERSION FRAME |
 |                     | ***members*** | *EntityInFrame* | 0:\*            | Contenu du GENERAL FRAME              |
 
-<div class="table-title">VersionFrameDefaults – Element (objet inclus)</div>
+<div class="table-title">VersionFrameDefaults – Élément (objet inclus)</div>
 
 | **Classifi­cation** | **Nom**                            | **Type**               |     | **Description**                                                                                  |
 |---------------------|------------------------------------|------------------------|-----|--------------------------------------------------------------------------------------------------|
