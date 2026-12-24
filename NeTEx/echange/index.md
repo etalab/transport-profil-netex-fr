@@ -32,6 +32,7 @@ Les fichiers attendus dans l'archive sont les suivants :
 | stop.xml           | Fichier regroupant les informations sur les arrêts, les quais, etc. |
 | line_xyz.xml       | Chaque fichier contient la description complète d'une ligne de transport en commun (parcours, courses, horaires, etc.). La partie "xyz" du nom de fichier est laissée libre, à condition de respecter l'unicité et les contraintes associées aux noms de fichiers. Il est conseillé d'utiliser des libellés courts comme les codes des lignes par exemple. |
 | fare.xml           | Fichier regroupant les informations sur les tarifs, que ce soit pour les transports en commun, les parkings ou autres |
+| fleet.xml          | Fichier regroupant les informations sur les flottes de véhicules notamment pour la description des modes alternatifs. |
 | parking.xml        | Fichier regroupant les informations sur les parkings |
 | poi.xml            | Fichier regroupant les points d'intérêts et les informations associées |
 | resource.xml       | Fichier contenant toutes les informations qui ne sont pas collectés dans des fichiers thématiques (correspondances, calendriers, commentaires, etc.) |
@@ -135,22 +136,12 @@ l’identifiant ne peut être considéré comme porteur de sémantique. En
 conséquence **toute analyse (segmentation, parsing, extraction
 d’information, etc.) de l’identifiant est à proscrire** !
 
-Pour mémoire, le profil **SIRI Ile-de-France** propose la codification
-suivante pour tous les identifiants :
-
-`[Fournisseur]:[type d'objet]:[typeObjetDétaillé]:[identifiantTechnique]:LOC`
-
-<span class="hl">
-Si un objet a déjà été identifié dans le cadre d’un
-échange SIRI, on conservera naturellement son identifiant.
-</span>
-
 <span class="hl">Si l’objet n’a encore jamais été échangé, dans le
 contexte des profils NeTEx, en dehors des arrêt (présenté ci-dessous) la
 codification suivante est proposée :</span>
 
--   <span class="hl">`[Fournisseur]`</span> : <span class="hl"> est remplacé par le CODESPACE (et peut être complété
-    par le </span><span class="hl">`DataSourceRef`</span><span class="hl"> de </span><span class="hl">`EntityInVersion`</span><span class="hl">)</span>
+-   <span class="hl">`[Codespace]`</span> : <span class="hl"> Codespace déclaré par le fournisseur. Il peut être complété
+    par le </span><span class="hl">`DataSourceRef`</span><span class="hl"> de </span><span class="hl">`EntityInVersion`</span><span class="hl"></span>
 
 -   <span class="hl">`[type d'objet]`</span> : <span class="hl">
     classe de l'objet sous la forme du nom du tag XML qui le porte</span>
