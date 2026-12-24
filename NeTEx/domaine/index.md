@@ -20,7 +20,7 @@ Il recouvre donc tous les échanges pour :
   transport par câble, les autocars longue distance, le transport maritime y compris les ferries, 
   le transport par voies navigables intérieures, les métros, les tramways, les bus, les trolleybus.
 
-- Transports à la demande tels que le bus navette, le navire roulier navette, les services de 
+- Transports à la demande tels que le bus navette, le navire routier navette, les services de 
   trajet à la demande, le taxi, les voitures partagées, le covoiturage, la location de voitures, 
   les trajets partagés, les vélos partagés, les vélos en libre service, la location de vélos, 
   les trottinettes électriques.
