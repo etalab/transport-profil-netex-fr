@@ -5,7 +5,7 @@ de fichiers (sous plusieurs formes : FTP, mail, etc.) ou au
 travers de web services.
 
 ## Règles générales
-- **Pas de duplication de ressources NeTEx** : pas de duplication des données “classe - identifiant - version” ce qui signifie que deux versions différentes d’un même objet peuvent coexister
+- **Pas de duplication de ressources NeTEx** : un objet, identifié par sa classe, son identifiant et sa version, ne doit être défini qu'une seule fois dans un export. En revanche, plusieurs versions d'un même objet peuvent être présentes.
 - **Éviter les sur-informations** : Éviter l'ajout d'informations dont l'utilité n'est pas clairement identifiée.  
 
 ## Export sous forme de fichier
