@@ -763,7 +763,7 @@ roulants)*
 ligne)*
 * *<span lang="en">mobileTicketing</span> (billettique mobile – sur smartphone)*
 
-Les SERVICES À BORD (SERVICE FACILITY), sans redondance des catégories
+Les SERVICES À BORD (<span lang="en">SERVICE FACILITY</span>), sans redondance des catégories
 précédentes, <span class="hl">retenus dans le cadre du profil sont les
 suivants </span>:
 
@@ -785,7 +785,7 @@ les fauteuils roulants notamment)*
 * *<span lang="en">cyclesAllowed</span> (vélos autorisés en bagage)*
 * *<span lang="en">pushchairsAllowed</span> (poussettes autorisées en bagage)*
 
-Les SERVICES SUR SITE (SITE FACILITY SET), sans redondance des
+Les SERVICES SUR SITE (<span lang="en">SITE FACILITY SET</span>), sans redondance des
 catégories précédentes, <span class="hl">retenus dans le cadre du profil
 sont les suivants </span>:
 
@@ -817,7 +817,7 @@ station)*
 * *<span lang="en">partTime</span> (personnel présent à temps partiel)*
 * *<span lang="en">unmanned</span> (sans personnel)*
 
-Les SERVICE D’INSTALLATION (ACCOMMODATION) disponibles au niveau de la place, lors du
+Les SERVICE D’INSTALLATION (<span lang="en">ACCOMMODATION</span>) disponibles au niveau de la place, lors du
 voyage, sans redondance des catégories précédentes 
 <span class="hl">retenus dans le cadre du profil sont les suivants :</span>
 
