@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" version="2.5" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.netex.org.uk/netex ../../../../../../../Documents/GitHub/TransmodelEcosystem/NeTEx/xsd/NeTEx_publication.xsd">
+	<!--- =============== ENTETE =========== -->
+	<PublicationTimestamp>2026-12-19T09:30:47.0Z</PublicationTimestamp>
+	<ParticipantRef>GT9</ParticipantRef>
+	<!-- ========== DONNEES =========== -->
+	<dataObjects>
+		<!-- =========================================== -->
+		<GeneralFrame id="exemple:GeneralFrame:NETEX_Parking-sample" version="2.0:FR-NETEX-2.5">
+			<TypeOfFrameRef ref="FR:TypeOfFrame:NETEX_PARKING"/>
+			<members>
+				<Parking id="exemple:75105:Parking:076:Qpark" version="2" responsibilitySetRef="exemple:ResponsibilitySet:0123:LOC">
+					<validityConditions>
+						<AvailabilityCondition id="exemple:AvailabilityCondition:01:Qpark" version="any">
+							<!-- Ouverture semaine et samedi-->
+							<IsAvailable>true</IsAvailable>
+							<dayTypes>
+								<DayType version="any" id="exemple:DayType:01:Qpark">
+									<properties>
+										<PropertyOfDay>
+											<DaysOfWeek>Weekdays</DaysOfWeek>
+										</PropertyOfDay>
+									</properties>
+									<timebands>
+										<Timeband id="exemple:Timeband:01:Qpark" version="any">
+											<StartTime>07:00:00</StartTime>
+											<EndTime>20:00:00</EndTime>
+										</Timeband>
+									</timebands>
+								</DayType>
+								<DayType id="exemple:DayType:02:Qpark" version="any">
+									<properties>
+										<PropertyOfDay>
+											<DaysOfWeek>Saturday</DaysOfWeek>
+										</PropertyOfDay>
+									</properties>
+									<timebands>
+										<Timeband id="exemple:timebands:02:Qpark" version="any">
+											<StartTime>07:00:00</StartTime>
+											<EndTime>13:00:00</EndTime>
+										</Timeband>
+									</timebands>
+								</DayType>
+							</dayTypes>
+						</AvailabilityCondition>
+						<AvailabilityCondition id="exemple:AvailabilityCondition:02:Qpark" version="any">
+							<!-- Fermé dimanche et jours fériés -->
+							<IsAvailable>false</IsAvailable>
+							<dayTypes>
+								<DayType id="exemple:DayType:03:Qpark" version="any">
+									<properties>
+										<PropertyOfDay>
+											<DaysOfWeek>Sunday</DaysOfWeek>
+											<HolidayTypes>NationalHoliday</HolidayTypes>
+										</PropertyOfDay>
+									</properties>
+								</DayType>
+							</dayTypes>
+						</AvailabilityCondition>
+					</validityConditions>
+					<BrandingRef ref="exemple:Branding:INDI123:LOC"/>
+					<Name>PATRIARCHES</Name>
+					<Description>Parking INDIGO PATRIARCHES - Gratuit&#xE9; pour le march&#xE9; le samedi matin</Description>
+					<infoLinks>
+						<InfoLink>https://fr.parkindigo.com/parking/paris-75005/patriarches-75050300</InfoLink>
+					</infoLinks>
+					<Centroid>
+						<Location>
+							<Longitude>2.3508884</Longitude>
+							<Latitude>48.8403437</Latitude>
+						</Location>
+					</Centroid>
+					<PostalAddress version="any" id="exemple:PostalAddress:01:Qpark">
+						<HouseNumber>42 ter</HouseNumber>
+						<!-- NOTE: il serait aussi possible de renseigner une "AddressLine1" au lieu de champs séparé -->
+						<Street>rue Daubenton</Street>
+						<Town>Paris</Town>
+						<PostalRegion>75015</PostalRegion>
+					</PostalAddress>
+					<entrances>
+						<!-- On ne mettra ici que les entrès piétonne (les entrée véhicule on un positionnement particulier pour les Parkings -->
+						<ParkingPassengerEntrance id="exemple:ParkingPassengerEntrance:1:Qpark" version="any">
+							<!-- Note: une entrée peut aussi etre spécifique à une ParkingArea si nécessaire -->
+							<Name>Entr&#xE9;e pi&#xE9;tone principale</Name>
+							<Centroid>
+								<Location>
+									<Longitude>2.3508884</Longitude>
+									<Latitude>48.8403437</Latitude>
+								</Location>
+							</Centroid>
+						</ParkingPassengerEntrance>
+					</entrances>
+					<ParkingType>urbanParking</ParkingType>
+					<ParkingVehicleTypes>car motorcycle pedalCycle</ParkingVehicleTypes>
+					<vehicleTypes>
+						<VehicleTypeRef ref="FR:VehicleType:GPL:"/>
+					</vehicleTypes>
+					<ParkingLayout>underground</ParkingLayout>
+					<TotalCapacity>334</TotalCapacity>
+					<ParkingPaymentProcess>payAtMachineOnFootPriorToExit payAtBay</ParkingPaymentProcess>
+					<PaymentMethods>cashAndCard epayDevice contactlessPaymentCard</PaymentMethods>
+					<typesOfPaymentMethod>
+						<TypeOfPaymentMethodRef ref="VISA"/>
+						<TypeOfPaymentMethodRef ref="Mastercard"/>
+					</typesOfPaymentMethod>
+					<CardsAccepted>VISA MASTERCARD CB</CardsAccepted>
+					<ParkingReservation>registrationRequired</ParkingReservation>
+					<parkingProperties>
+						<ParkingProperties id="FR:ParkingProperties:1:Qpark" version="any">
+							<ParkingUserTypes>allUsers</ParkingUserTypes>
+						</ParkingProperties>
+					</parkingProperties>
+					<parkingAreas>
+						<ParkingArea id="exemple:ParkingArea:76-1:Qpark" version="any">
+							<!-- Cette première zone est plus complète que les autres, à vocation d'exemple, mais le même niveau de détail peut s'appliquer à toutes les zones -->
+							<Name>Zone PMR</Name>
+							<AccessibilityAssessment version="any" id="exemple:AccessibilityAssessment:01:Qpark">
+								<MobilityImpairedAccess>true</MobilityImpairedAccess>
+							</AccessibilityAssessment>
+							<PublicUse>disabledPublicOnly</PublicUse>
+							<Label>Zone VERTE</Label>
+							<MaximumHeight>190</MaximumHeight>
+							<TotalCapacity>7</TotalCapacity>
+						</ParkingArea>
+						<ParkingArea id="exemple:ParkingArea:76-2:Qpark" version="any">
+							<Name>Zone P+R</Name>
+							<placeTypes>
+								<TypeOfPlaceRef ref="parkAndRide"/>
+								<!-- parkAndRide est une valeur conventionnelle définie par le profil... on pourrait peut être l'intégrer à ParkingUserType -->
+							</placeTypes>
+							<PublicUse>all</PublicUse>
+							<TotalCapacity>0</TotalCapacity>
+							<!-- Valeur 0 pour suivre l'exemple: inutile de décrire une ParkingArea si elle n'a pas de places... -->
+						</ParkingArea>
+						<ParkingArea id="exemple:ParkingArea:76-4:Qpark" version="any">
+							<Name>Zone Parking V&#xE9;lo</Name>
+							<Description>4 arceaux permettant une capacit&#xE9; de 8 place de v&#xE9;lo</Description>
+							<PublicUse>all</PublicUse>
+							<TotalCapacity>20</TotalCapacity>
+							<NumberOfBaysWithRecharging>0</NumberOfBaysWithRecharging>
+							<ParkingProperties id="exemple:ParkingProperties:12:Qpark" version="any">
+								<ParkingVehicleTypes>pedalCycle moped motorcycle</ParkingVehicleTypes>
+								<!-- peut naturellent être scindé en # espaces -->
+							</ParkingProperties>
+						</ParkingArea>
+						<VehicleSharingParkingArea id="exemple:ParkingArea:76-5:Qpark" version="any">
+							<Name>Zone Autopartage</Name>
+							<TotalCapacity>10</TotalCapacity>
+						</VehicleSharingParkingArea>
+						<VehiclePoolingParkingArea id="exemple:VehiclePoolingParkingArea:76-6:Qpark" version="any">
+							<Name>Zone r&#xE9;serv&#xE9;e aux couvoitureurs</Name>
+							<TotalCapacity>2</TotalCapacity>
+						</VehiclePoolingParkingArea>
+					</parkingAreas>
+					<vehicleEntrances>
+						<ParkingEntranceForVehicles id="exemple:ParkingEntranceForVehicles:1:Qpark" version="any">
+							<!-- Note: une entrée peut aussi etre spécifique à une ParkingArea si nécessaire -->
+							<Name>Entr&#xE9;e/sortie principale pour les v&#xE9;hicules</Name>
+							<Centroid>
+								<Location>
+									<Longitude>2.3508884</Longitude>
+									<Latitude>48.8403437</Latitude>
+								</Location>
+							</Centroid>
+						</ParkingEntranceForVehicles>
+					</vehicleEntrances>
+				</Parking>
+				<!-- ========================================================================== -->
+				<GeneralOrganisation version="any" id="exemple:Organsation:75:">
+					<CompanyNumber>21750001600019</CompanyNumber>
+					<Name>Ville de Paris</Name>
+				</GeneralOrganisation>
+				<GeneralOrganisation id="exemple:Organsation:AB74:LOC" version="any">
+					<CompanyNumber>50472714000056</CompanyNumber>
+					<Name>INDIGO INFRA</Name>
+				</GeneralOrganisation>
+				<ResponsibilitySet id="FR:ResponsibilitySet:0123:LOC" version="any">
+					<roles>
+						<ResponsibilityRoleAssignment version="any" id="exemple:ResponsibilityRoleAssignment:01:LOC">
+							<StakeholderRoleType>EntityLegalOwnership</StakeholderRoleType>
+							<ResponsibleOrganisationRef ref="exemple:Organsation:75:"/>
+						</ResponsibilityRoleAssignment>
+						<ResponsibilityRoleAssignment version="any" id="exemple:ResponsibilityRoleAssignment:02:LOC">
+							<StakeholderRoleType>Operation</StakeholderRoleType>
+							<ResponsibleOrganisationRef ref="exemple:Organsation:AB74:LOC"/>
+						</ResponsibilityRoleAssignment>
+					</roles>
+				</ResponsibilitySet>
+				<Branding id="exemple:Branding:INDI123:LOC" version="any">
+					<Name>INDIGO</Name>
+					<Image>https://fr.parkindigo.com/assets/img/indigo.svg</Image>
+					<Presentation>
+						<TextColour>02AEBF</TextColour>
+					</Presentation>
+				</Branding>
+				<VehicleType id="exemple:VehicleType:GPL:" version="any">
+					<Name>V&#xE9;hicule GPL</Name>
+					<Description>V&#xE9;hicule particulier utilisant le GPL</Description>
+					<TypeOfFuel>naturalGas</TypeOfFuel>
+				</VehicleType>
+			</members>
+		</GeneralFrame>
+	</dataObjects>
+</PublicationDelivery>
