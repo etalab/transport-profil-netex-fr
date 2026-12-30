@@ -339,7 +339,7 @@ Voici un exemple de cadre du fichier `accessibility.xml` :
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
-<PublicationDelivery xmlns="http://www.netex.org.uk/netex" version="2.0:FR-NETEX-2.4">
+<PublicationDelivery xmlns="http://www.netex.org.uk/netex" version="2.0:FR-NETEX-2.5">
   <PublicationTimestamp>2023-01-01T00:00:00.0Z</PublicationTimestamp>
   <ParticipantRef>Exemple</ParticipantRef>
   <dataObjects>
