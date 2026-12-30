@@ -155,7 +155,7 @@ codification suivante est proposée :</span>
     L'utilisation de ce qualificatif est obligatoire quand
     l'identifiant est local. Pour les objets faisant partie de
     référentiels partagés on peut le remplacer par un
-    `[NomAttributaire]` qui le nom (ou code) du système référentiel utilisé
+    `[NomAttributaire]` qui est le nom (ou code) du système référentiel utilisé
     pour attribuer l’identifiant.</span>
 
 <span class="hl">La codification retenue est donc: </span>
