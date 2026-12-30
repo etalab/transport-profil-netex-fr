@@ -567,7 +567,7 @@ informations relatives aux services mis à disposition des usagers
 tarifs</td>
 <td> </td>
 <td class="red">Valeur optionnelle</td>
-<td>FareTable … voir profil Tarif</td>
+<td>FareTable … voir partie Tarif</td>
 <td> </td>
 </tr>
 </tbody>
