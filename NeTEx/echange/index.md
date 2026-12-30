@@ -91,7 +91,7 @@ ref=napt:4701234567
 id=era:4501234345
 ```
 
-<div class="table-title">Codespace – Element (objet inclus)</div>
+<div class="table-title">Codespace – Élément (objet inclus)</div>
 
 | **Classification** | **Nom**           | **Type**      | **Cardinalité** | **Description**   |
 |--------------------|-------------------|---------------|-----------------|-------------------|
