@@ -1,6 +1,20 @@
-# Domaine d'application
+---
+title: "NeTEx - Profil France v2.5 - Modes alternatifs"
+date: 2026-12-191T11:05:00+00:00
+draft: false
+tags: ["NeTEx"]
+autonumbering: true
+weight: 7
+aliases:
+- /normes/netex/accessibilité/
+---
 
-La partie Modes alternatifs du Profil France NeTEx concerne spécifiquement l'échange de données de référence pour soutenir les "nouveaux" modes alternatifs d'exploitation des services de mobilité, en ajoutant certains nouveaux concepts au schéma NeTEx (indiqués comme NeTEx v1.2.2), mais aussi en utilisant dans une large mesure des éléments de schéma existants définis dans les parties 1, 2 et 3 de NeTEx.
+Cette partie du profil France a pour objectif de décrire et de structurer
+précisément les éléments nécessaires à une bonne information de
+**les modes "alternatifs" d'eploitation** des services de mobilité.
+
+Cette partie vient ajouter certains nouveaux concepts au schéma NeTEx, mais aussi en utilisant dans une large mesure 
+des éléments de schéma existants définis dans les parties 1, 2 et 3 de NeTEx.
 
 La conception de haut niveau pour le soutien aux modes alternatifs est dérivée d'un modèle conceptuel pour les modes alternatifs CEN PT1711 (CEN/TS 17413:2020) préparé par le groupe de travail TC278 WG17 de CEN. Cette spécification technique CEN décrit un modèle conceptuel pour les modes alternatifs comme une extension de Transmodel V6.0 et basé sur un ensemble détaillé de cas d'utilisation tirés de CEN PT1711, fournis en annexe A.
 
@@ -10,7 +24,7 @@ Le format NeTEx concerne un sous-ensemble des cas d'utilisation pour les donnée
 - Décrire les zones de couverture des services de mobilité par modes alternatifs afin que les moteurs de planification de voyages et d'autres systèmes puissent informer les passagers de la possibilité de les utiliser et fournir des liens appropriés pour invoquer les services dynamiques ;
 - Localiser les points d'accès pour les services de modes alternatifs, tels que les points de stationnement, les stations de covoiturage, etc., y compris leur relation avec les points d'accès pour les modes conventionnels ;
 
-NeTEx concerne principalement l'échange de données de référence pour permettre l'intégration de nouveaux modes avec d'autres données ; il ne décrit pas les services dynamiques.
+NeTEx concerne principalement l'échange de données de référence pour permettre l'intégration des modes alternatifs avec d'autres données ; il ne décrit pas les services dynamiques.
 
 # Références normatives
 
@@ -306,12 +320,12 @@ _Table 1 - Concepts relatifs à la LOM et à la Règlementation Européenne_
 
 NOTE : Les choix de conventions présentés ici ont pour vocation d'être cohérents avec ceux réalisés dans le cadre du profil France de SIRI. De plus toutes les parties du profil France de NeTEx partagent les mêmes conventions.
 
-Les messages constituant ce profil d'échange sont décrits ci-dessous selon un double formalisme: une description sous forme de diagrammes XSD (leur compréhension nécessite une connaissance préalable de XSD: XML Schema Definition) et une description sous forme tabulaire. Les tableaux proposent ces colonnes:
+Les messages constituant ce profil d'échange sont décrits ci-dessous selon un double formalisme: une description sous forme de diagrammes XSD (leur compréhension nécessite une connaissance préalable de XSD: XML Schema Definition) et une description sous forme tabulaire. Les tableaux proposent ces colonnes :
 
 | Classification | Nom | Type | Cardinalité | Description |
 | --- | --- | --- | --- | --- |
 
-**Classification** : permet de catégoriser l'attribut. Les principales catégories sont:
+**Classification** : permet de catégoriser l'attribut. Les principales catégories sont :
 
 PK (Public Key) que l'on peut interpréter comme Identifiant Unique: il permet à lui seul d'identifier l'objet, de façon unique, pérenne et non ambiguë. C'est l'identifiant qui sera utilisé pour référencer l'objet dans les relations.
 
@@ -343,7 +357,7 @@ Dans la mesure du possible, le profil sélectionne les valeurs de code à utilis
 
 - Des énumérations fixes définies dans le cadre du schéma XSD NeTEx. Le profil impose alors un sous-ensemble des codes NeTEx.
 - Des spécialisations de TYPE OF VALUE, utilisées pour définir des ensembles de codes ouverts pouvant être ajoutés au fil du temps sans modifier le schéma, par exemple, pour enregistrer des classifications d'entités héritées. Le profil lui-même utilise le mécanisme TYPE OF VALUE dans quelques cas pour spécifier des codes normalisés supplémentaires : ceux-ci sont affectés à un CODESPACE «FR_IV_metadata» (<https://netex-cen.eu/FR_IV>) indiqué par un préfixe «FR_IV». (par exemple, «FR_IV:monomodal»).
-- Des instances TypeOfFrame: le profil utilise plusieurs TYPES DE FRAME pour spécifier l'utilisation de VERSION FRAME dans le profil.
+- Des instances TypeOfFrame : le profil utilise plusieurs TYPES DE FRAME pour spécifier l'utilisation de VERSION FRAME dans le profil.
 
 ### Indication des classes abstraites
 
@@ -363,7 +377,7 @@ Un certain nombre de classes ont des sous-composants qui constituent leur défin
 
 Sans objet
 
-# Concepts de base pour la description des modes de transport alternatif
+# Concepts de base pour la description des modes alternatifs de transport public
 
 Le terme 'mode' désigne tout moyen de transport utilisé ou disponible. Il est divisé en 'mode véhicule' et 'mode d'accès'.
 
@@ -382,7 +396,7 @@ Les modes et sous-modes définis comme des 'moyens de transport' peuvent être c
 Ce document distingue les types suivants de 'mode de fonctionnement' :
 
 - **Mode de fonctionnement conventionnel** : le mode de fonctionnement traditionnel qui est proposé sous forme d'une offre de transport public annoncée et/ou flexible, selon un horaire fixe et/ou flexible. Ce mode de fonctionnement suit soit un horaire et des itinéraires fixes, soit est lié à un réseau/horaires fixes mais offre de la flexibilité, afin d'optimiser par exemple le service ou de répondre à la demande des passagers ;
-- **Mode alternatif de fonctionnement** : tout mode de fonctionnement public annoncé différent du mode de fonctionnement conventionnel, notamment le partage de véhicules, la location de véhicules et le covoiturage ;
+- **Mode alternatif de fonctionnement** : tout mode de fonctionnement de services de transport public annoncé différent du mode de fonctionnement conventionnel, notamment le partage de véhicules, la location de véhicules et le covoiturage ;
 - **Mode personnel de fonctionnement** : un mode de transport privé excluant toute utilisation publiquement annoncée.
 
 ![Catégorisation des modes de transport (2/2)](media/CategorieModesTransport2.JPG)
@@ -411,7 +425,7 @@ Pour les aspects tarification et parking, il convient de se reporter aux parties
 
 _Table 2 - Cas d'utilisation Description du réseau_
 
-## Planification de trajets Multi Modes (yc NM)
+## Planification de trajets Multi-modes
 
 À compléter ultérieurement
 
@@ -428,7 +442,7 @@ _Table 3 - Cas d'utilisation Information générale_
 
 # Description fonctionnelle
 
-À la suite d'un mode de fonctionnement alternatif, de **nouveaux services** sont proposés et mis en œuvre à destination des voyageurs.
+À la suite d'un mode d'exploitation alternatif, de **nouveaux services** sont proposés et mis en œuvre à destination des voyageurs.
 
 Cette section décrit ces **nouveaux services** à travers certains aspects et fonctions qui les caractérisent.
 
@@ -590,7 +604,7 @@ Les types de cycles suivants sont pris en compte dans ce document :
 
 #### Partage de vélos
 
-Le partage de vélos est un mode d'exploitation dédié à la location de vélos généralement de courte durée, dans lequel le vélo peut être pris et déposé à différents endroits, n'importe où en zone urbaine.
+Le partage de vélos est un mode de fonctionnement dédié à la location de vélos généralement de courte durée, dans lequel le vélo peut être pris et déposé à différents endroits, n'importe où en zone urbaine.
 
 L'une des principales différences entre le partage de vélos et la location de vélos réside dans leur mode de fonctionnement. Le partage de vélos s'appuie sur un ensemble d'utilisateurs abonnés qui partagent le service, en général pour des trajets courts en durée ou en distance, moyennant un abonnement mensuel ou annuel fixe. Le tarif dépend d'un ensemble de paramètres, par exemple le « profil de voyageur fréquent ».
 
@@ -639,11 +653,11 @@ Les types de voitures pris en compte dans ce document sont :
 
 ##### Partage commercial de voitures
 
-Plusieurs types de partage commercial existent : Business to Business (B2B) et Business to Consumer (B2C). Seul le B2C est intégré au présent profil France -
+Plusieurs types de partage commercial existent : Business to Business (B2B) et Business to Consumer (B2C). Seul le B2C est intégré au présent profil France.
 
 Il est à noter que NeTEx permet de faire du B2B.
 
-- Business to Consumer (B2C) : c'est le partage de voitures conventionnel, où une organisation dispose d'un parc de véhicules disponibles en partage aux consommateurs enregistrés sur demande.
+Business to Consumer (B2C) : c'est le partage de voitures conventionnel, où une organisation dispose d'un parc de véhicules disponibles en partage aux consommateurs enregistrés sur demande.
 
 ##### Enregistrement
 
@@ -701,7 +715,7 @@ Les paragraphes suivants décrivent les fonctions du covoiturage
 
 #### Tarification
 
-La description du modèle tarifaire en NeTEx est disponible dans le Profil NeTEx France - Tarifs (voir paragraphe références normatives
+La description du modèle tarifaire en NeTEx est disponible dans la partie Tarifs du Profil NeTEx France.
 
 Le prix que le passager doit payer pour son trajet en covoiturage est censé couvrir une partie des coûts du conducteur (carburant, coûts du véhicule, etc.), mais ne constitue jamais un moyen pour le conducteur de réaliser un bénéfice (contrairement aux taxis et aux voitures avec chauffeur).
 
@@ -849,13 +863,13 @@ Ces capacités ne sont pas intégrées à la partie Modes alternatifs du profil 
 
 # Modèle de données
 
-## Les modes Alternatifs (nouveaux modes)
+## Les modes alternatifs
 
 ### Modèle Conceptuel
 
 ![Modes Alternatifs - Modèle conceptuel](media/Fig3_ModesAlternatifs.JPG)
 
-Figure 3 : Mode Alternatif NM
+Figure 3 : Mode Alternatif
 
 ### Modèle de données
 
@@ -868,7 +882,7 @@ Le diagramme ci-dessus a pour objectif de clarifier la distinction entre les deu
 
 Le **MODE OF OPERATION** dispose de trois spécialisations : **CONVENTIONAL MODE OF OPERATION**, **PERSONAL MODE OF OPERATION**, et **ALTERNATIVE MODE OF OPERATION**. Seul le dernier sera détaillé dans ce profil.
 
-Le **ALTERNATIVE MODE OF OPERATION** correspond à tout mode d'exploitation annoncé publiquement différent du **CONVENTIONAL MODE OF OPERATION**, par exemple : **VEHICLE SHARING**, **VEHICLE RENTAL** et **VEHICLE POOLING**.
+Le **ALTERNATIVE MODE OF OPERATION** correspond à tout mode de fonctionnement annoncé publiquement différent du **CONVENTIONAL MODE OF OPERATION**, par exemple : **VEHICLE SHARING**, **VEHICLE RENTAL** et **VEHICLE POOLING**.
     - **VEHICLE RENTAL** (non détaillé dans la version actuelle de ce profil) : Un **ALTERNATIVE MODE OF OPERATION** d'un véhicule issu d'une **FLEET** de véhicules (en général détenus par des entités privées), disponible pour une utilisation pendant une certaine durée (potentiellement longue) et moyennant des frais, avec la contrainte de le restituer dans des agences spécifiées.
     - **VEHICLE SHARING** : Location de véhicule à court terme où le véhicule peut être pris et restitué à différents endroits de la zone urbaine, éventuellement sans la contrainte de restituer le véhicule dans un lieu spécifique.
     - **VEHICLE POOLING** : Un **ALTERNATIVE MODE OF OPERATION** d'un véhicule détenu par une entité privée (personne physique ou morale), consistant à partager le véhicule pour un trajet entre le conducteur qui effectue lui-même un déplacement et au moins un autre voyageur.
@@ -880,7 +894,7 @@ Le diagramme  montre que tout **SUBMODE** peut se voir attribuer un ou plusieurs
 
 **TYPE OF MODE OF OPERATION** caractérise plus précisément les manières possibles d'exploiter un **SUBMODE** donné.
 
-#### MODE OF OPERATION (Mode d'exploitation)
+#### MODE OF OPERATION (Mode de fonctionnement)
 
 | **Classification** | **Nom** | **Type** | **Cardinalité** | **Description** |
 | --- | --- | --- | --- | --- |
@@ -889,9 +903,9 @@ Le diagramme  montre que tout **SUBMODE** peut se voir attribuer un ou plusieurs
 | «FK» | TypeOfModeOfOperationRef | TypeOfModeOfOperationRef | 0:1 | Référence à un TYPE OF MODE OF OPERATION. |
 | «FK» | submodes | SubmodeRef | 1:\* | Référence à un SUB MODE. |
 
-Table 4 - Mode d'opération
+Table 4 - Mode de fonctionnement
 
-#### Alternative Mode Of Operation (Mode d'exploitation Alternatif)
+#### Alternative Mode Of Operation (Mode de fonctionnement alternatif)
 
 Il s'agit d'un mode de transport public, différent des modes conventionnels, par exemple l'auto partage, le vélo en libre-service, ou le covoiturage
 
@@ -900,7 +914,7 @@ Il s'agit d'un mode de transport public, différent des modes conventionnels, pa
 | ::> | ::> | ModeOfOperation | ::> | ALTERNATIVE MODE OF OPERATION hérite de MODE OF OPERATION. |
 | «PK» | id  | AlternativeModeOfOperationIdType | 1:1 | Identifiant d'un ALTERNATIVE MODE OF OPERATION. |
 
-Table 5 - Mode d'opération alternatif
+Table 5 - Mode de fonctionnement alternatif
 
 ##### VEHICLE SHARING (Partage de véhicule)
 
@@ -934,7 +948,7 @@ Classification de MODE OF OPERATION.
 
 <p>Pour le covoiturage est autorisé :</p><ul><li>Long Distance Carpooling</li></ul>
 
-Table 8 - Type de mode d'opération
+Table 8 - Type de mode de fonctionnement
 
 ## Flotte de véhicule
 
@@ -942,13 +956,13 @@ Table 8 - Type de mode d'opération
 
 ### Modèle Conceptuel
 
-Le modèle de flotte NM décrit la flotte de véhicules, définie comme un ensemble de véhicules de tout type. Le concept de flotte est général, c'est-à-dire qu'il ne dépend pas du mode d'exploitation, mais il est particulièrement utile pour décrire les services offerts par certains modes d'exploitation alternatifs (NM).
+Le modèle de flotte MA décrit la flotte de véhicules, définie comme un ensemble de véhicules de tout type. Le concept de flotte est général, c'est-à-dire qu'il ne dépend pas du mode d'exploitation, mais il est particulièrement utile pour décrire les services offerts par certains modes de fonctionnement alternatifs (MA).
 
 Une flotte appartient à une organisation de transport (Opérateur, Autorité organisatrice), un organisme légalement constitué lié à un aspect quelconque du système de transport. Une organisation de transport peut posséder plusieurs flottes.
 
-![Flotte de véhicule NM - Modèle conceptuel](media/Fig4_Flotte.JPG)
+![Flotte de véhicule MA - Modèle conceptuel](media/Fig4_Flotte.JPG)
 
-Figure 4 : Flotte de véhicule NM
+Figure 4 : Flotte de véhicule MA
 
 ### Modèle de données
 
@@ -1102,7 +1116,7 @@ Un OPÉRATEUR DE SERVICE EN LIGNE est responsable de la gestion d'un SERVICE EN 
 
 ![Services en Ligne](media/Fig5_ServiceEnLigne.JPG)
 
-Figure 5 : Services en ligne NM
+Figure 5 : Services en ligne MA
 
 ### Modèle de données
 
@@ -1118,7 +1132,7 @@ NOTE : un SERVICE EN LIGNE peut être exploité par tout OPÉRATEUR, mais un OP�
 | «PK» | **_id_** | _OnlineServiceOperatorIdType_ | 1:1 | Identifiant de ONLINE SERVICE OPERATOR. |
 | "cntd» | **_onlineServices_** | _OnlineServiceRef_ | 0:\* | ONLINE SERVICES opérés par l'opérateur |
 
-Table 11 - OnlineServiceOperator
+Table 11 - Opérateur de Service en ligne
 
 ##### OnlineService (Service en ligne)
 
@@ -1131,7 +1145,7 @@ Tout service accessible à distance offrant un accès à un mode de transport et
 |     | **_LoginRequired_** | _xsd:boolean_ | 0:1 | Utilisation d'un login pour accéder au service (oui/non) |
 | «cntd» | **_proposingServices_** | _CommonVehicleServiceRef_ | 0:\* | VEHICLE SERVICEs proposéspar ONLINE SERVICE. |
 
-Table 12 - OnlineService
+Table 12 - Service en ligne
 
 ### Exemple d'Online Service
 
@@ -1159,17 +1173,17 @@ Exemple xml 3 : Online Service
 
 La description des zones de stationnement pour les modes de déplacement de type véhicule partagé est décrite dans le profil France Parking ;
 
-Cette partie du modèle permet de décrire les zones de dépôt des véhicules. Le lien avec les véhicules et services rattachés est décrit au paragraphe 10.7.2.2.
+Cette partie du modèle permet de décrire les zones de dépôt des véhicules. Le lien avec les véhicules et services rattachés est décrit aplus bas.
 
-![Fig-_Emplacement_NM](media/Fig6_Emplacement_NM.JPG)
+![Fig-_Emplacement_MA](media/Fig6_Emplacement_NM.JPG)
 
-Figure 6 Modèle Emplacement NM
+Figure 6 Modèle Emplacement MA
 
 ### Modèle de données
 
 #### PARKING (Station)
 
-La définition des zones de stationnement et de leurs emplacements est décrite dans le profil France Parking (paragraphe 6.2).
+La définition des zones de stationnement et de leurs emplacements est décrite dans la partie Parking du profil France.
 
 | **Classification** | **Nom** | **Type** | **Cardinalité** | **Description** |
 | --- | --- | --- | --- | --- |
@@ -1276,7 +1290,7 @@ Ces lieux se distinguent par l’usage qui en est fait. Dans les VEHICLE MEETING
 
 ![Fig7_Point de rencontre Covoiturage](media/Fig7_PointdeRencontre_Cov.JPG)
 
-Figure 7 : Lieux de rencontre (Covoiturage) NM
+Figure 7 : Lieux de rencontre (Covoiturage) MA
 
 ### Modèle de données
 
@@ -1304,7 +1318,7 @@ Un lieu de rendez-vous pour le covoiturage, désigné ou convenu par le conducte
 | ::> | ::> | _VEHICLE MEETING PLACE_ | ::> | **_VEHICLE POOLING MEETING PLACE_** inherits from **_VEHICLE MEETING PLACE._** |
 | «UID» | **_Id_** | _VehiclePoolingMeetingPlaceIdType_ | 1:1 | Identifier of VEHICLE POOLING MEETING PLACE. |
 
-Table 19 - VEHICLE POOLING MEETING PLACE – Attributes
+Table 19 - VEHICLE POOLING MEETING PLACE – Élément
 
 Note : Voir VehicleSharingPlaceAssignment pour affectation de ce MEETING PLACEs aux services.
 
@@ -1319,7 +1333,7 @@ Une **RESTRICTION DE ZONE PAR TYPE DE VÉHICULE** (VEHICLE TYPE ZONE RESTRICTION
 ### Modèle conceptual
 ![Fig8_GeoFencing](media/Fig8_ModeleGeoFencing.JPG)
 
-Figure 8 : Modèle Géofencing NM
+Figure 8 : Modèle Géofencing MA
 
 ### Modèle de données
 
@@ -1337,7 +1351,7 @@ ZONE définissant une zone de restriction de l'utilisation d'un MOBILITY SERVICE
 |     | MaximumSpeed | Speed | 0:1 | Vitesse maximale dans la zone |
 | «FK» | MobilityServiceRef | MobilityServiceRef | 0:1 | MOBILITY SERVICE associés à la MOBILITY SERVICE CONSTRAINT ZONE. |
 
-Table 17 - MobilityConstraintZone
+Table 17 - Zone de mobilité contrainte
 
 ##### ZoneUseType (Type de zone d'usage)
 
@@ -1357,9 +1371,9 @@ Les valeurs autorisées pour **ZoneUseType (**ZoneUseTypeEnumeration**) sont les
 | mustPickUpAndDropOffInSameZone | Obligation de ramassage et dépôt dans la zone |
 | other | Autres restrictions. |
 
-Table 18 - ZoneUseType
+Table 18 - Type de zone d'usage
 
-##### VehicleTypeZoneRestriction (Zone de restriction de Circulation)
+##### VehicleTypeZoneRestriction (Type de zone de restriction de circulation)
 
 Restriction d'utilisation dans une MOBILITY SERVICE CONSTRAINT ZONE TRANSPORT TYPE pour un mode de transport.
 
@@ -1372,7 +1386,7 @@ Restriction d'utilisation dans une MOBILITY SERVICE CONSTRAINT ZONE TRANSPORT TY
 | «FK» | MobilityServiceConstraintZoneRef | MobilityServiceConstraintZoneRef | 0:1 | MOBILITY SERVICE CONSTRAINT ZONE auxquels les restrictions s'appliquent |
 | «FK» | TransportTypeRef | TransportTypeRef | 0:1 | TRANSPORT TYPE auxquels les restrictions s'appliquent |
 
-Table 19 - Type de zone de restriction
+Table 19 - Type de zone de restriction de circulation
 
 ## Types de Véhicules et Véhicules
 
@@ -1384,7 +1398,7 @@ La définition d'un véhicule (Cycle, Voiture) répond à la décomposition conc
 
 NOTE : Dans le contexte des Modes alternatifs, la description des véhicules se fera essentiellement via des SIMPLE VEHICLE TYPE (qui, comme de VEHICLE TYPE, héritent de TRANSPORT TYPE)
 
-Note : Les VEHICLE TYPEs sont déjà décrits dans le **NeTEx - Profil France - Horaires**, ce chapitre vient en complément pour la cas particulier des Nouveaux Modes.
+Note : Les VEHICLE TYPEs sont déjà décrits dans la partie **Horaires du profil France de NeTEx**, ce chapitre vient en complément pour la cas particulier des modes alternatifs.
 
 ![Fig9_Vehicule](media/Fig9_Vehicule.JPG)
 
@@ -1430,7 +1444,7 @@ Rappel: Le **VEHICLE** est utilisé pour décrire les véhicules physiques de tr
 | «FK» | VehicleModelProfileRef | VehicleModelProfileRef | 0:1 | Identifiant MODEL EQUIPMENT PROFILE of VEHICLE |
 | «cntd» | actualVehicleEquipments | (EquipmentRef) \| (Equipment) | 0:1 | Identifiant ou description du Actual vehicle equipment, i.e., EQUIPMENT for VEHICLE |
 
-Table 20 - Vehicle - Élément
+Table 20 - Véhicule - Élément
 
 #### Actual Vehicle Equipment (équipement réel du véhicule)
 
@@ -1463,7 +1477,7 @@ Classification de tout type de véhicule en fonction de ses caractéristiques
 |     | EuroClass | xsd:normalizedString | 0:1 | Euroclass du véhicule type. |
 | «cntd» | PassengerCapacity | PassengerCapacity | 0:1 | Capacité en nombre de passage du TRANSPORT TYPE. |
 
-Table 22 - Transport Type
+Table 22 - Type de transport
 
 ##### TransportTypePropertiesGroup (Groupe de propriétés des types de transport)
 
@@ -1475,7 +1489,7 @@ Table 22 - Transport Type
 | «enum» | FuelType | FuelTypeEnum | 0:1 | Type de carburant du VEHICLE TYPE. Cf ci-dessous |
 |     | MaximumRange | DistanceType | 0:1 | Autonomie maximale en km |
 
-Table 23 -TransportTypePropertiesGroup
+Table 23 - Groupe de propriétés des types de transport
 
 ###### PropulsionType (Type de propulsion)
 
@@ -1487,7 +1501,7 @@ Table 23 -TransportTypePropertiesGroup
 | electricAssist | Assistance Electrique (Vélo / Trotinette) |
 | other | Autres |
 
-Table 24 -PropulsionType - Valeurs
+Table 24 - PropulsionType - Valeurs
 
 ###### FuelType (Type de carburant)
 
@@ -1562,7 +1576,7 @@ Table 28 - Définition d'un siège Enfant
 
 #### SimpleVehicleType (Type de Véhicule Simple)
 
-Un type de véhicule simple, définit les exigences pour un VéHICULE utilisé afin de fournir des services de modes alternatifs et peut inclure des caractéristiques d'autres types de véhicules tels que les vélos, trottinettes, etc. »
+Un type de véhicule simple, définit les exigences pour un VéHICULE utilisé afin de fournir des services de modes alternatifs et peut inclure des caractéristiques d'autres types de véhicules tels que les vélos, trottinettes, etc.
 
 | **Classification** | **Nom** | **Type** | **Cardinalité** | **Description** |
 | --- | --- | --- | --- | --- |
@@ -1590,7 +1604,7 @@ Table 30 - Type de permis d'utilisation
 
 ##### PersonalVehicleCategory - Valeurs autorisées
 
-Valeurs autorisées pour la catégorie de véhicule Personnel _PersonalVehicleCategoryEnum_).
+Valeurs autorisées pour la catégorie de véhicule Personnel (_PersonalVehicleCategoryEnum_).
 
 | **Value** | **Description** |
 | --- | --- |
@@ -1650,7 +1664,7 @@ Les documents de voyage sont associés à un client de transport donné via un c
 
 Un code d'accès au service peut être associé à un véhicule physique et à un dispositif d'accès au support (MEDIUM ACCESS DEVICE) via une affectation d'accès au véhicule (VEHICLE ACCESS ASSIGNMENT). Cette association constitue un lien indépendant pouvant être utilisé de manière anonyme vis-à-vis du client pour exploiter le système d'accès.
 
-Le diagramme NM Vehicle Access MODEL décrit un contexte plus large lié à la mise à disposition d'un contrat permettant d'accéder à un service de transport. En particulier, le contrat tarifaire (FARE CONTRACT) peut héberger les codes d'accès au service fournis pour un service de mobilité, quel que soit le mode de transport alternatif.
+Le diagramme MA Vehicle Access MODEL décrit un contexte plus large lié à la mise à disposition d'un contrat permettant d'accéder à un service de transport. En particulier, le contrat tarifaire (FARE CONTRACT) peut héberger les codes d'accès au service fournis pour un service de mobilité, quel que soit le mode de transport alternatif.
 
 ### Modèle conceptuel
 
@@ -1671,7 +1685,9 @@ Code permettant d'accéder à un service, qui peut être un **code numérique**,
 |                    | **_ExpiryDate_**                            | _xsd:dateTime_                          | 1:1             | Date d'expiration d'un code d'accès au service                                                                                                                                                                    |
 | «FK»               | **_VehicleAccessCredentialsAssignmentRef_** | _VehicleAccessCredentialsAssignmentRef_ | 0:1             | Affectation d'accès au véhicule qui associe un code d'accès au service (SERVICE ACCESS CODE) à un véhicule et/ou à un dispositif d'accès afin de permettre l'utilisation du service d'accès de manière sécurisée, |
 
-Table 37 - Service de mobilitéAffectation des identifiants d'accès au véhicule (Vehicle Access Credentials Assignment)
+Table 37 - Service de mobilité 
+
+#### Affectation des identifiants d'accès au véhicule (Vehicle Access Credentials Assignment)
 
 L'allocation d'un dispositif d'accès au support (MEDIUM ACCESS DEVICE) à un véhicule spécifique, afin de permettre à l'utilisateur (client transport - TRANSPORT CUSTOMER) d'accéder au véhicule (généralement dans le cadre d'un service de partage de véhicule ou de location de véhicule). Cette affectation peut être soumise à des limites de validité.
 
@@ -1684,7 +1700,7 @@ L'allocation d'un dispositif d'accès au support (MEDIUM ACCESS DEVICE) à un v�
 | «FK»               | _MediumAccessDeviceRef_  | _MediumAccessDeviceRef_                    | 0:1             | Référence au dispositif d'accès au support (MEDIUM ACCESS DEVICE) utilisé pour transmettre le code à l'utilisateur. |
 | «FK»               | **_ServiceAccessCodeRef_**    | _ServiceAccessCodeRef_                     | 1:1             | Référence au code d'accès au service (SERVICE ACCESS CODE) permettant l'accès au véhicule.                      |
 
-Table 39 - Vehicle Access Credentials Assignment
+Table 39 - Affectation des identifiants d'accès au véhicule
 
 ## Paramètres d'utilisation (Usage Parameters)
 
@@ -1692,7 +1708,7 @@ Table 39 - Vehicle Access Credentials Assignment
 
 Transmodel inclut des **paramètres d'éligibilité d'usage** permettant de spécifier les restrictions relatives aux personnes autorisées à acheter un produit, notamment le **profil utilisateur (USER PROFILE)**.
 
-Pour les nouveaux modes de transport, ces paramètres sont complétés par l'ajout d'un paramètre supplémentaire : le **profil du covoitureur (VEHICLE POOLER PROFILE)**, qui définit des restrictions additionnelles concernant les utilisateurs d'un service de **covoiturage (VEHICLE POOLING)**.
+Pour les modes alternatifs, ces paramètres sont complétés par l'ajout d'un paramètre supplémentaire : le **profil du covoitureur (VEHICLE POOLER PROFILE)**, qui définit des restrictions additionnelles concernant les utilisateurs d'un service de **covoiturage (VEHICLE POOLING)**.
 
 Par exemple, un service peut être proposé avec un VEHICLE POOLER PROFILE indiquant que les passagers doivent être de sexe féminin et non-fumeurs. Ces informations peuvent être mises en correspondance avec les préférences des passagers potentiels afin de sélectionner le trajet le plus approprié.
 
@@ -1840,7 +1856,7 @@ Table 32 - Service de mobilité
 
 ##### CommonVehicleService (Service de mobilité usuel )
 
-Un service de transport qui utilise des véhicules pour effectuer des trajets. La zone de couverture du service peut être indiquée par un LIEU TOPOGRAPHIQUE. »
+Un service de transport qui utilise des véhicules pour effectuer des trajets. La zone de couverture du service peut être indiquée par un LIEU TOPOGRAPHIQUE.
 
 | **Classification** | **Nom** | **Type** | **Cardinalité** | **Description** |
 | --- | --- | --- | --- | --- |
@@ -1867,7 +1883,7 @@ Un Service type Vélo en libre-service ou Auto-partage.
 |     | FloatingVehicles | xsd:boolean | 0:1 | Indique si le partage de véhicule est de type free floating. |
 | «FK» | fleets | FleetRef | 0:\* | Référence à une FLEETs qui gère le service de partage. |
 
-Table 34 -VehicleSharingService - Élément
+Table 34 - VehicleSharingService - Élément
 
 ##### CarPoolingService (Covoiturage)
 
@@ -1879,7 +1895,7 @@ A completer ultérieurement
 
 Les dispositions de réservation décrivent les paramètres spécifiques des règles de réservation pour un service et sont utilisées par plusieurs entités différentes.
 
-Pour les nouveaux modes, les dispositions de réservation peuvent être appliquées aux services de mobilité liés aux modes d'exploitation alternatifs, notamment la location de véhicules, le partage de véhicules et le covoiturage de véhicules. La réservation des services de location, de partage et de covoiturage de véhicules peut être effectuée via un service en ligne
+Pour les modes alternatifs, les dispositions de réservation peuvent être appliquées aux services de mobilité liés aux modes de fonctionnement alternatifs, notamment la location de véhicules, le partage de véhicules et le covoiturage de véhicules. La réservation des services de location, de partage et de covoiturage de véhicules peut être effectuée via un service en ligne
 
 ##### Modèle conceptual
 
@@ -1916,7 +1932,7 @@ Table 35 - BookingArrangements
 
 ###### **Vehicle Meeting Place** (Zone de dépôt/Station)
 
-Le **modèle NM Vehicle Meeting Place** définit les points d'arrêt où les passagers retrouvent leurs modes de transport alternatifs.
+Le **modèle MA Vehicle Meeting Place** définit les points d'arrêt où les passagers retrouvent leurs modes de transport alternatifs.
 
 Au sens le plus large, il peut s'agir de tout lieu disposant d'une adresse. Cela peut inclure des points d'arrêt (**STOP PLACE)** et des stations (**PARKING)**, ainsi que leurs composants, tels que définis dans la Partie 1.
 
@@ -1924,7 +1940,7 @@ Une station (**PARKING)** représente un emplacement désigné pour laisser des 
 
 La connexion entre les points d'arrêt et les services qui y opèrent se trouve dans le **modèle NM service de mobilité**.
 
-Le **modèle NM Vehicle Meeting Place** distingue deux grands types de **ADDRESSABLE PLACE** (lieux pouvant être localisés par coordonnées spatiales et/ou adresse postale ou routière) :
+Le **modèle MA Vehicle Meeting Place** distingue deux grands types de **ADDRESSABLE PLACE** (lieux pouvant être localisés par coordonnées spatiales et/ou adresse postale ou routière) :
 
 - **VEHICLE MEETING PLACEs** : lieux où véhicules, voyageurs et conducteurs se rencontrent pour changer de mode de transport, embarquer, débarquer, prendre ou déposer des passagers, etc.
 
@@ -1936,7 +1952,7 @@ Ces lieux se distinguent par leur usage : dans un **VEHICLE MEETING PLACE**, il 
 
 ![Fig15_PointRencontre](media/Fig15_PointRencontre.JPG)
 
-Figure 15 :NM Point de rencontre (UML)
+Figure 15 : MA Point de rencontre (UML)
 
 ###### Attribution des places de service des véhicules
 
@@ -1948,7 +1964,7 @@ Chaque service est décrit individuellement ci-dessous.
 
 ![Fig16_Emplacement](media/Fig16_Emplacement.JPG)
 
-Figure 16 NM Emplacements (UML)
+Figure 16 : MA Emplacements (UML)
 
 ###### Attribution des places dans un système de partage de véhicules
 
@@ -1960,7 +1976,7 @@ Un même **Vehicle Sharing Place Assignment** peut **servir soit à l'autopartag
 
 ![Fig17_AffectationPlaceSharing](media/Fig17_AffectationPlaceSharing.JPG)
 
-Figure 17 : NM Affectation d'un emplacement à un service de partage de vehicule (UML)
+Figure 17 : MA Affectation d'un emplacement à un service de partage de vehicule (UML)
 
 ###### Affectation des places en covoiturage
 
@@ -2065,7 +2081,7 @@ L'Affectation de la capacité d'une aire de stationnement permet l'attribution d
 
 Table 39 - Capacité des stations
 
-Note : Pour tout complément d'information se référer au profil France Parking.
+Note : Pour tout complément d'information se référer à la partie Parking du profil France.
 
 #### Équipements de recharge électrique
 
@@ -2187,7 +2203,7 @@ Définit les restrictions applicables au compte client
 
 # Articulation avec SIRI pour les données en temps réel
 
-Pour les modes alternatifs, NeTEx décrit les données de référence, notamment les stations et zones de stationnement, les types de véhicules et les conditions de disponibilité planifiées. Les données en temps réel complètent ce référentiel sans en modifier la description. Le profil SIRI France (cf paragraphe référence normative du présent profil) offre les services permettant lorsque cela fait sens de mettre à jour les données en temps réel pour la journée d'exploitation.
+Pour les modes alternatifs, NeTEx décrit les données de référence, notamment les stations et zones de stationnement, les types de véhicules et les conditions de disponibilité planifiées. Les données en temps réel complètent ce référentiel sans en modifier la description. Le profil France de SIRI France offre les services permettant lorsque cela fait sens de mettre à jour les données en temps réel pour la journée d'exploitation.
 
 Les messages SIRI s’appuient sur les identifiants des objets de référence pour rattacher chaque mise à jour à l’objet concerné.
 
