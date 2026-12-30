@@ -1838,65 +1838,6 @@ est obligatoire de renseigner les tronçons de cheminement correspondants.</span
 </tbody>
 </table>
 
-# Entêtes NeTEx
-
-*Note : les entêtes NeTEx sont présentés dans le document éléments
-communs. Seules les spécificités de la partie "accessibilité" du profil sont
-présentées ici.*
-
-Pour rappel, la liste des fichiers d'un export NeTEx profil France est décrite dans Éléments Communs.
-
-Une <span lang="en">GeneralFrame</span> de type **<span lang="en">NETEX_ACCESSIBILITY</span>** est utilisée pour échanger la description l'accessibilité 
-dans le fichier <span lang="en">`accessibility.xml`</span>. 
-
-
-## <span lang="en">TypeOfFrame</span> : type spécifique *<span lang="en">NETEX_ACCESSIBILITY</span>*
-
-Lorsqu'une <span lang="en">FRAME</span> a pour <span lang="en">TypeOfFrame</span> la valeur <span lang="en">`NETEX_ACCESSIBILITY`</span>, seuls les objets de premier niveau suivants sont autorisés : 
-- <span lang="en">SitePathLink</span>
-- <span lang="en">PathLink</span>
-- <span lang="en">PathJunction</span>
-- <span lang="en">NavigationPath</span>
-- <span lang="en">FacilitySet</span>
-- <span lang="en">AccessEquipment</span>, et tous les équipements qui en héritent
-- <span lang="en">PlaceEquipment</span>, et tous les équipements qui en héritent
-- <span lang="en">SignEquipment</span>, et tous les équipements qui en héritent
-- <span lang="en">PassengerEquipment</span>, et tous les équipements qui en héritent
-- <span lang="en">SiteEquipment</span>, et tous les équipements qui en héritent
-- <span lang="en">LocalService</span>, et tous les équipements qui en héritent
-
-Les équipements sont précisés dans l'annexe 8 de ce document.
-
-Voici un exemple de cadre du fichier `accessibility.xml` :
-
-```xml
-<?xml version="1.0" encoding="utf-8"?>
-<PublicationDelivery xmlns="http://www.netex.org.uk/netex" version="2.0:FR-NETEX-2.4">
-  <PublicationTimestamp>2023-01-01T00:00:00.0Z</PublicationTimestamp>
-  <ParticipantRef>Exemple</ParticipantRef>
-  <dataObjects>
-    <GeneralFrame id="exemple:GeneralFrame:NETEX_ACCESSIBILITY:" version="2.0:FR-NETEX-2.4">
-      <TypeOfFrameRef ref="FR:TypeOfFrame:NETEX_ACCESSIBILITY:" />
-      <members>
-        <!--
-          SitePathLink
-          PathLink
-          PathJunction
-          NavigationPath
-          FacilitySet
-          AccessEquipment, et tous les équipements qui en héritent
-          PlaceEquipment, et tous les équipements qui en héritent
-          SignEquipment, et tous les équipements qui en héritent
-          PassengerEquipment, et tous les équipements qui en héritent
-          SiteEquipment, et tous les équipements qui en héritent
-          LocalService, et tous les équipements qui en héritent
-          -->
-      </members>
-    </GeneralFrame>
-  </dataObjects>                  
-</PublicationDelivery> 
-```
-
 # Annexe (normative) - Détail des équipements
 
 Les tableaux ci-dessous fournissent les détails des attributs propres à
