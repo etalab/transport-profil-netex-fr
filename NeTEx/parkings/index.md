@@ -1,6 +1,6 @@
 ---
-title: "NeTEx - Profil France v2.4 - Parkings"
-date: 2025-12-191T11:05:00+00:00
+title: "NeTEx - Profil France v2.5 - Parkings"
+date: 2026-12-191T11:05:00+00:00
 draft: false
 tags: ["NeTEx"]
 autonumbering: true
@@ -17,24 +17,6 @@ propres à la description des parkings.
 Cette partie comporte également une annexe intitulée Traçabilité avec les éléments d’entrée.
 
 Des exemples sont également disponibles dans le répertoire [GitHub du profil France](https://github.com/etalab/transport-profil-netex-fr).
-
-# Domaine d'application
-
-Le présent document constitue le profil de la CEN/TS 16614 (NeTEx) pour
-l'échange de données de description des parkings en France. Il permet de
-décrire les parkings et la manière dont ils pourront être structurés
-pour des échanges entre systèmes d'information ainsi que pour leur
-présentation aux voyageurs.
-
-# Symboles et abréviations
-
-## AO
-
-Autorité Organisatrice de Transports
-
-## PMR
-
-Personne à Mobilité Réduite
 
 # Exigences minimales liées au code des transports et la règlementation européenne
 

@@ -1,6 +1,6 @@
 ---
-title: "NeTEx - Profil France v2.4 - Description des réseaux"
-date: 2025-12-191T11:05:00+00:00
+title: "NeTEx - Profil France v2.5 - Description de l'offre"
+date: 2026-12-191T11:05:00+00:00
 draft: false
 tags: ["NeTEx"]
 autonumbering: true
@@ -9,41 +9,14 @@ weight: 3
 
 Cette partie du profil France a pour objectif de décrire et de structurer
 précisément les éléments nécessaires à une bonne information de
-description **de la topologie des réseaux de transport public**.
+description **de l'offre de transport public**.
 
 Les éléments présentés ci-dessous couvrent donc l’ensemble des concepts
-propres à la description topologique des réseaux.
-
-# Domaine d'application
-
-Le présent document est un profil de la CEN/TS 16614 (NeTEx) pour
-l'échange de données de description des réseaux en France et permet de
-décrire les réseaux de transports publics et la manière dont ils
-pourront être structurés pour des échanges entre systèmes d'information
-ainsi que pour leur présentation aux voyageurs.
-
-C'est la structure du réseau lui-même (sa structure, ses attributs et sa
+propres à la description de l'offre, en complément de la description 
+de leur topologie. C'est la structure de l'offre elle-même (ses attributs et sa 
 géographie) qui est prise en compte dans ce contexte, et non son
 insertion dans le contexte des services de transport (pas de références
 aux horaires, etc.).
-
-# Symboles et abréviations
-
-AO
-
-<div class="Definition">
-
-Autorité Organisatrice de Transports
-
-</div>
-
-PMR
-
-<div class="Definition">
-
-Personne à Mobilité Réduite
-
-</div>
 
 # Exigences minimales liées au code des transports et la règlementation européenne
 
