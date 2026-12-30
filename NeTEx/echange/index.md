@@ -105,7 +105,7 @@ Le CODESPACE peut également permettre de référencer un jeu de données, par e
 décrivant un jeu de données OSM comme ci-dessous
 
 ```xml
-<Codespace id="*osm*">
+<Codespace id="osm">
 <Xmlns>*osm*</Xmlns>
 <XmlnsUrl>*http://planet.openstreetmap.org/planet/2014/*</XmlnsUrl>
 <Description>Open Street Map through Planet OSM</Description>
