@@ -4,7 +4,7 @@ date: 2026-12-191T11:05:00+00:00
 draft: false
 tags: ["NeTEx"]
 autonumbering: true
-weight: 7
+weight: 8
 ---
 
 Cette partie du profil France a pour objectif de décrire et de structurer
