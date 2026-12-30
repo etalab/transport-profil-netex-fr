@@ -137,7 +137,7 @@ conséquence **toute analyse (segmentation, parsing, extraction
 d’information, etc.) de l’identifiant est à proscrire** !
 
 <span class="hl">Si l’objet n’a encore jamais été échangé, dans le
-contexte des profils NeTEx, en dehors des arrêt (présenté ci-dessous) la
+contexte des profils NeTEx, en dehors des arrêts (présenté ci-dessous) la
 codification suivante est proposée :</span>
 
 -   <span class="hl">`[Codespace]`</span> : <span class="hl"> Codespace déclaré par le fournisseur. Il peut être complété
