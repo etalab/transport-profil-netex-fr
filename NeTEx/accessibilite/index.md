@@ -1,5 +1,5 @@
 ---
-title: "Profil NeTEx accessibilité France - v2.4"
+title: "Profil NeTEx accessibilité France - v2.5"
 date: 2026-12-191T11:05:00+00:00
 draft: false
 tags: ["NeTEx"]
