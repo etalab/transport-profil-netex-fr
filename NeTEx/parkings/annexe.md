@@ -1,5 +1,8 @@
 # Traçabilité avec les éléments d’entrée
 
+Cette annexe fournit une liste des éléments attendus dans le cadre de la réglementation, 
+ainsi que leur correspondance dans le profil France de NeTEx.
+
 ## Tableau de correspondance
 
 <table class="mapping">
