@@ -20,6 +20,6 @@ composé de deux fichiers :
 Le fichier `parking.xml` est une version plus détaillée du fichier fournit dans l'exemple simple.
 Le fichier `fare.xml` est une illustration de tarification type de parkings. 
 
-L'exemple est fictif et ne repréente pas la réalité des services offerts par le parking 
+L'exemple est fictif et ne représente pas la réalité des services offerts par le parking 
 qui a servi d'inspiration. Il a pour but uniquement d'illustrer l'usage de la partie Parkings 
 du profil France pour les échanges structurés de données décrivant les parkings.
