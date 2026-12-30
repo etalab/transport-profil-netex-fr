@@ -1879,17 +1879,20 @@ Voici un exemple de cadre du fichier `accessibility.xml` :
       <TypeOfFrameRef ref="FR:TypeOfFrame:NETEX_ACCESSIBILITY:" />
       <members>
         <!--
-          SitePathLink
-          PathLink
-          PathJunction
-          NavigationPath
-          FacilitySet
-          AccessEquipment, et tous les équipements qui en héritent
-          PlaceEquipment, et tous les équipements qui en héritent
-          SignEquipment, et tous les équipements qui en héritent
-          PassengerEquipment, et tous les équipements qui en héritent
-          SiteEquipment, et tous les équipements qui en héritent
-          LocalService, et tous les équipements qui en héritent
+          ACCESS EQUIPMENT
+          CHARGING EQUIPMENT
+          FACILITY SET
+          LOCAL SERVICE
+          NAVIGATION PATH
+          PASSENGER EQUIPMENT
+          PATH JUNCTION
+          PATH LINK
+          PLACE EQUIPMENT
+          SIGN EQUIPMENT
+          SITE EQUIPMENT
+          SITE PATH LINK
+          TICKETING EQUIPMENT
+          VEHICLE CHARGING EQUIPMENT
           -->
       </members>
     </GeneralFrame>
