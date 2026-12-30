@@ -112,7 +112,7 @@ décrivant un jeu de données OSM comme ci-dessous
 </Codespace>
 ```
 
-Une référence à un objet OSM pourra alors avoir la forme `ref=osm:4701234567`.
+Une référence à un objet OSM pourra alors avoir la forme `ref=osm:n4701234567`.
 
 ### Codification des identifiants
 
