@@ -55,7 +55,7 @@ le dispositif est décrit dans l'annexe associée.
 NeTEx propose un mécanisme de CODESPACE (à mettre en parallèle avec les
 Namespace XML) qui permet de qualifier les identifiants et d’en assurer
 ainsi l’unicité même si plusieurs sources de données non coordonnées
-sont mises à contributions. En général, un CODESPACE est associé à un
+sont mises à contribution. En général, un CODESPACE est associé à un
 fournisseur de données.
 
 Un CODESPACE est défini comme une expression de chemin d’accès conforme
