@@ -108,7 +108,7 @@ décrivant un jeu de données OSM comme ci-dessous
 <Codespace id="osm">
 <Xmlns>osm</Xmlns>
 <XmlnsUrl>http://planet.openstreetmap.org/planet/2014/</XmlnsUrl>
-<Description>Open Street Map through Planet OSM</Description>
+<Description>OpenStreetMap through Planet OSM</Description>
 </Codespace>
 ```
 
