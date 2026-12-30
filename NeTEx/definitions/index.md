@@ -9,7 +9,7 @@ conviendra souvent de se référer au corps du document car certaines
 traductions officielles peuvent amener à une totale incompréhension des
 concepts.</span>
 
-Les termes spécifiquement introduits par le profil d’arrêt sont
+Les termes spécifiquement introduits par la partie topologie sont
 signalés par le mot *(profil)*, en italique et entre parenthèses.
 
 Pour une information complète, il conviendra toutefois de se référer au
@@ -94,9 +94,10 @@ Combinaison de caractéristiques d'hébergement disponibles sur un service
 
 ## **<span lang="en">ACTUAL VEHICLE EQUIPMENT</span>** (ÉQUIPEMENT VÉHICULE RÉEL)
 
-Équipement d'un type particulier sur un VÉHICULE donné.
+Équipement d'un type particulier effectivement disponible dans un VÉHICULE donné.
 
 → Partie Accessibilité
+→ Partie Modes alernatifs
 
 ## **<span lang="en">ADDRESS</span>** (ADRESSE)
 
@@ -105,6 +106,14 @@ Combinaison de caractéristiques d'hébergement disponibles sur un service
 Adresse d'un lieu (postale et/ou sur voirie)
 
 → Partie Arrêts
+
+## **<span lang="en">ALTERNATIVE MODE OF OPERATION</span>** (MODE D'EXPLOITATION ALTERNATIF)
+
+*(Transmodel)*
+
+Tout mode d'exploitation annoncé publiquement différent du mode d'exploitation conventionnel, notamment le partage de véhicules, la location de véhicules et le covoiturage.
+
+→ Partie Modes alernatifs
 
 ## **<span lang="en">ALTERNATIVE NAME</span>** (ALIAS)
 
@@ -150,9 +159,12 @@ pourra embarquer, ou vers laquelle il débarquera d’un VÉHICULE
 
 ## **<span lang="en">BOOKING ARRANGEMENT</span>** (CONDITIONS DE RESERVATION)
 
-CONDITIONS DE RÉSERVATION pour une LIGNE FLEXIBLE.
+*(Transmodel)*
 
-→ Partie Réseaux
+Ensemble des règles et informations décrivant les modalités selon lesquelles un service de transport peut être réservé, incluant les conditions de réservation, les délais, les moyens de contact et les procédures à suivre par l’usager.
+
+→ Partie Offre
+→ Partie Modes alternatifs
 
 ## **<span lang="en">BORDER POINT</span>** (POINT FRONTALIER)
 
@@ -171,6 +183,42 @@ exemple en limitant le coût, pour toute utilisation au cours d’une même
 journée, au prix d'un passe journalier.
 
 → Partie Tarifs
+
+## **<span lang="en">CAR MODEL PROFILE</span>** (PROFIL DE MODÈLE DE VOITURE)
+
+*(NeTEx)*
+
+Description structurée des caractéristiques d’un modèle de véhicule utilisé dans un service de transport, incluant ses propriétés techniques, ses capacités et ses équipements, afin de qualifier son usage dans le système de transport.
+
+Selon le niveau de détail, cela peut inclure par exemple :
+
+- capacité (nombre de places),
+- type de motorisation (thermique, électrique, hybride), accessibilité (PMR),
+- équipements (climatisation, espace bagages, etc.).
+
+→ Partie Modes alernatifs
+
+## **<span lang="en">CAR POOLING SERVICE</span>** (SERVICE DE COVOITURAGE)
+
+*(NeTEx)*
+
+Service de transport dans lequel plusieurs usagers partagent un véhicule privé pour effectuer tout ou partie d’un trajet commun, selon des conditions définies d’organisation, de mise en relation et d’exploitation.
+
+→ Partie Modes alernatifs
+
+## **<span lang="en">COMMON VEHICLE SERVICE</span>** (SERVICE DE VÉHICULES COMMUNS)
+
+*(Transmodel)*
+
+Un SERVICE DE MOBILITÉ est en soi abstrait. Un SERVICE DE VÉHICULES COMMUNS est une spécialisation d'un SERVICE DE MOBILITÉ impliquant des VÉHICULES.
+
+Trois spécialisations d'un SERVICE DE VÉHICULES COMMUNS sont possibles :
+
+- SERVICE DE LOCATION DE VÉHICULES : Offre de service de transport liée à la LOCATION DE VÉHICULES. Hors périmètre du présent profil,
+- SERVICE DE PARTAGE DE VÉHICULES : Offre de service de transport liée au PARTAGE DE VÉHICULES.
+- SERVICE DE VÉHICULES PARTAGES (covoiturage) : Service de transport mettant en relation conducteur et passager(s) pour effectuer des trajets.
+
+→ Partie Modes alernatifs
 
 ## **<span lang="en">CATERING SERVICE</span>** (SERVICE DE RESTAURATION)
 
@@ -275,6 +323,18 @@ des commandes et du contrôle des services d’exploitation.
 
 → Partie Réseaux
 
+## **<span lang="en">CONVENTIONAL MODE OF OPERATION</span>** (MODE D'EXPLOITATION CONVENTIONNEL)
+
+*(Transmodel)*
+
+Mode d'exploitation traditionnel proposé sous forme d'offre de transport programmée et/ou flexible, annoncée publiquement, s'appuyant sur un ensemble de caractéristiques :
+
+- Les conducteurs sont des salariés,
+- La flotte appartient à une autorité, ou est détenue ou exploitée par un opérateur,
+- La topologie du réseau est définie bien à l'avance et repose sur les lignes et les schémas de déplacement
+
+→ Partie Modes alernatifs
+
 ## **<span lang="en">COUPLED JOURNEY</span>** (COURSE COUPLÉE)
 
 Un voyage complet opéré par un train couplé, composé de deux COURSES, ou
@@ -297,6 +357,14 @@ SERVICE LOCAL générique spécial pour SERVICE CLIENT (objets perdus,
 point de rencontre, réclamations, etc.).
 
 → Partie Accessibilité
+
+## **<span lang="en">CYCLE MODEL PROFILE</span>** (PROFIL DE MODÈLE DE CYCLE)
+
+*(NeTEx)*
+
+Le PROFIL DU MODÈLE DE CYCLE décrit l'ÉQUIPEMENT installé à bord des cycles d'un MODÈLE DE CYCLE spécifique.
+
+→ Partie Modes alernatifs
 
 ## **<span lang="en">CYCLE STORAGE EQUIPMENT</span>** (ÉQUIPEMENT DE STOCKAGE DE CYCLE)
 
@@ -647,6 +715,14 @@ TARIFAIREs.
 
 → Partie Tarifs
 
+## **<span lang="en">FLEET</span>** (FLOTTE)
+
+*(Transmodel)*
+
+Une flotte appartient à une organisation de transport, un organisme légalement constitué lié à tout aspect du système de transport. Une organisation de transport peut posséder plusieurs flottes.
+
+→ Partie Modes alernatifs
+
 ## **<span lang="en">FLEXIBLE LINE</span>** (LIGNE FLEXIBLE)
 
 Spécialisation de la LIGNE pour décrire les services flexibles. Tous les
@@ -995,6 +1071,14 @@ produit.
 
 → Partie Tarifs
 
+## **<span lang="en">MOBILITY CONSTRAINT ZONE</span>** (ZONE DE CONTRAINTE DE MOBILITÉ)
+
+*(Transmodel)*
+
+Une ZONE DE CONTRAINTE DE SERVICE DE MOBILITÉ définit des restrictions de déplacement au sein d'une zone pour un MODE DE FONCTIONNEMENT donné.
+
+→ Partie Modes alernatifs
+
 ## **<span lang="en">MOBILITY NEED</span>** (BESOIN DE MOBILITÉ)
 
 BESOIN D'USAGER spécifique, à savoir une contrainte d'un passager en ce
@@ -1002,6 +1086,26 @@ qui concerne sa mobilité (p. ex : fauteuil roulant, fauteuil roulant
 motorisé).
 
 → Partie Accessibilité
+
+## **<span lang="en">MOBILITY SERVICE</span>** (SERVICE DE MOBILITÉ)
+
+*(Transmodel)*
+
+Service de transport alternatif disponible sur un territoire étendu, par exemple le covoiturage, la location, etc.
+
+→ Partie Modes alernatifs
+
+## **<span lang="en">MODE OF OPERATION</span>** (MODE D'EXPLOITATION)
+
+*(Transmodel)*
+
+L’un des trois modes d’exploitation suivants :
+
+- Les modes d'exploitation conventionnels,
+- Les modes d'exploitation alternatifs,
+- Les modes d'exploitation personnels;
+
+→ Partie Modes alernatifs
 
 ## **<span lang="en">MONEY SERVICE</span>** (SERVICE DE CHANGE)
 
@@ -1103,6 +1207,22 @@ course.
 
 → Partie Accessibilité
 
+## **<span lang="en">ONLINE SERVICES</span>** (SERVICES EN LIGNE)
+
+*(Transmodel)*
+
+L'entité SERVICE EN LIGNE représente tout service accessible à distance permettant d'accéder à tout mode de transport et/ou à des informations relatives aux services de transport.
+
+→ Partie Modes alernatifs
+
+## **<span lang="en">ONLINE SERVICES OPERATOR</span>** (EXPLOITANT DE SERVICES EN LIGNE)
+
+*(Transmodel)*
+
+Organisation responsable de la fourniture et de l’exploitation de services numériques permettant l’accès, la réservation, l’information ou la vente de services de transport via des canaux en ligne.
+
+→ Partie Modes alernatifs
+
 ## **<span lang="en">OPERATOR</span>** (EXPLOITANT)
 
 Entreprise offrant des services de transport public.
@@ -1131,6 +1251,7 @@ Emplacements désignés pour stationner des véhicules tels que des
 voitures, des motos et des vélos.
 
 → Partie Parking
+→ Partie Modes alernatifs
 
 ## **<span lang="en">PARKING AREA</span>** (ZONE DE PARKING)
 
@@ -1140,6 +1261,7 @@ Zone identifiée à l’intérieur d’un parking, et contenant des places de
 stationnement (<span lang="en">PARKING BAY</span>s).
 
 → Partie Parking
+→ Partie Modes alernatifs
 
 ## **<span lang="en">PARKING BAY</span>** (PLACE DE STATIONNEMENT)
 
@@ -1148,6 +1270,7 @@ stationnement (<span lang="en">PARKING BAY</span>s).
 Emplacement où l’on peut stationner un (unique) véhicule.
 
 → Partie Parking
+→ Partie Modes alernatifs
 
 ## **<span lang="en">PARKING CAPACITY</span>** (CAPACITÉ DU PARKING)
 
@@ -1156,6 +1279,14 @@ Emplacement où l’on peut stationner un (unique) véhicule.
 Capacités d’accueil du parking.
 
 → Partie Parking
+
+## **<span lang="en">PARKING AREA CAPACITY ASSIGNMENT</span>** (AFFECTATION DE CAPACITÉ À UNE ZONE DE STATIONNEMENT)
+
+*(Transmodel)*
+
+Association qui définit l’allocation d’une capacité de stationnement à une aire de stationnement donnée, en précisant comment une capacité (totale ou partielle) est affectée à un usage, un type de véhicule ou un service spécifique.
+
+→ Partie Modes alernatifs
 
 ## **<span lang="en">PARKING COMPONENT</span>** (COMPOSANT DE PARKING)
 
@@ -1273,6 +1404,14 @@ Politique concernant différents aspects des frais de pénalité, par
 exemple entrée répétée dans la même gare, ne pas avoir de billet, etc.
 
 → Partie Tarifs
+
+## **<span lang="en">PERSONAL MODE OF OPERATION</span>** (MODE D'EXPLOITATION PERSONNEL)
+
+*(Transmodel)*
+
+Mode d'exploitation privé excluant toute utilisation annoncée publiquement.
+
+→ Partie Modes alernatifs
 
 ## **<span lang="en">PLACE</span>** (LIEU)
 
@@ -1701,6 +1840,14 @@ utilisées pour les tarifs ferroviaires.
 
 → Partie Tarifs
 
+## **<span lang="en">SERVICE ACCESS CODE</span>** (CODE D'ACCÈS À UN SERVICE)
+
+*(NeTEx)*
+
+Code définissant une condition ou une règle d’accès applicable à un service de transport, précisant les restrictions, permissions ou modalités d’utilisation associées à ce service.
+
+→ Partie Modes alernatifs
+
 ## **<span lang="en">SERVICE ACCESS RIGHT</span>** (DROIT D’ACCÈS AU SERVICE)
 
 Un élément commercialisable immatériel dédié à l'accès à certains
@@ -1751,6 +1898,14 @@ intermédiaire.
 
 → Partie Réseaux
 
+## **<span lang="en">SERVICE PROFILE QUALIFICATION</span>** (QUALIFICATION DU PROFIL DE SERVICE)
+
+*(NeTEx)*
+
+Ensemble des attributs ou critères permettant de qualifier un profil de service de transport, afin de décrire ses caractéristiques fonctionnelles, opérationnelles ou commerciales et de le distinguer d’autres profils de service.
+
+→ Partie Modes alernatifs
+
 ## **<span lang="en">SERVICE VALIDITY PARAMETERS</span>** (PARAMÈTRE DE VALIDITÉ DU SERVICE)
 
 Un type de PARAMÈTRE DE VALIDITÉ lié aux caractéristiques du service
@@ -1770,6 +1925,16 @@ Spécialisation de l'ÉQUIPEMENT DE LIEU pour la signalisation
 (directions, etc.).
 
 → Partie Accessibilité
+
+## **<span lang="en">SIMPLE VEHICLE TYPE</span>** (TYPE DE VÉHICULE SIMPLE)
+
+*(Transmodel)*
+
+Définit les exigences applicables à un véhicule utilisé pour fournir des services de modes alternatifs.
+
+Il peut inclure des caractéristiques empruntées à d'autres types de véhicules (par exemple : vélos, trottinettes, scooters).
+
+→ Partie Modes alernatifs
 
 ## **<span lang="en">SITE</span>** (SITE)
 
@@ -2197,6 +2362,19 @@ service de transport public à la place du client d'origine.
 
 → Partie Tarifs
 
+## **<span lang="en">TRANSPORT TYPE</span>** (TYPE DE TRANSPORT)
+
+*(Transmodel)*
+
+Un **TRANSPORT TYPE** peut être associé à un **VEHICLE MODEL**, qui décrit un ensemble de propriétés répondant à un **VEHICLE EQUIPMENT PROFILE**.
+
+Chaque véhicule possède :
+
+- un TRANSPORT TYPE,
+- un VEHICLE MODEL.
+
+→ Partie Modes alernatifs
+
 ## **<span lang="en">TRAVELATOR EQUIPMENT</span>** (ÉQUIPEMENT DE TAPIS ROULANT)
 
 Spécialisation d'ÉQUIPEMENT D'ACCÈS AU LIEU pour tapis roulants
@@ -2352,6 +2530,14 @@ femmes etc.
 
 → Partie Tarifs
 
+## **<span lang="en">USER PROFILE QUALIFICATION</span>** (QUALIFICATION DU PROFIL D'UTILISATEUR)
+
+*(Transmodel)*
+
+Ensemble des attributs ou critères permettant de qualifier un profil d’utilisateur de transport, afin de déterminer ses droits, conditions d’accès ou avantages applicables dans le cadre d’un système de transport.
+
+→ Partie Modes alernatifs
+
 ## **<span lang="en">VALIDABLE ELEMENT</span>** (ÉLÉMENT VALIDABLE)
 
 Une séquence ou un ensemble d'ÉLÉMENTS DE STRUCTURE TARIFAIRE, regroupés
@@ -2400,9 +2586,10 @@ d'accès).
 
 ## **<span lang="en">VEHICLE CHARGING EQUIPMENT</span>** (ÉQUIPEMENT DE RECHARGE DE VÉHICULE)
 
-Spécialisation de l'ÉQUIPEMENT DE PLACE pour la recharge de véhicule.
+L'ÉQUIPEMENT DE RECHARGE DE VÉHICULE est une Spécialisation de l'ÉQUIPEMENT DE PLACE pour la recharge de véhicule.
 
 → Partie Accessibilité
+→ Partie Modes alernatifs
 
 ## **<span lang="en">VEHICLE JOURNEY</span>** (COURSE)
 
@@ -2413,6 +2600,14 @@ auquel on va attribuer des heures de passage aux arrêts et des jours
 d'application.
 
 → Partie Horaires
+
+## **<span lang="en">VECHILE MEETING PLACE</span>** (LIEU DE RENCONTRE DE VÉHICULES)
+
+*(NeTEx)*
+
+Lieux où les véhicules/voyageurs/conducteurs se rencontrent pour changer de mode de transport, pour embarquer, débarquer, prendre en charge, déposer, etc. Un LIEU DE RENCONTRE DE VÉHICULES peut être associé à un SITE spécifique (tel qu'un LIEU D'ARRÊT ou un POINT D'INTéRÊT) ou à tout composant du SITE.
+
+→ Partie Modes alernatifs
 
 ## **<span lang="en">VEHICLE MODE</span>** (MODE DE TRANSPORT)
 
@@ -2435,15 +2630,130 @@ VÉHICULE, par exemple suivant les spécifications relatives aux
 équipements ou à la génération du modèle.
 
 → Partie Horaires
+→ Partie Modes alernatifs
+
+## **<span lang="en">VEHICLE MODEL PROFILE</span>** (PROFIL DE MODÈLE DE VÉHICULE)
+
+*(NeTEx)*
+
+Le PROFIL DU MODÈLE DE VÉHICULE décrit l'EQUIPEMENT installé à bord des VÉHICULES d'un MODÈLE DE VÉHICULE spécifique.
+
+→ Partie Modes alernatifs
+
+## **<span lang="en">VEHICLE POOLER PROFILE</span>** (PROFIL DU PROPOSANT DE COVOITURAGE)
+
+*(Transmodel)*
+
+Ensemble des caractéristiques décrivant un utilisateur ou un acteur qui met un véhicule à disposition dans un service de covoiturage, permettant de qualifier son rôle, ses droits et ses conditions de participation au service.
+
+→ Partie Modes alernatifs
+
+## **<span lang="en">VEHICLE POOLING</span>** (COVOITURAGE)
+
+*(Transmodel)*
+
+Mode particulier d’exploitation d’un véhicule appartenant à un particulier, consistant à partager le véhicule pour un trajet entre un conducteur désigné, déjà engagé dans le trajet, et au moins un autre voyageur.
+
+→ Partie Modes alernatifs
+
+## **<span lang="en">VEHICLE POOLING MEETING PLACE</span>** (Lieu de rencontre pour covoiturage)
+
+*(Transmodel)*
+
+Lieu défini où les participants d’un service de covoiturage se rencontrent pour débuter ou organiser un trajet commun.
+
+→ Partie Modes alernatifs
+
+## **<span lang="en">VEHICLE POOLING PARKING AREA</span>** (ZONE DE PARKING POUR COVOITURAGE)
+
+*(Transmodel)*
+
+Association définissant l’affectation d’un lieu de service à l’usage des véhicules dans le cadre d’un service de transport, précisant les conditions dans lesquelles ce lieu peut être utilisé pour l’embarquement, le débarquement ou l’exploitation du service.
+
+→ Partie Modes alernatifs
+
+## **<span lang="en">VEHICLE POOLING PARKING BAY</span>** (EMPLACEMENT DE PARKING POUR COVOITURAGE)
+
+*(Transmodel)*
+
+Emplacement de stationnement dédié ou identifié au sein d’une aire de stationnement, destiné à l’usage des véhicules participant à un service de covoiturage.
+
+→ Partie Modes alernatifs
+
+## **<span lang="en">VEHICLE SERVICE PLACE ASSIGNEMENT</span>** (AFFECTATION D'UN LIEU DE SERVICE AUX VÉHICULES)
+
+*(Transmodel)*
+
+Tout mode d'exploitation annoncé publiquement différent du mode d'exploitation conventionnel, notamment le partage de véhicules, la location de véhicules et le covoiturage.
+
+→ Partie Modes alernatifs
+
+## **<span lang="en">VEHICLE SHARING</span>** (PARTAGE DE VÉHICULES)
+
+*(Transmodel)*
+
+Partage de véhicule à court terme où le véhicule peut être pris et stationné à différents endroits de la zone urbaine, souvent sans la contrainte de ramener le véhicule à un endroit spécifique dédié.
+
+→ Partie Modes alernatifs
+
+## **<span lang="en">VEHICLE SHARING PARKING AREA</span>** (ZONE DE PARKING POUR VÉHICULE PARTAGÉ)
+
+*(Transmodel)*
+
+Zone identifiée à l'intérieur d'un parking dédié au véhicules partagés, et contenant des places de stationnement (PARKING BAYs).
+
+→ Partie Modes alernatifs
+
+## **<span lang="en">VEHICLE SHARING PARKING BAY</span>** (PLACE DE STATIONNEMENT POUR VÉHICULE PARTAGÉ)
+
+*(Transmodel)*
+
+Emplacement où l'on peut stationner un (unique) véhicule partagé.
+
+→ Partie Modes alernatifs
+
+## **<span lang="en">VEHICLE SHARING PLACE ASSIGNEMENT</span>** (AFFECTATION D'UN LIEU DE PARTAGE DE VÉHICULES)
+
+*(Transmodel)*
+
+Une ATTRIBUTION DE PLACE DE PARTAGE DE VÉHICULE ; peut être utilisée pour attribuer des ZONES DE STATIONNEMENT et des PLACES DE STATIONNEMENT spécifiques à utiliser par un service donné.
+
+→ Partie Modes alernatifs
+
+## **<span lang="en">VEHICLE SHARING SERVICE</span>** (SERVICE DE PARTAGE DE VÉHICULES)
+
+*(Transmodel)*
+
+Service de transport permettant à des utilisateurs d’accéder à des véhicules partagés, généralement en libre-service ou sur réservation, selon des conditions d’utilisation définies par un opérateur.
+
+→ Partie Modes alernatifs
+
+## **<span lang="en">VehicleSharingType</span>** (TYPE DE PARTAGE DE VÉHICULES)
+
+*(NeTEx)*
+
+Type définissant la catégorie ou le mode de fonctionnement d’un service de partage de véhicules, caractérisant la manière dont les véhicules sont mis à disposition et utilisés par les usagers.
+
+→ Partie Modes alernatifs
 
 ## **<span lang="en">VEHICLE TYPE</span>** (TYPE DE VEHICULE)
 
-Une classification des véhicules de transport public résultant des
-spécifications de la planification des horaires en tenant compte du mode
-de transport et de la capacité requise (par exemple bus standard, bus à
-étage, …).
+Définit les exigences applicables à un véhicule programmé pour le transport de passagers. Ces exigences peuvent inclure :
+
+- **Exigence de transport de passagers** : capacité en passagers fauteuil roulant, etc.).
+- **Exigence de manœuvrabilité** : contraintes liées à la capacité de manœuvre du véhicule.
+- **Exigence d'équipements** : installations requises à bord (accessibilité, siège bébé, etc.).
 
 → Partie Horaires
+→ Partie Modes alernatifs
+
+## **<span lang="en">VEHICLE TYPE ZONE RESTRICTION</span>** (TYPE DE ZONE DE RESTRICTION DE CIRCULATION)
+
+*(Transmodel)*
+
+Règle définissant les restrictions applicables à un type de véhicule dans une zone géographique donnée, précisant si ce type de véhicule est autorisé, limité ou interdit dans cette zone.
+
+→ Partie Modes alernatifs
 
 ## **<span lang="en">VERSION</span>** (VERSION)
 
