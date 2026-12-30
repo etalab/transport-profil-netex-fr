@@ -12,7 +12,7 @@ précisément les éléments communs aux autres parties du profil France
 pour une bonne information sur l'ensemble des **services de transport public**.
 
 Les éléments présentés ci-dessous couvrent donc l’ensemble des concepts
-partagés entre les autres parties du profil France. Il présente donc 
+partagés entre les autres parties du profil France. Il s'agit donc 
 à la fois :
 - des concepts génériques mis à disposition par NeTEx dont 
   il est fait usage dans les autres parties du profil, considérés
