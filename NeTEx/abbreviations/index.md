@@ -23,15 +23,17 @@ Les abbréviations sont classées par ordre alphabétique.
 | GT9 | Groupe de travail dédié aux données de stationnement (CN03) |
 | IFOPT | <span lang="en">Identification of Fixed Objects in Public Transport</span> |
 | LOM | Loi d'Orientation des Mobilités |
+| MA | Modes alternatifs |
 | NaPTAN | <span lang="en">National Public Transport Access Nodes</span> (Grande-Bretagne) |
-| OSM | OpenStreetMap |
+| NeTEx | Network Timetable Exchange |
 | PMR | Personne à Mobilité Réduite |
 | PSH |Personne en Situation de Handicap |
 | SAE | Systèmes d'Aide à l'Exploitation |
+| SIRI | Service Interface for Real Time Information |
 | TGV | Train à Grande Vitesse |
 | UE | Union Européenne |
 | UFR | Usagers en Fauteuil Roulant |
 | UIC | Union Internationale des Chemins de fer |
 | UML | <span lang="en">Unified Modeling Language</span> (Langage de modélisation unifié) |
 | VDV | <span lang="de">Der Verband Deutscher Verkehrsunternehmen</span> (Allemagne) |
-| XSD | Schéma XML de NeTEx ou SIRI |
+| XSD | XML Schema Definition - Schéma XML de NeTEx ou SIRI |
