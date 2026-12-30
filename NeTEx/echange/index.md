@@ -68,7 +68,7 @@ peut citer: *tfl.gov.uk*, *bahn.de*, *ratp.fr*, *foo.com*, ou *sbb.de*.
 document XML après avoir été déclaré dans les CODESPACEs du CADRE DE
 VERSION.
 
-EXEMPLE de définition de CODESPACE
+Exemple de définition de CODESPACE
 
 ```xml
 <CompositeFrame version="any" id="mybus:CompositeFrame:CF1">
