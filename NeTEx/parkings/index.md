@@ -14,6 +14,10 @@ description **des parkings**.
 Les éléments présentés ci-dessous couvrent donc l’ensemble des concepts
 propres à la description des parkings.
 
+Cette partie comporte également une annexe intitulée Traçabilité avec les éléments d’entrée.
+
+Des exemples sont également disponibles dans le répertoire [GitHub du profil France](https://github.com/etalab/transport-profil-netex-fr).
+
 # Domaine d'application
 
 Le présent document constitue le profil de la CEN/TS 16614 (NeTEx) pour
